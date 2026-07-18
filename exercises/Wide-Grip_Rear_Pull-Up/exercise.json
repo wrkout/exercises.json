@@ -1,23 +1,24 @@
 {
-  "name": "Wide-Grip Rear Pull-Up",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Подтягивания широким хватом на перекладине (для задней части плеч)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back",
-    "shoulders"
+    "бицепс",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Grab the pull-up bar with the palms facing forward using a wide grip.",
-    "As you have both arms extended in front of you holding the bar, bring your torso forward and head so that there is an imaginary line from the pull-up bar to the back of your neck. This is your starting position.",
-    "Pull your torso up until the bar is near the back of your neck. To do this, draw the shoulders and upper arms down and back while slightly leaning your head forward. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
-    "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
-    "Repeat this motion for the prescribed amount of repetitions."
+    "Возьмитесь за турник, ладони обращены вперед, используя широкий хвата.",
+    "В исходном положении руки полностью выпрямлены и держат перекладину. Наклоните корпус немного вперед так, чтобы воображаемая линия проходила от перекладины к задней части шеи.",
+    "Подтянитесь корпусом вверх до тех пор, пока турник не окажется вблизи затылка. При этом опустите плечи вниз и назад, слегка наклонив голову вперед. Выдохните при выполнении этого движения. Совет: Сосредоточьтесь на сокращении мышц спины, когда достигнете максимальной точки сжатия. Верхняя часть корпуса должна оставаться неподвижной в пространстве, а двигаться должны только руки. Предплечья выполняют лишь функцию удержания перекладины.",
+    "Задержите положение верхней фазы (когда турник находится возле затылка) на секунду, затем медленно опуститесь вниз, вдыхая, пока ваши руки не будут полностью выпрямлены и широчайшие мышцы спины не растянутся до исходной позиции.",
+    "Повторите это движение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

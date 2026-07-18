@@ -1,20 +1,21 @@
 {
-  "name": "Dumbbell Floor Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим гантелей лежа на полу",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Lay on the floor holding dumbbells in your hands. Your knees can be bent. Begin with the weights fully extended above you.",
-    "Lower the weights until your upper arm comes in contact with the floor. You can tuck your elbows to emphasize triceps size and strength, or to focus on your chest angle your arms to the side.",
-    "Pause at the bottom, and then bring the weight together at the top by extending through the elbows."
+    "Лягте на пол, держа в руках по одной гантели. Ваши колени могут быть согнуты. Начните движение с полностью выпрямленными руками над собой.",
+    "Опускайте гантели до тех пор, пока верхняя часть руки не коснется пола. Вы можете прижать локти к корпусу, чтобы больше задействовать трицепс, или развести их в стороны, чтобы акцентировать нагрузку на грудные мышцы.",
+    "Задержитесь в нижней точке и затем поднимите вес обратно вверх, выпрямляя руки."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "V-Bar Pullup",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Подтягивания на V-образной рукоятке",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back",
-    "shoulders"
+    "бицепс",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Start by placing the middle of the V-bar in the middle of the pull-up bar (assuming that the pull-up station you are using does not have neutral grip handles). The V-Bar handles will be facing down so that you can hang from the pull-up bar through the use of the handles.",
-    "Once you securely place the V-bar, take a hold of the bar from each side and hang from it. Stick your chest out and lean yourself back slightly in order to better engage the lats. This will be your starting position.",
-    "Using your lats, pull your torso up while leaning your head back slightly so that you do not hit yourself with the chin-up bar. Continue until your chest nearly touches the V-bar. Exhale as you execute this motion.",
-    "After a second hold on the contracted position, slowly lower your body back to the starting position as you breathe in.",
-    "Repeat for the prescribed number of repetitions."
+    "Начните с установки середины V-образной рукоятки в центр перекладины для подтягиваний (предполагая, что у используемого вами тренажера нет нейтральных ручек). Рукоятки V-Bar будут направлены вниз, чтобы вы могли держаться за перекладину через эти рукоятки.",
+    "После надежной фиксации V-образной рукоятки возьмитесь за нее с каждой стороны и повисните. Выдвиньте грудь вперед и слегка отклоните корпус назад, чтобы лучше активировать широчайшие мышцы спины. Это будет ваша исходная позиция.",
+    "Используя свои широчайшие мышцы, подтягивайте свое тело вверх, одновременно откидывая голову немного назад, чтобы не удариться о перекладину для подъемов грудью. Продолжайте движение до тех пор, пока ваш живот почти не коснется V-образной рукоятки. Выдохните во время этого движения.",
+    "После короткой паузы в верхней точке медленно опустите свое тело обратно в исходное положение на выдохе.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

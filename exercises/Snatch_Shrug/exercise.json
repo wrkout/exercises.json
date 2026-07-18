@@ -1,14 +1,20 @@
 {
-  "name": "Snatch Shrug",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["traps"],
-  "secondaryMuscles": ["forearms", "shoulders"],
-  "instructions": [
-    "Begin with a wide grip, with the bar hanging at the mid thigh position. You can use a hook or overhand grip. Your back should be straight and inclined slightly forward.",
-    "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a snatch, avoid overloading to the point that the execution slows down."
+  "name": "Подъем штанги на платформу с рывком и стяжкой плеч",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "трапеции"
   ],
-  "category": "olympic weightlifting"
+  "secondaryMuscles": [
+    "предплечья",
+    "плечи"
+  ],
+  "instructions": [
+    "Начинайте движение со широкого хвата, при этом штанга должна находиться примерно в середине бедра. Можно использовать как прямой хват, так и обратный (с захватом ладонями к себе). Спина должна быть ровной с небольшим наклоном вперед.",
+    "Поднимите плечи вверх, направляя их к ушам. Хотя это упражнение обычно позволяет работать с большим весом по сравнению со стандартным рывком, избегайте чрезмерной нагрузки, которая может замедлить технику выполнения."
+  ],
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

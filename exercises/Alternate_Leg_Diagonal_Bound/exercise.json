@@ -1,24 +1,25 @@
 {
-  "name": "Alternate Leg Diagonal Bound",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
+  "name": "Диагональные прыжки со сменой ног",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Assume a comfortable stance with one foot slightly in front of the other.",
-    "Begin by pushing off with the front leg, driving the opposite knee forward and as high as possible before landing. Attempt to cover as much distance to each side with each bound.",
-    "It may help to use a line on the ground to guage distance from side to side.",
-    "Repeat the sequence with the other leg."
+    "Встаньте в удобную позицию, поставив одну ногу чуть вперед другой.",
+    "Оттолкнитесь передней ногой и направьте противоположное колено вверх максимально высоко; приземляйтесь после этого. Старайтейтесь с каждым прыжком преодолевать максимальное расстояние по сторонам (влево-вправо).",
+    "Для контроля расстояния можно использовать линию на полу.",
+    "Повторите последовательность, меняя ведущую ногу."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,15 +1,20 @@
 {
-  "name": "Elbows Back",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Локти назад",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders"],
-  "instructions": [
-    "Stand up straight.",
-    "Place both hands on your lower back, fingers pointing downward and elbows out.",
-    "Then gently pull your elbows back aiming to touch them together."
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "плечи"
+  ],
+  "instructions": [
+    "Встаньте прямо.",
+    "Поставьте обе руки на поясницу, пальцы направлены вниз, а локти разведены в стороны.",
+    "Затем аккуратно подтяните локти друг к другу."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

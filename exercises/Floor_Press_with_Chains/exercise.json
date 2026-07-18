@@ -1,21 +1,22 @@
 {
-  "name": "Floor Press with Chains",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги от пола с цепями",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Adjust the j-hooks so they are at the appropriate height to rack the bar. For this exercise, drape the chains directly over the end of the bar, trying to keep the ends away from the plates.",
-    "Begin lying on the floor with your head near the end of a power rack. Keeping your shoulder blades pulled together, pull the bar off of the hooks.",
-    "Lower the bar towards the bottom of your chest or upper stomach, squeezing the bar and attempting to pull it apart as you do so. Ensure that you tuck your elbows throughout the movement. Lower the bar until your upper arm contacts the ground and pause, preventing any slamming or bouncing of the weight.",
-    "Press the bar back up as fast as you can, keeping the bar, your wrists, and elbows in line as you do so."
+    "Отрегулируйте J-образные крюки, чтобы установить перекладину на нужную высоту для установки штангы. Для этого упражнения аккуратно положите цепи поверх концов штангы, стараясь не допускать соприкосновения их с блинами.",
+    "Лягте на пол так, чтобы голова находилась у конца стойки (пауэр-рейка). Соедините лопатки и возьмите штангу со стоек.",
+    "Медленно опускайте штангу к нижней части груди или животу. Сжимайте рукоятку штангы и старайтесь развести ее в стороны во время движения вниз. Следите за тем, чтобы ваши руки были слегка отведены от тела на протяжении всего упражнения. Опустите штангу до касания верхней частью рук пола и сделайте паузу, избегая резких ударов или подскоков.",
+    "Быстро выжмите штангу вверх, сохраняя прямую линию между штангей, запястьями и локтями."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

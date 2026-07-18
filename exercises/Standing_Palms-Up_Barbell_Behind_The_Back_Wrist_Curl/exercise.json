@@ -1,18 +1,21 @@
 {
-  "name": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
-  "primaryMuscles": ["forearms"],
+  "name": "Сгибание запястий со штангой, стоя спиной к откидной скамье (ладони обращены внутрь)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "предплечья"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start by standing straight and holding a barbell behind your glutes at arm's length while using a pronated grip (palms will be facing back away from the glutes) and having your hands shoulder width apart from each other.",
-    "You should be looking straight forward while your feet are shoulder width apart from each other. This is the starting position.",
-    "While exhaling, slowly elevate the barbell up by curling your wrist in a semi-circular motion towards the ceiling. Note: Your wrist should be the only body part moving for this exercise.",
-    "Hold the contraction for a second and lower the barbell back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions.",
-    "When finished, lower the barbell down to the squat rack or the floor by bending the knees. Tip: It is easiest to either pick it up from a squat rack or have a partner hand it to you."
+    "Начните в положении прямостоя. Держите штангу за ягодицами на вытянутых руках, используя хват ладонями вниз (внутрь). Расстояние между руками должно быть примерно равно ширине плеч.",
+    "Смотрите вперед, ноги расставлены на ширину плеч. Это исходное положение.",
+    "Выдыхая, медленно поднимите штангу вверх за счет сгибания запястья в полукруговом движении к потолку. Обратите внимание: при выполнении упражнения двигаться должно только ваше запястье.",
+    "Задержитесь на секунду в верхней точке и плавно опустите штангу обратно в исходное положение, делая вдох.",
+    "Повторите необходимое количество раз.",
+    "После завершения подхода аккуратно поместите штангу обратно на стойку или пол, согнув колени."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

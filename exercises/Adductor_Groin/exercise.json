@@ -1,18 +1,19 @@
 {
-  "name": "Adductor/Groin",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Приведение бедра / Растяжка внутренней поверхности бедра",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your back with your feet raised towards the ceiling.",
-    "Have your partner hold your feet or ankles. Abduct your legs as far as you can. This will be your starting position.",
-    "Attempt to squeeze your legs together for 10 or more seconds, while your partner prevents you from doing so.",
-    "Now, relax the muscles in your legs as your partner pushes your feet apart, stretching as far as is comfortable for you. Be sure to let your partner know when the stretch is adequate to prevent overstretching or injury."
+    "Лягте на спину, поднимите ноги вверх.",
+    "Попросите партнера удерживать ваши стопы или лодыжки. Разведите ноги в стороны настолько далеко, насколько можете. Это будет ваша исходная позиция.",
+    "Попробуйте свести ноги вместе и удержать это положение 10 секунд или дольше, пока ваш партнер не дает вам этого сделать.",
+    "Теперь расслабьте мышцы ног, позволяя партнеру разводить ваши стопы в стороны, растягивая настолько далеко, насколько комфортно для вас. Обязательно сообщите своему партнеру, когда вы почувствуете достаточную степень растяжения, чтобы избежать чрезмерного растяжения или травмы."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

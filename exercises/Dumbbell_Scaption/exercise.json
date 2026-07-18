@@ -1,19 +1,20 @@
 {
-  "name": "Dumbbell Scaption",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей перед собой (Scaption)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "instructions": [
-    "This corrective exercise strengthens the muscles that stabilize your shoulder blade. Hold a light weight in each hand, hanging at your sides. Your thumbs should pointing up.",
-    "Begin the movement raising your arms out in front of you, about 30 degrees off center. Your arms should be fully extended as you perform the movement.",
-    "Continue until your arms are parallel to the ground, and then return to the starting position."
+    "Это упражнение укрепляет мышцы, стабилизирующие лопатку. Возьмите легкие гантели в каждую руку и опустите их по бокам тела. Большие пальцы должны быть направлены вверх.",
+    "Начните движение, поднимая руки вперед под небольшим углом (примерно 30 градусов от центра). Руки должны быть полностью выпрямленными во время выполнения упражнения.",
+    "Продолжайте подъём до тех пор, пока ваши руки не станут параллельны полу, затем медленно вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

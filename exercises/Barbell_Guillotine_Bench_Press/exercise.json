@@ -1,22 +1,23 @@
 {
-  "name": "Barbell Guillotine Bench Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги на скамье \"Гильотина\"",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over your neck with your arms locked. This will be your starting position.",
-    "As you breathe in, bring the bar down slowly until it is about 1 inch from your neck.",
-    "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "When you are done, place the bar back in the rack."
+    "Используя средний хват (хват, который создает угол в 90 градусов между предплечьями и верхней частью рук), возьмите штангу со стоек и удерживайте ее прямо над шеей с выпрямленными руками. Это будет ваша исходная позиция.",
+    "На вдох медленно опустите штангу вниз до тех пор, пока она не окажется примерно в 2,5 сантиметрах от вашей шеи.",
+    "После короткой паузы поднимите штангу обратно в исходное положение на выдохе и толкайте ее грудными мышцами. Выпрямите руки и сожмите грудь в конечной точке движения, удерживайте это положение секунду, а затем медленно начинайте опускаться снова. Подъем должен занимать как минимум в два раза больше времени, чем спуск.",
+    "Повторяйте движение необходимое количество раз.",
+    "Когда закончите упражнение, аккуратно положите штангу обратно на стойки."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

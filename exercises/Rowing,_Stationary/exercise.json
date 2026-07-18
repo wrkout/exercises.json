@@ -1,24 +1,25 @@
 {
-  "name": "Rowing, Stationary",
+  "name": "Гребля на тренажере",
   "force": null,
-  "level": "intermediate",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "machine",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "middle back"
+    "бицепс",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "средняя часть спины"
   ],
   "instructions": [
-    "To begin, seat yourself on the rower. Make sure that your heels are resting comfortably against the base of the foot pedals and that the straps are secured. Select the program that you wish to use, if applicable. Sit up straight and bend forward at the hips.",
-    "There are three phases of movement when using a rower. The first phase is when you come forward on the rower. Your knees are bent and against your chest. Your upper body is leaning slightly forward while still maintaining good posture. Next, push against the foot pedals and extend your legs while bringing your hands to your upper abdominal area, squeezing your shoulders back as you do so. To avoid straining your back, use primarily your leg and hip muscles.",
-    "The recovery phase simply involves straightening your arms, bending the knees, and bringing your body forward again as you transition back into the first phase."
+    "Для начала сядьте на гребной тренажер. Убедитесь, что ваши пятки удобно расположены в основании педалей и ремни надежно зафиксированы. При необходимости выберите программу тренировки. Сядьте прямо и слегка наклонитесь вперед.",
+    "При работе на гребном тренажере можно выделить три фазы движения. Первая – это движение к передней части тренажера, при котором колени согнуты и подведены к груди, а верхняя часть тела немного наклонена вперед с сохранением правильной осанки. Затем оттолкнитесь ногами от педалей, выпрямите ноги и одновременно приблизьте руки к верхней части живота, сводя лопатки вместе. Чтобы избежать перенапряжения спины, используйте в основном мышцы ног и бедер.",
+    "Фаза возврата включает простое разгибание рук, сгибание коленей и повторное движение вперед для перехода обратно к первой фазе."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

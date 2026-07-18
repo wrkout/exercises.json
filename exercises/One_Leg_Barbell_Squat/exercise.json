@@ -1,25 +1,26 @@
 {
-  "name": "One Leg Barbell Squat",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседания с грифом на одной ноге",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Start by standing about 2 to 3 feet in front of a flat bench with your back facing the bench. Have a barbell in front of you on the floor. Tip: Your feet should be shoulder width apart from each other.",
-    "Bend the knees and use a pronated grip with your hands being wider than shoulder width apart from each other to lift the barbell up until you can rest it on your chest.",
-    "Then lift the barbell over your head and rest it on the base of your neck. Move one foot back so that your toe is resting on the flat bench. Your other foot should be stationary in front of you. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. Tip: Make sure your back is straight and chest is out while performing this exercise.",
-    "As you inhale, slowly lower your leg until your thigh is parallel to the floor. At this point, your knee should be over your toes. Your chest should be directly above the middle of your thigh.",
-    "Leading with the chest and hips and contracting the quadriceps, elevate your leg back to the starting position as you exhale.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch legs and repeat the movement."
+    "Начните, стоя перед плоской скамьей спиной к ней. Штанга должна лежать рядом с вами на полу.",
+    "Согните колени и возьмитесь за штангу ладонями вниз (пронация), расположив руки шире плечевой ширины, чтобы поднять ее до уровня груди.",
+    "Поднимите штангу над головой и положите её на основание шеи. Одной ногой обопритесь пальцем ноги о скамью. Другая нога остается неподвижной перед вами. Все время держите голову прямо, так как взгляд вниз может нарушить равновесие; также старайтесь держать спину прямой.",
+    "На вдохе медленно опускайте опорную ногу до тех пор, пока бедро не станет параллельным полу. В этот момент колено должно быть над пальцами ног. Ваша грудь должна находиться прямо над серединой вашего бедра.",
+    "Выпрямите ногу, отводя ее обратно в исходное положение на выдохе, используя мышцы квадрицепсов и приводя вперед таз и верхнюю часть тела.",
+    "Повторите упражнение необходимое количество раз.",
+    "Смените опорную ногу и повторите движение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,18 +1,19 @@
 {
-  "name": "Jackknife Sit-Up",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Скручивания «ножницы»",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie flat on the floor (or exercise mat) on your back with your arms extended straight back behind your head and your legs extended also. This will be your starting position.",
-    "As you exhale, bend at the waist while simultaneously raising your legs and arms to meet in a jackknife position. Tip: The legs should be extended and lifted at approximately a 35-45 degree angle from the floor and the arms should be extended and parallel to your legs. The upper torso should be off the floor.",
-    "While inhaling, lower your arms and legs back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте на пол (или коврик для упражнений) спиной, вытянув руки прямо за головой и ноги. Это будет ваше исходное положение.",
+    "Находясь в этом положении, сделайте глубокий вдох. Затем медленно согнувшись в талии, одновременно поднимите ноги и руки так, чтобы они встретились друг с другом (положение «ножницы»). Важно: Ноги должны быть выпрямлены и подняты примерно на 35-45 градусов от пола, а руки – прямые и параллельны ногам. Верхняя часть туловища должна оторваться от пола.",
+    "Находясь в верхней точке движения (в положении «ножницы»), сделайте глубокий вдох.",
+    "Медленно выдохните и вернитесь в исходное положение, опуская ноги и руки вниз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

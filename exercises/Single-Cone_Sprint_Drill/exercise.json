@@ -1,15 +1,22 @@
 {
-  "name": "Single-Cone Sprint Drill",
-  "force": "push",
-  "level": "beginner",
+  "name": "Спринт вокруг конуса: тренировка скорости ног",
+  "force": "сжатие",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
-  "primaryMuscles": ["quadriceps"],
-  "secondaryMuscles": ["calves", "glutes", "hamstrings"],
-  "instructions": [
-    "This drill teaches quick foot action. You need a single cone. Begin standing next to the cone with one arm back and one arm forward.",
-    "Chop the feet as quickly as possible, blocking with the arms. Circle the cone, keep your knees up, with violent foot action.",
-    "Rest after three trips around the cone."
+  "equipment": "другое",
+  "primaryMuscles": [
+    "квадрицепс"
   ],
-  "category": "plyometrics"
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
+  ],
+  "instructions": [
+    "Это упражнение направлено на развитие быстроты движений стопы. Вам понадобится один конус.\nНачните, стоя рядом с конусом, одна рука отведен назад, другая - вперед.",
+    "Как можно быстрее переставляйте ноги, работая ногами и используя руки для баланса. Обогрите конус, высоко поднимая колени при этом, активно двигая стопами.",
+    "Отдыхайте после трех кругов вокруг конуса."
+  ],
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,20 +1,21 @@
 {
-  "name": "Medicine Ball Full Twist",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Поворот с медицинским мячом (вдвоем)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "For this exercise you will need a medicine ball and a partner. Stand back to back with your partner, spaced 2-3 feet apart. This will be your starting position.",
-    "Hold the ball in front of the trunk. Open the hips and turn the shoulders at the same time as your partner.",
-    "For full rotation, you and your partner should twist in the same direction, i.e. counter-clockwise.",
-    "Pass the ball to your partner, and both of you can now twist in the opposite direction to repeat the procedure."
+    "Для выполнения этого упражнения вам понадобится медцинский мяч и партнер. Встаньте спиной к спине, на расстоянии примерно от полуметра до метра друг от друга – это ваша исходная позиция.",
+    "Держите мяч перед собой в области живота. Одновременно разворачивайте бедра и плечи вместе с партнером.",
+    "Для полного поворота вы оба должны вращаться в одном направлении (например, против часовой стрелки).",
+    "Передайте мяч своему партнеру, а затем обои повернитесь в противоположную сторону, чтобы повторить упражнение."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

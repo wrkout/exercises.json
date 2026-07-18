@@ -1,19 +1,20 @@
 {
-  "name": "Cable Rope Overhead Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Разгибание трицепса с тросом стоя, верхний хват",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach a rope to the bottom pulley of the pulley machine.",
-    "Grasping the rope with both hands, extend your arms with your hands directly above your head using a neutral grip (palms facing each other). Your elbows should be in close to your head and the arms should be perpendicular to the floor with the knuckles aimed at the ceiling. This will be your starting position.",
-    "Slowly lower the rope behind your head as you hold the upper arms stationary. Inhale as you perform this movement and pause when your triceps are fully stretched.",
-    "Return to the starting position by flexing your triceps as you breathe out.",
-    "Repeat for the recommended amount of repetitions."
+    "Прикрепите конец троса к нижнему блоку тренажера.",
+    "Возьмитесь за трос обеими руками и выпрямьте руки над головой, используя нейтральный хват (ладони обращены друг к другу). Локти должны быть прижаты к голове, а предплечья перпендикулярны полу, с костяшками пальцев направленными вверх. Это будет ваше исходное положение.",
+    "Медленно опустите трос за голову вниз, удерживая верхнюю часть рук неподвижной. Вдохните во время этого движения и сделайте паузу в самой нижней точке, когда трицепс полностью растянут.",
+    "Вернитесь в исходную позицию, сгибая руки в локтевом суставе на выдохе.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

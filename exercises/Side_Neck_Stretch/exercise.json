@@ -1,16 +1,17 @@
 {
-  "name": "Side Neck Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка боковой поверхности шеи",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "neck"
+    "шея"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start with your shoulders relaxed, gently tilt your head towards your shoulder.",
-    "Assist stretch with a gentle pull on the side of the head."
+    "Начните с расслабленных плечей, осторожно наклоняйте голову в сторону одного из них.",
+    "Усильте растяжку легким потягиванием за ту часть головы, которая находится ближе к руке."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

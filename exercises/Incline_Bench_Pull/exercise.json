@@ -1,24 +1,25 @@
 {
-  "name": "Incline Bench Pull",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Тяга гантелей на скамье с наклоном",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "lats",
-    "shoulders"
+    "широчайшие мышцы спины",
+    "плечи"
   ],
   "instructions": [
-    "Grab a dumbbell in each hand and lie face down on an incline bench that is set to an incline that is approximately 30 degrees.",
-    "Let the arms hang to your sides fully extended as they point to the floor.",
-    "Turn the wrists until your hands have a pronated (palms down) grip.",
-    "Now flare the elbows out. This will be your starting position.",
-    "As you breathe out, start to pull the dumbbells up as if you are doing a reverse bench press. You will do this by bending at the elbows and bringing the upper arms up as you let the forearms hang. Continue this motion until the upper arms are at the same level as your back. Tip: The elbows will come out to the side and your upper arms and torso should make the letter \"T\" at the top of the movement. Hold the contraction at the top for a second.",
-    "Slowly go back down to the starting position as you breathe in.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите по одной гантели в каждую руку и лягте лицом вниз на скамью, установленную под углом примерно 30 градусов.",
+    "Опустите руки вдоль тела так, чтобы они были полностью выпрямлены и касались пола ладонями.",
+    "Поверните запястья таким образом, чтобы ваши кисти смотрели внутрь (ладони обращены вниз).",
+    "Теперь разведите локти в стороны. Это будет ваше исходное положение.",
+    "На выдохе начинайте поднимать гантели вверх, как при выполнении жима штанги лежа хватом сверху. Согните руки в локтях и поднимите верхнюю часть рук, позволяя предплечьям опускаться вниз. Продолжайте движение до тех пор, пока ваши плечи не окажутся на одном уровне со спиной. Совет: Локти должны быть разведены в стороны, а ваша грудь и руки образуют букву \"Т\" в верхней точке движения. Задержитесь в этом положении на секунду.",
+    "Медленно опустите гантели обратно в исходное положение во время вдоха.",
+    "Повторите упражнение необходимое количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

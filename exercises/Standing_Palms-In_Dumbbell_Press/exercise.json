@@ -1,20 +1,21 @@
 {
-  "name": "Standing Palms-In Dumbbell Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим гантелей стоя, ладони внутрь",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Start by having a dumbbell in each hand with your arm fully extended to the side using a neutral grip. Your feet should be shoulder width apart from each other. Now slowly lift the dumbbells up until you create a 90 degree angle with your arms. Note: Your forearms should be perpendicular to the floor. This the starting position.",
-    "Continue to maintain a neutral grip throughout the entire exercise. Slowly lift the dumbbells up until your arms are fully extended.",
-    "While inhaling lower the weights down until your arm is at a 90 degree angle again.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните с того, что возьмите по одной гантели в каждую руку, вытянув руки полностью в стороны нейтральным хватом. Ваши ноги должны быть на ширине плеч друг от друга. Медленно поднимите гантели вверх до тех пор, пока не образуется угол 90 градусов между руками и телом. Обратите внимание: ваши предплечья должны быть перпендикулярны полу. Это исходное положение.",
+    "Сохраняйте нейтральный хват на протяжении всего упражнения. Медленно поднимите гантели вверх до тех пор, пока руки не будут полностью выпрямлены.",
+    "Вдохните и медленно опустите вес вниз, возвращаясь в положение с углом 90 градусов в локтевом суставе.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

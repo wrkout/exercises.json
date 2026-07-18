@@ -1,21 +1,22 @@
 {
-  "name": "Trap Bar Deadlift",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Тяга штанги с платформой (Hex Bar Deadlift)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "For this exercise load a trap bar, also known as a hex bar, to an appropriate weight resting on the ground. Stand in the center of the apparatus and grasp both handles.",
-    "Lower your hips, look forward with your head and keep your chest up.",
-    "Begin the movement by driving through the heels and extend your hips and knees. Avoid rounding your back at all times.",
-    "At the completion of the movement, lower the weight back to the ground under control."
+    "Для выполнения этого упражнения загрузите на специальную штангу-платформу вес, который вы сможете поднять. Поставьте ноги в центр конструкции и возьмитесь за ручки.",
+    "Опустите бедра вниз, смотрите вперед и держите спину прямой.",
+    "Начните движение, отталкиваясь пятками, одновременно разгибая таз и колени. Следите за тем, чтобы ваша спина оставалась ровной на протяжении всего упражнения.",
+    "В конце движения плавно опускайте вес обратно на пол."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

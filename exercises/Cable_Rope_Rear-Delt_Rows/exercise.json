@@ -1,23 +1,24 @@
 {
-  "name": "Cable Rope Rear-Delt Rows",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Тяга блока к плечам с использованием троса",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back"
+    "бицепс",
+    "средняя часть спины"
   ],
   "instructions": [
-    "Sit in the same position on a low pulley row station as you would if you were doing seated cable rows for the back.",
-    "Attach a rope to the pulley and grasp it with an overhand grip. Your arms should be extended and parallel to the floor with the elbows flared out.",
-    "Keep your lower back upright and slide your hips back so that your knees are slightly bent. This will be your starting position.",
-    "Pull the cable attachment towards your upper chest, just below the neck, as you keep your elbows up and out to the sides. Continue this motion as you exhale until the elbows travel slightly behind the back. Tip: Keep your upper arms horizontal, perpendicular to the torso and parallel to the floor throughout the motion.",
-    "Go back to the initial position where the arms are extended and the shoulders are stretched forward. Inhale as you perform this portion of the movement.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на тренажер для тяги верхнего блока так же, как если бы вы выполняли классическую тягу штангой в наклоне.",
+    "Прикрепите трос к блоку и возьмитесь за него хватом сверху. Ваши руки должны быть прямыми и параллельными полу, а локти - разведенными в стороны.",
+    "Сохраняйте ровную спину и слегка согните колени, отводя бедра назад. Это будет ваше исходное положение.",
+    "Подтягивайте трос к верхней части груди, чуть ниже шеи, при этом удерживая предплечья под углом вверх и в стороны. Продолжайте движение на выдохе до тех пор, пока локти не пройдут немного позади корпуса. Совет: Держите верхнюю часть рук горизонтально, перпендикулярно туловищу и параллельно полу во время всего движения.",
+    "Вернитесь в исходное положение с прямыми руками и отведенными назад плечами. Вдохните при выполнении этого этапа упражнения.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

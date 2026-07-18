@@ -1,21 +1,22 @@
 {
-  "name": "Pushups",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
-    "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
-    "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
-    "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+    "Лягте на пол лицом вниз и поставьте руки примерно в 90 сантиметрах друг от друга. Поднимитесь, опираясь на предплечья.",
+    "Затем медленно опускайтесь до тех пор, пока ваша грудь почти не коснется пола, при этом делайте вдох.",
+    "Выдохните и подтяните верхнюю часть тела обратно в исходное положение, напрягая мышцы груди.",
+    "После короткой паузы в верхней точке сделайте небольшую задержку, а затем снова начните опускаться вниз для выполнения необходимого количества повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

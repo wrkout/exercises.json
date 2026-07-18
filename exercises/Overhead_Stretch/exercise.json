@@ -1,21 +1,22 @@
 {
-  "name": "Overhead Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "compound",
+  "name": "Растяжка рук над головой",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "forearms",
-    "lats",
-    "triceps"
+    "грудь",
+    "предплечья",
+    "широчайшие мышцы спины",
+    "трицепс"
   ],
   "instructions": [
-    "Standing straight up, lace your fingers together and open your palms to the ceiling. Keep your shoulders down as you extend your arms up.",
-    "To create a full torso stretch, pull your tailbone down and stabilize your torso as you do this. Stretch the muscles on both the front and the back of the torso."
+    "Встаньте прямо и соедините пальцы, раскрывая ладони вверх к потолку. Держите плечи расслабленными во время подъема.",
+    "Чтобы выполнить растяжку всего торса, втяните копчик вниз и стабилизируйте корпус при этом движении. Растягивайте мышцы как передней, так и задней части туловища."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

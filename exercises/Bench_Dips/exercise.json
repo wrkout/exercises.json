@@ -1,21 +1,22 @@
 {
-  "name": "Bench Dips",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания от скамьи",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "For this exercise you will need to place a bench behind your back. With the bench perpendicular to your body, and while looking away from it, hold on to the bench on its edge with the hands fully extended, separated at shoulder width. The legs will be extended forward, bent at the waist and perpendicular to your torso. This will be your starting position.",
-    "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
-    "Using your triceps to bring your torso up again, lift yourself back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Для выполнения этого упражнения вам понадобится скамейка. Расположите ее позади себя перпендикулярно телу, смотрите в противоположную сторону и ухватитесь за край скамейки обеими руками на ширине плеч, выпрямив руки. Ноги должны быть согнуты в коленях и расположены перед собой под углом 90 градусов к туловищу. Это будет ваша исходная позиция.",
+    "Медленно опускайте тело вниз, делая вдох, сгибая локти до тех пор, пока угол между верхней частью руки и предплечьем не станет немного меньше прямого угла (примерно 90 градусов). Совет: старайтесь держать локти максимально близко к телу на протяжении всего движения. Предплечья должны быть направлены вниз.",
+    "Используя мышцы трицепса, поднимите свое тело обратно в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

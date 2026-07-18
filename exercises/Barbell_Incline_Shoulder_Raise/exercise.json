@@ -1,20 +1,21 @@
 {
-  "name": "Barbell Incline Shoulder Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги на наклонной скамье в поднятии плеч",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "instructions": [
-    "Lie back on an Incline Bench. Using a medium width grip (a grip that is slightly wider than shoulder width), lift the bar from the rack and hold it straight over you with your arms straight. This will be your starting position.",
-    "While keeping the arms straight, lift the bar by protracting your shoulder blades, raising the shoulders from the bench as you breathe out.",
-    "Bring back the bar to the starting position as you breathe in.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте спиной на наклонную скамью. Возьмитесь за гриф средним хватом (немного шире, чем ширина плеч), поднимите его со стоек и удерживайте прямо над собой с выпрямившимися руками. Это будет ваше исходное положение.",
+    "Сохраняя руки прямыми, поднимайте штангу вперед, сводя лопатки вместе и отрывая плечи от скамьи на время выдоха.",
+    "Опустите штангу обратно в исходную позицию во время вдоха.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

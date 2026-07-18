@@ -1,16 +1,19 @@
 {
-  "name": "Calf Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "machine",
-  "primaryMuscles": ["calves"],
+  "name": "Жим для икр",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Adjust the seat so that your legs are only slightly bent in the start position. The balls of your feet should be firmly on the platform.",
-    "Select an appropriate weight, and grasp the handles. This will be your starting position.",
-    "Straighten the legs by extending the knees, just barely lifting the weight from the stack. Your ankle should be fully flexed, toes pointing up. Execute the movement by pressing downward through the balls of your feet as far as possible.",
-    "After a brief pause, reverse the motion and repeat."
+    "Отрегулируйте сиденье так, чтобы ноги были лишь слегка согнуты в исходном положении. Передняя часть стоп должна плотно опираться на платформу.",
+    "Выберите подходящий вес и возьмитесь за рукоятки. Это будет ваше начальное положение.",
+    "Медленно выпрямьте ноги, разгибая колени настолько, чтобы только слегка оторвать груз от штангенмашины. Ваша голеностопная мышца должна быть полностью напряжена, пальцы ног направлены вверх. Выполняйте движение, надавливая пятками на платформу насколько это возможно.",
+    "После короткой паузы вернитесь в исходное положение и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

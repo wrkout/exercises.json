@@ -1,25 +1,26 @@
 {
-  "name": "Box Skip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Прыжок на ящик",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "quadriceps"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "квадрицепс"
   ],
   "instructions": [
-    "You will need several boxes lined up about 8 feet apart.",
-    "Begin facing the first box with one leg slightly behind the other.",
-    "Drive off the back leg, attempting to gain as much height with the hips as possible.",
-    "Immediately upon landing on the box, drive the other leg forward and upward to gain height and distance, leaping from the box. Land between the first two boxes with the same leg that landed on the first box.",
-    "Then, step to the next box and repeat."
+    "Вам понадобятся несколько коробок, расставленных примерно в двух с половиной метрах друг от друга.",
+    "Начните движение перед первой коробкой, поставив одну ногу немного позади другой.",
+    "Оттолкнетесь задней ногой и постарайтесь максимально поднять таз вверх.",
+    "Сразу после приземления на ящик перенесите другую ногу вперед и вверх для увеличения высоты прыжка и расстояния. Отскочите с коробки, приземлитесь между первой и второй коробками той же ногой, которая коснулась первого ящика.",
+    "Затем сделайте шаг к следующей коробке и повторите."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,15 +1,22 @@
 {
   "name": "Stairmaster",
   "force": null,
-  "level": "intermediate",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "machine",
-  "primaryMuscles": ["quadriceps"],
-  "secondaryMuscles": ["calves", "glutes", "hamstrings"],
-  "instructions": [
-    "To begin, step onto the stairmaster and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise.",
-    "Pump your legs up and down in an established rhythm, driving the pedals down but not all the way to the floor. It is recommended that you maintain your grip on the handles so that you don't fall. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
-    "Stairmasters offer convenience, cardiovascular benefits, and usually have less impact than running outside. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "квадрицепс"
   ],
-  "category": "cardio"
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
+  ],
+  "instructions": [
+    "Для начала поднимитесь на тренажер Stairmaster и выберите нужный режим из меню. Вы можете выбрать ручной режим или запустить предустановленную программу. Обычно можно ввести свой возраст и вес, чтобы оценить количество сожженных калорий во время тренировки.",
+    "Ритмично поднимайте ноги вверх и вниз, опускайте педали вниз, но не до самого пола. Рекомендуется держаться за поручни, чтобы избежать падения. Поручни могут использоваться для контроля частоты сердечных сокращений, что поможет вам поддерживать подходящую интенсивность тренировки.",
+    "Тренажеры Stairmaster удобны в использовании и оказывают положительное влияние на работу сердечно-сосудистой системы, при этом обычно создают меньшую нагрузку на суставы по сравнению с бегом. Они часто бывают сложнее других кардиотренажеров. Человек весом 150 фунтов (примерно 68 кг) может потратить более 300 калорий за 30 минут, в то время как при обычной ходьбе тратится около 175 калорий."
+  ],
+  "category": "кардио",
+  "aliases": []
 }

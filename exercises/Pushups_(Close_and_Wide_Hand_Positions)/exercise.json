@@ -1,21 +1,22 @@
 {
-  "name": "Pushups (Close and Wide Hand Positions)",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания с узкой и широкой постановкой рук",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie on the floor face down and body straight with your toes on the floor and the hands wider than shoulder width for a wide hand position and closer than shoulder width for a close hand position. Make sure you are holding your torso up at arms length.",
-    "Lower yourself until your chest almost touches the floor as you inhale.",
-    "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
-    "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    "Лягте на пол лицом вниз, выпрямите тело, поставьте пальцы ног на пол. Расположите руки шире плеч для широкой постановки или уже плечей для узкой постановки. Убедитесь, что ваше туловище находится в прямой линии.",
+    "Медленно опуститесь до тех пор, пока грудь почти не коснется пола, при этом делайте вдох.",
+    "Используя мышцы груди, поднимите верхнюю часть тела обратно в исходное положение и напрягите грудные мышцы. Выдыхайте во время этого движения.",
+    "После короткой паузы в верхней точке повторите движение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

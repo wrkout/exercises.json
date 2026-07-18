@@ -1,21 +1,22 @@
 {
-  "name": "Chest Push with Run Release",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Отжимание с выносом медбола, переход в бег",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Begin in an athletic stance with the knees bent, hips back, and back flat. Hold the medicine ball near your legs. This will be your starting position.",
-    "While taking your first step draw the medicine ball into your chest.",
-    "As you take the second step, explosively push the ball forward, immediately sprinting for 10 yards after the release. If you are really fast, you can catch your own pass!"
+    "Начните из атлетической позиции: колени согнуты, таз отведен назад, спина прямая. Держите медбол возле ног – это ваша исходная позиция.",
+    "Делая первый шаг вперед, подтяните медбол к груди.",
+    "Сделав второй шаг, резко вытолкните медбол вперёд и сразу же перейдите в спринт на 10 ярдов (примерно 9 метров) после отпускания мяча. Если у вас достаточно скорости, попробуйте поймать свой собственный пас!"
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,18 +1,24 @@
 {
-  "name": "Decline Dumbbell Bench Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Secure your legs at the end of the decline bench and lie down with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
-    "Once you are laying down, move the dumbbells in front of you at shoulder width.",
-    "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
-    "Bring down the weights slowly to your side as you breathe out. Keep full control of the dumbbells at all times. Tip: Throughout the motion, the forearms should always be perpendicular to the floor.",
-    "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up..",
-    "Repeat the movement for the prescribed amount of repetitions of your training program."
+  "name": "Жим штанги на скамье с наклоном вниз",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Надежно зафиксируйте ноги в конце скамьи, расположенной под углом. Лягте так, чтобы по одной гантели находилась над каждой ногой.",
+    "Опустив гантели на бедра, переместите их вперед до уровня плеч.",
+    "Поверните кисти рук наружу (ладони должны быть обращены от вас). Это будет ваше исходное положение.",
+    "Медленно опускайте гантели к бокам, выдыхая. Всегда сохраняйте полный контроль над движением гантелей. Важно: на протяжении всего движения предплечья должны оставаться перпендикулярными полу.",
+    "Выполните толчок вверх за счет мышц груди, выдохнув. Зафиксируйте руки в верхнем положении, максимально сожмите грудные мышцы и удерживайте это положение одну секунду, затем медленно опустите гантели вниз. Важно: время на фазу подъема должно быть как минимум вдвое меньше времени на фазу спуска.",
+    "Повторите упражнение необходимое количество раз согласно вашей тренировочной программе."
+  ],
+  "category": "сила",
+  "aliases": []
 }

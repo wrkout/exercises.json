@@ -1,15 +1,18 @@
 {
-  "name": "Prone Manual Hamstring",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Ручное сгибание ног лежа на животе",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["hamstrings"],
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "You will need a partner for this exercise. Lay face down with your legs straight. Your assistant will place their hand on your heel.",
-    "To begin, flex the knee to curl your leg up. Your partner should provide resistance, starting light and increasing the pressure as the movement is completed. Communicate with your partner to monitor appropriate resistance levels.",
-    "Pause at the top, returning the leg to the starting position as your partner provides resistance going the other direction."
+    "Для выполнения этого упражнения вам понадобится партнер. Лягте лицом вниз, выпрямив ноги. Ваш помощник положит руку на вашу пятку.",
+    "Чтобы начать, согните колено и поднимите ногу вверх. Ваша помощь должна оказывать сопротивление, начиная с небольшого усилия и постепенно увеличивая давление по мере выполнения движения. Общайтесь с партнером для контроля уровня нагрузки.",
+    "Задержитесь в верхней точке, затем медленно опустите ногу обратно в исходное положение, пока ваш партнер оказывает сопротивление."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

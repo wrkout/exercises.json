@@ -1,22 +1,23 @@
 {
-  "name": "Bench Sprint",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Спринт на скамье",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Stand on the ground with one foot resting on a bench or box with your heel close to the edge.",
-    "Push off with your foot on top of the bench, extending through the hip and knee.",
-    "Land with the opposite foot on top of the box, returning your other foot back to the start position.",
-    "Continue alternating from one foot to another to complete the set."
+    "Встаньте на пол, поставив одну ногу на скамейку или ящик пяткой близко к краю.",
+    "Оттолкнитесь от ноги, находящейся сверху, выпрямивая бедро и колено.",
+    "Поставьте противоположную ногу наверх коробки/скамьи, одновременно возвращая другую ногу в исходное положение.",
+    "Продолжайте чередование ног для выполнения всего подхода."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

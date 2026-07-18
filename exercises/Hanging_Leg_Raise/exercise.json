@@ -1,18 +1,19 @@
 {
-  "name": "Hanging Leg Raise",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Подъем ног в висе",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Hang from a chin-up bar with both arms extended at arms length in top of you using either a wide grip or a medium grip. The legs should be straight down with the pelvis rolled slightly backwards. This will be your starting position.",
-    "Raise your legs until the torso makes a 90-degree angle with the legs. Exhale as you perform this movement and hold the contraction for a second or so.",
-    "Go back slowly to the starting position as you breathe in.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмитесь за перекладину для подтягиваний обоими руками, вытянув руки вперед. Ноги должны быть прямыми и свисать вниз, слегка отведя таз назад. Это будет ваше исходное положение.",
+    "Медленно поднимайте ноги вверх до тех пор, пока туловище не образует угол 90 градусов с ногами. Выдохните во время этого движения и задержитесь в верхней точке на секунду-другую.",
+    "Плавно опустите ноги обратно в исходную позицию, делая вдох.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

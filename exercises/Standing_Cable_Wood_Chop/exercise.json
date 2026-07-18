@@ -1,20 +1,25 @@
 {
-  "name": "Standing Cable Wood Chop",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
-  "primaryMuscles": ["abdominals"],
-  "secondaryMuscles": ["shoulders"],
-  "instructions": [
-    "Connect a standard handle to a tower, and move the cable to the highest pulley position.",
-    "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
-    "With your feet positioned shoulder width apart, reach upward with your other hand and grab the handle with both hands. Your arms should still be fully extended.",
-    "In one motion, pull the handle down and across your body to your front knee while rotating your torso.",
-    "Keep your back and arms straight and core tight while you pivot your back foot and bend your knees to get a full range of motion.",
-    "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
-    "Repeat to failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+  "name": "Тяга кабеля стоя «рубка дрова»",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "пресс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи"
+  ],
+  "instructions": [
+    "Подсоедините стандартную рукоятку к тренажеру и переместите кабель в верхнюю позицию блока.",
+    "Повернитесь боком к блоку, возьмите рукоятку одной рукой и отойдите от тренажера на расстояние примерно равное длине вашей руки. Между вами и блоком должна быть небольшая нагрузка на кабеле. Ваша вытянутая рука должна находиться в одну линию с тросом.",
+    "Расположите ноги на ширину плеч, поднимитесь другой рукой вверх и возьмите рукоятку обеими руками. Ваши руки все еще должны быть полностью выпрямлены.",
+    "Одним движением опустите рукоятку вниз и перекрестите ее перед телом к колену, одновременно поворачивая корпус.",
+    "Держите спину прямой, не сгибайте локти и напрягите мышцы кора. Поворот стопы назад и небольшой наклон в коленных суставах помогут вам выполнить упражнение полностью.",
+    "Сохраняйте устойчивое положение тела и прямые руки. Медленно вернитесь в исходное положение контролируемым образом.",
+    "Повторяйте до тех пор, пока не почувствуете усталость.",
+    "Затем перейдите на другую сторону и повторите ту же последовательность движений."
+  ],
+  "category": "сила",
+  "aliases": []
 }

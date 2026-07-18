@@ -1,25 +1,26 @@
 {
-  "name": "One-Arm Dumbbell Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Тяга одной рукой с гантелями",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats",
-    "shoulders"
+    "бицепс",
+    "широчайшие мышцы спины",
+    "плечи"
   ],
   "instructions": [
-    "Choose a flat bench and place a dumbbell on each side of it.",
-    "Place the right leg on top of the end of the bench, bend your torso forward from the waist until your upper body is parallel to the floor, and place your right hand on the other end of the bench for support.",
-    "Use the left hand to pick up the dumbbell on the floor and hold the weight while keeping your lower back straight. The palm of the hand should be facing your torso. This will be your starting position.",
-    "Pull the resistance straight up to the side of your chest, keeping your upper arm close to your side and keeping the torso stationary. Breathe out as you perform this step. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. Also, make sure that the force is performed with the back muscles and not the arms. Finally, the upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the dumbbell; therefore do not try to pull the dumbbell up using the forearms.",
-    "Lower the resistance straight down to the starting position. Breathe in as you perform this step.",
-    "Repeat the movement for the specified amount of repetitions.",
-    "Switch sides and repeat again with the other arm."
+    "Выберите скамью, положите погантель на каждую сторону.",
+    "Поставьте правую ногу сверху на конец скамейки. Наклонитесь вперед от талии так, чтобы верхняя часть тела была параллельна полу, и поставьте правый руку для опоры на другой край скамейки.",
+    "Левой рукой поднимите гантелю с пола и удерживайте вес, сохраняйте прямую спину. Ладонь должна быть обращена к корпусу. Это ваша исходная позиция.",
+    "Подтяните груз прямо вверх до уровня боковой части груди, при этом верхняя часть руки остается близко к телу, а корпус остаётся неподвижным. Выдыхайте во время выполнения этого шага. Совет: Сосредоточьтесь на сокращении мышц спины в момент максимального сжатия. Также убедитесь, что усилие прилагается за счет мышц спины, а не рук. Кроме того, верхняя часть туловища должна оставаться неподвижной, двигаться только руки. Предплечья должны выполнять лишь функцию удержания гантели; поэтому избегайте попыток подтягивать груз с помощью предплечий.",
+    "Опустите груз обратно в исходное положение прямо вниз. Вдыхайте во время выполнения этого шага.",
+    "Повторите упражнение указанное количество раз.",
+    "Перейдите на другую сторону и повторите то же самое другой рукой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

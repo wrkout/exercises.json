@@ -1,17 +1,23 @@
 {
-  "name": "Dumbbell Bench Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Lie down on a flat bench with a dumbbell in each hand resting on top of your thighs. The palms of your hands will be facing each other.",
-    "Then, using your thighs to help raise the dumbbells up, lift the dumbbells one at a time so that you can hold them in front of you at shoulder width.",
-    "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. The dumbbells should be just to the sides of your chest, with your upper arm and forearm creating a 90 degree angle. Be sure to maintain full control of the dumbbells at all times. This will be your starting position.",
-    "Then, as you breathe out, use your chest to push the dumbbells up. Lock your arms at the top of the lift and squeeze your chest, hold for a second and then begin coming down slowly. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
-    "Repeat the movement for the prescribed amount of repetitions of your training program."
+  "name": "Жим штанги лежа с гантелями",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Лягте на скамью, расположив по одной гантели в каждой руке так, чтобы они опирались на ваши бедра. Ладони должны быть обращены друг к другу.",
+    "Затем используйте свои бедра для подъема гантелей и поднимите их одну за другой вперед, удерживая перед собой на ширине плеч.",
+    "Когда вы окажетесь в положении с разведенными руками на уровне плеч, поверните запястья так, чтобы ладони были обращены от вас. Гантели должны находиться по бокам груди, образуя угол 90 градусов между верхней частью руки и предплечьем. Важно сохранять полный контроль над гантелями в течение всего упражнения.",
+    "Затем сделайте выдох и используйте мышцы груди для подъема гантелей вверх. Зафиксируйте положение рук вверху, напрягите мышцы груди на секунду, а затем медленно опустите вес вниз. Совет: Идеально, если время опускания веса будет примерно вдвое больше времени поднятия.",
+    "Повторите упражнение необходимое количество раз согласно вашей тренировочной программе."
+  ],
+  "category": "сила",
+  "aliases": []
 }

@@ -1,14 +1,20 @@
 {
-  "name": "Upward Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Вытягивание рук вверх",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["chest", "lats"],
-  "instructions": [
-    "Extend both hands straight above your head, palms touching.",
-    "Slowly push your hands up and back, keeping your back straight."
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "грудь",
+    "широчайшие мышцы спины"
+  ],
+  "instructions": [
+    "Растяните обе руки прямо над головой, ладони соприкасаются.",
+    "Медленно поднимите и отведите руки назад, сохраняя прямую спину."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

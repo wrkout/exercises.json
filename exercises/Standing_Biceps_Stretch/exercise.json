@@ -1,19 +1,20 @@
 {
-  "name": "Standing Biceps Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Растяжка бицепса стоя",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Clasp your hands behind your back with your palms together, straighten arms and then rotate them so your palms face downward.",
-    "Raise your arms up and hold until you feel a stretch in your biceps."
+    "Соедините руки за спиной, ладони должны быть вместе. Выпрямите руки и затем поверните их так, чтобы ваши ладони были обращены вниз.",
+    "Поднимите руки вверх и удерживайте это положение до тех пор, пока не почувствуете растяжение в бицепсах."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

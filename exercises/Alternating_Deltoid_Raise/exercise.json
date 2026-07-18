@@ -1,19 +1,20 @@
 {
-  "name": "Alternating Deltoid Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Чередуемые подъемы гантелей для дельтовидных мышц",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "In a standing position, hold a pair of dumbbells at your side.",
-    "Keeping your elbows slightly bent, raise the weights directly in front of you to shoulder height, avoiding any swinging or cheating.",
-    "Return the weights to your side.",
-    "On the next repetition, raise the weights laterally, raising them out to your side to about shoulder height.",
-    "Return the weights to the starting position and continue alternating to the front and side."
+    "Встаньте прямо, держа по одной гантели в каждой руке вдоль тела.",
+    "Сохраняя легкий изгиб локтей, поднимайте одну гантель вперед до уровня плеча, избегая рывков и нечестных движений.",
+    "Опустите гантелю вниз к исходной позиции.",
+    "На следующем повторении поднимите другую гантель в сторону на высоту примерно до уровня плеча.",
+    "Верните вес обратно в начальное положение и продолжайте чередовать подъемы вперед и назад."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

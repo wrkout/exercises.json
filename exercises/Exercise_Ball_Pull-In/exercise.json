@@ -1,19 +1,20 @@
 {
-  "name": "Exercise Ball Pull-In",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "exercise ball",
+  "name": "Подтягивание коленей к груди с использованием фитбола",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "фитнес-мяч",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Place an exercise ball nearby and lay on the floor in front of it with your hands on the floor shoulder width apart in a push-up position.",
-    "Now place your lower shins on top of an exercise ball. Tip: At this point your legs should be fully extended with the shins on top of the ball and the upper body should be in a push-up type of position being supported by your two extended arms in front of you. This will be your starting position.",
-    "While keeping your back completely straight and the upper body stationary, pull your knees in towards your chest as you exhale, allowing the ball to roll forward under your ankles. Squeeze your abs and hold that position for a second.",
-    "Now slowly straighten your legs, rolling the ball back to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Положите фитбол рядом и лягте на пол перед ним, расположив руки на полу примерно на ширине плеч в позиции для отжиманий.",
+    "Теперь поместите нижнюю часть голени на верхнюю поверхность фитбола. Совет: В этой исходной точке ваши ноги должны быть полностью выпрямлены, а стопы находятся сверху мяча, при этом ваше тело находится в положении, напоминающем упор лежа (отжимание), опираясь двумя прямыми руками.",
+    "Сохраняя спину прямой и верхнюю часть тела неподвижной, подтяните колени к груди на выдохе, позволяя фитболу откатиться вперед из-под щиколоток. Напрягите мышцы пресса и удерживайте это положение в течение секунды.",
+    "Медленно верните ноги в исходное положение, откатывая мяч назад при вдыхании.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

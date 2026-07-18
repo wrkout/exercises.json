@@ -1,17 +1,18 @@
 {
-  "name": "Lying Bent Leg Groin",
-  "force": "static",
-  "level": "expert",
+  "name": "Растяжка внутренней поверхности бедра лежа",
+  "force": "статическая",
+  "level": "эксперт",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your back with your knees bent and the soles of the feet pressed together. Have your partner hold your knees. This will be your starting position.",
-    "Attempt to squeeze your knees together, while your partner prevents any movement from occurring.",
-    "After 10-20 seconds, relax your muscles as your partner gently pushes your knees towards the floor. Be sure to inform your helper when the stretch is adequate to prevent injury or overstretching."
+    "Лягте на спину, согни колени и соедините подошвы ног вместе. Ваш партнер должен удерживать ваши колени.",
+    "Попытайтесь свести свои колени друг к другу, в то время как ваш партнер не позволяет им двигаться.",
+    "Через 10-20 секунд расслабьте мышцы, а ваш партнер осторожно надавливает на коленки вниз. Обязательно сообщите своему помощнику о том моменте, когда растяжка становится достаточной, чтобы избежать травм или чрезмерного напряжения."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

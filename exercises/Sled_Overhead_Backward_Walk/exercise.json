@@ -1,15 +1,22 @@
 {
-  "name": "Sled Overhead Backward Walk",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["calves", "middle back", "quadriceps"],
-  "instructions": [
-    "Attach dual handles to a sled connected by a rope or chain. Load the sled to a light weight.",
-    "Face the sled, backing up until there is some tension in the line. Hold your hands directly above your head with your elbows extended. This will be your starting position.",
-    "Walk backwards, keeping your arms raised above your head. Avoid jerky movements."
+  "name": "Ходьба спиной с отягощенным полозом над головой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "икры",
+    "средняя часть спины",
+    "квадрицепс"
+  ],
+  "instructions": [
+    "Прикрепите две ручки к полозу, соединенному веревкой или цепью. Загрузите на полоз небольшой вес.",
+    "Встаньте лицом к полозу и отойдите назад до тех пор, пока не появится небольшое напряжение в тросе/цепи. Удерживайте руки прямо над головой с выпрямленными локтями – это ваша исходная позиция.",
+    "Делайте шаги спиной вперед, удерживая прямые руки поднятыми над головой. Избегайте резких движений."
+  ],
+  "category": "сила",
+  "aliases": []
 }

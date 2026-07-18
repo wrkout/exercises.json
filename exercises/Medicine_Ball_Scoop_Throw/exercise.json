@@ -1,21 +1,22 @@
 {
-  "name": "Medicine Ball Scoop Throw",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Бросок мяча для функциональных тренировок",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "hamstrings",
-    "quadriceps"
+    "пресс",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Assume a semisquat stance with a medicine ball in your hands. Your arms should hang so the ball is near your feet.",
-    "Begin by thrusting the hips forward as you extend through the legs, jumping up.",
-    "As you do, swing your arms up and over your head, keeping them extended, releasing the ball at the peak of your movement. The goal is to throw the ball the greatest distance behind you."
+    "Примите полуприсед с медицинским (функциональным) мячом в руках. Ваши руки должны быть опущены, и шар находится возле ваших ног.",
+    "Начните движение вперед бедрами, одновременно выпрямляя ноги и совершая прыжок вверх.",
+    "Одновременно поднимите руки над головой, сохраняя их прямыми, и отбросьте мяч в верхней точке движения. Цель - бросить мяч на максимально возможное расстояние назад."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

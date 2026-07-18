@@ -1,20 +1,21 @@
 {
-  "name": "Thigh Abductor",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "machine",
+  "name": "Разгибатель бедра",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "abductors"
+    "отводящие мышцы"
   ],
   "secondaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "instructions": [
-    "To begin, sit down on the abductor machine and select a weight you are comfortable with. When your legs are positioned properly, grip the handles on each side. Your entire upper body (from the waist up) should be stationary. This is the starting position.",
-    "Slowly press against the machine with your legs to move them away from each other while exhaling.",
-    "Feel the contraction for a second and begin to move your legs back to the starting position while breathing in. Note: Remember to keep your upper body stationary to prevent any injuries from occurring.",
-    "Repeat for the recommended amount of repetitions."
+    "Для начала сядьте на тренажер для разведения ног и выберите вес, с которым вам комфортно. Убедитесь, что ваши ноги расположены правильно, затем возьмитесь за рукоятки по обе стороны от сиденья. Ваше верхнее тело должно оставаться неподвижным.",
+    "Медленно надавливайте ногами на тренажер, чтобы развести их в сторону, выдыхая при этом.",
+    "Почувствуйте напряжение мышц и затем медленно верните ноги обратно в исходное положение, делая вдох. Важно: Следите за тем, чтобы ваше верхнее тело оставалось неподвижным во время выполнения упражнения, это поможет избежать травм.",
+    "Выполняйте необходимое количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

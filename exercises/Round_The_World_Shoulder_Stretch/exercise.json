@@ -1,20 +1,21 @@
 {
-  "name": "Round The World Shoulder Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка плеч «Вокруг света»",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "chest"
+    "бицепс",
+    "грудь"
   ],
   "instructions": [
-    "Stand up straight with your legs together, holding a bodybar or broomstick.",
-    "Hold the pole behind your hips with a wider than shoulder width grip. Your palms should be down and your thumbs facing out.",
-    "Slowly lift your arms up behind your head. Don't force it if it gets hard to lift further."
+    "Встаньте прямо, ноги вместе, держа в руках штангу (или палку для подметания).",
+    "Держите перекладину позади бедер хватом шире ширины плеч. Ладони должны быть обращены вниз, а большие пальцы – наружу.",
+    "Медленно поднимайте руки назад за голову. Не делайте резких движений и не напрягайтесь, если почувствуете затруднения при подъеме."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

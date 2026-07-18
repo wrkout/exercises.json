@@ -1,24 +1,25 @@
 {
-  "name": "Chair Squat",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Приседания с грифом на спине",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, first set the bar to a position that best matches your height. Once the bar is loaded, step under it and position it across the back of your shoulders.",
-    "Take the bar with your hands facing forward, unlock it and lift it off the rack by extending your legs.",
-    "Move your feet forward about 18 inches in front of the bar. Position your legs using a shoulder width stance with the toes slightly pointed out. Look forward at all times and maintain a neutral or slightly arched spine. This will be your starting position.",
-    "Slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper and lower leg breaks 90 degrees.",
-    "Begin to raise the bar as you exhale by pushing the floor with the heels of your feet, extending the knees and returning to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Для начала установите гриф так, чтобы его положение соответствовало вашему росту. Загрузите вес на гриф, пройдите под ним и положите его на верхнюю часть спины.",
+    "Возьмитесь за гриф ладонями вперед, разблокируйте предохранители и снимите гриф со стоек, выпрямляя ноги.",
+    "Сделайте шаг вперёд примерно на 45 сантиметров от грифа. Расположите ноги на ширине плеч, слегка поворачивая носки наружу. Смотрите прямо перед собой и сохраняйте нейтральную или немного прогнутую спину. Это будет ваша исходная позиция.",
+    "Медленно опускайтесь вниз, сгибая колени, при этом удерживайте прямую осанку и смотрите вперед. Продолжайте движение до тех пор, пока угол между верхней и нижней частью бедра не станет 90 градусов или чуть больше.",
+    "Начните подниматься вверх, выдыхая, отталкиваясь пятками от пола, разгибая колени и возвращаясь в исходное положение.",
+    "Повторите упражнение необходимое количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,14 +1,17 @@
 {
-  "name": "Front Leg Raises",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Подъемы прямой ноги вперед",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "body only",
-  "primaryMuscles": ["hamstrings"],
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand next to a chair or other support, holding on with one hand.",
-    "Swing your leg forward, keeping the leg straight. Continue with a downward swing, bringing the leg as far back as your flexibility allows. Repeat 5-10 times, and then switch legs."
+    "Встаньте рядом со стулом или другой опорой и упритесь одной рукой.",
+    "Раскачайте ногу вперёд, держа её выпрямленной. Продолжите движение вниз, отводя ногу настолько далеко назад, насколько позволяет ваша гибкость. Повторите 5-10 раз, затем смените ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Split Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Выпрыгивание с разделением ног",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
-    "Ensure that the front knee is over the midline of the foot.",
-    "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
-    "As you jump, bring your feet together, and move them back to their initial positions as you land.",
-    "Absorb the impact by reverting back to the starting position."
+    "Примите позицию приседания: одна нога выставлена вперед, колено согнуто, заднее колено почти касается пола.",
+    "Убедитесь, что переднее колено находится над серединой стопы.",
+    "Одновременно выпрямьте обе ноги и совершите максимально высокий прыжок, активно работая руками для увеличения высоты.",
+    "Во время прыжка сведите вместе ноги и верните их в исходное положение при приземлении.",
+    "Смягчите удар при приземлении, возвращаясь в начальную позицию."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

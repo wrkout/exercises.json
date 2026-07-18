@@ -1,20 +1,21 @@
 {
-  "name": "Standing Two-Arm Overhead Throw",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Подъем и бросок мяча над головой двумя руками стоя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest",
-    "lats"
+    "грудь",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Stand with your feet shoulder width apart holding a medicine ball in both hands. To begin, reach the medicine ball deep behind your head as you bend the knees slightly and lean back.",
-    "Violently throw the ball forward, flexing at the hip and using your whole body to complete the movement.",
-    "The medicine ball can be thrown to a partner or to a wall, receiving it as it bounces back."
+    "Встаньте с ногами на ширине плеч, держа в обеих руках медицинский мяч. В начале движения опустите мяч как можно ниже за голову, слегка согнув колени и откинувшись назад.",
+    "Резко бросьте мяч вперед, используя силу бедра и вовлекая все тело для выполнения этого движения.",
+    "Мяч может быть брошен партнеру или в стену с последующим возвратом."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

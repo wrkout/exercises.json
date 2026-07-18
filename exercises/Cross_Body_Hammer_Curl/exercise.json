@@ -1,20 +1,21 @@
 {
-  "name": "Cross Body Hammer Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Сгибание рук с гантелями поперек тела (молотком)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Stand up straight with a dumbbell in each hand. Your hands should be down at your side with your palms facing in.",
-    "While keeping your palms facing in and without twisting your arm, curl the dumbbell of the right arm up towards your left shoulder as you exhale. Touch the top of the dumbbell to your shoulder and hold the contraction for a second.",
-    "Slowly lower the dumbbell along the same path as you inhale and then repeat the same movement for the left arm.",
-    "Continue alternating in this fashion until the recommended amount of repetitions is performed for each arm."
+    "Встаньте прямо, держа по однойгантели в каждой руке. Ваши руки должны быть опущены вниз вдоль корпуса, ладони обращены внутрь.",
+    "Сохраняя положение ладоней и не поворачивая руку, поднимите гантель правой рукой вверх к левому плечу на выдохе. Коснитесь верхней частью гантели вашего плеча и задержитесь в этом положении на секунду.",
+    "Медленно опустите гантель вниз по тому же пути, как при подъеме, затем сделайте то же самое для левой руки.",
+    "Продолжайте чередовать движения до выполнения рекомендованного количества повторений для каждой руки."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

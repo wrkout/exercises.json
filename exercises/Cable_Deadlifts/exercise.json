@@ -1,23 +1,24 @@
 {
-  "name": "Cable Deadlifts",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Становая тяга в кроссовере",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Move the cables to the bottom of the towers and select an appropriate weight. Stand directly in between the uprights.",
-    "To begin, squat down be flexing your hips and knees until you can reach the handles.",
-    "After grasping them, begin your ascent. Driving through your heels extend your hips and knees keeping your hands hanging at your side. Keep your head and chest up throughout the movement.",
-    "After reaching a full standing position, Return to the starting position and repeat."
+    "Установите нижние блоки в самое низ и выберите подходящий вес. Встаньте прямо между стойками тренажера.",
+    "Для начала присядьте, сгибая таз и колени так, чтобы дотянуться до рукояток.",
+    "После того как возьметесь за них, начинайте подъем. Выталкивая вес пятками, выпрямите бедра и колени; руки должны быть опущены по бокам. Держите голову и грудную клетку поднятыми на протяжении всего движения.",
+    "Достигнув полного вертикального положения, вернитесь в исходное положение и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

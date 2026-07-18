@@ -1,20 +1,21 @@
 {
-  "name": "Chair Leg Extended Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Растяжка для мышц задней поверхности бедра (выпрямная)",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "instructions": [
-    "Sit upright in a chair and grip the seat on the sides.",
-    "Raise one leg, extending the knee, flexing the ankle as you do so.",
-    "Slowly move that leg outward as far as you can, and then back to the center and down.",
-    "Repeat for your other leg."
+    "Сядьте прямо на стул и ухватитесь за сиденье с обеих сторон.",
+    "Поднимите одну ногу, вытянув колено назад и согнув стопу в голеностопном суставе.",
+    "Медленно отведите эту ногу как можно дальше в сторону, затем верните ее обратно к центру и опустите вниз.",
+    "Повторите упражнение для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,18 +1,19 @@
 {
-  "name": "Standing Rope Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Скручивание с тросом стоя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach a rope to a high pulley and select an appropriate weight.",
-    "Stand with your back to the cable tower. Take the rope with both hands over your shoulders, holding it to your upper chest. This will be your starting position.",
-    "Perform the movement by flexing the spine, crunching the weight down as far as you can.",
-    "Hold the peak contraction for a moment before returning to the starting position."
+    "Прикрепите трос к верхнему блоку и выберите подходящий вес.",
+    "Встаньте спиной к тренажеру. Возьмитесь за трос обеими руками, перекидывая его через плечо так, чтобы он находился у верхней части груди. Это будет ваша исходная позиция.",
+    "Выполняйте упражнение, сгибая позвоночник и опуская вес настолько низко, насколько это возможно.",
+    "Задержитесь в максимально сокращенном положении на мгновение перед возвращением в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

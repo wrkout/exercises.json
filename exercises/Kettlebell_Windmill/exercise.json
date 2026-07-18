@@ -1,22 +1,23 @@
 {
-  "name": "Kettlebell Windmill",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Кеттельбелл Виндмил",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "triceps"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Place a kettlebell in front of your lead foot and clean and press it overhead with your opposite arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so, so that the palm faces forward. Press it overhead by extending the elbow.",
-    "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Turn your feet out at a forty-five degree angle from the arm with the locked out kettlebell. Bending at the hip to one side, sticking your butt out, slowly lean until you can touch the floor with your free hand. Keep your eyes on the kettlebell that you hold over your head at all times.",
-    "Pause for a second after reaching the ground and reverse the motion back to the starting position."
+    "Поставьте гирю перед ведущей стопой и выполните становую тягу, а затем подъем над головой противоположной рукой. Поднимите гирю к плечу, используя силу ног и бедер, одновременно отводя ее в сторону ладони вперед. Выпрямите запястье во время этого движения.",
+    "В течение всего упражнения держите руку с гирей вытянутой. Отведите ягодицы в направлении руки над головой. Разверните стопы на сорок пять градусов от стороны руки, удерживающей гирю. Медленно наклоняйтесь к одной стороне, отведя таз назад и касаясь пола свободной рукой. Все время следите за положением гири над собой.",
+    "Задержитесь в нижней точке на секунду, затем медленно вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,25 +1,28 @@
 {
-  "name": "One-Arm Side Deadlift",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["quadriceps"],
+  "name": "Однорукий боковой становой подъем",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [
-    "abdominals",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "traps"
+    "пресс",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "Stand to the side of a barbell next to its center. Bend your knees and lower your body until you are able to reach the barbell.",
-    "Grasp the bar as if you were grabbing a briefcase (palms facing you since the bar is sideways). You may need a wrist wrap if you are using a significant amount of weight. This is your starting position.",
-    "Use your legs to help lift the barbell up while exhaling. Your arms should extend fully as bring the barbell up until you are in a standing position.",
-    "Slowly bring the barbell back down while inhaling. Tip: Make sure to bend your knees while lowering the weight to avoid any injury from occurring.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch arms and repeat the movement."
+    "Встаньте сбоку от штанги, рядом с ее центром. Согните колени и опуститесь вниз до тех пор, пока не сможете достать до штанги.",
+    "Возьмитесь за перекладину так, как будто держите портфель (ладони обращены к себе, поскольку штанга находится в горизонтальном положении). Возможно, вам понадобится накладка для запястья, если вы используете значительный вес. Это ваше исходное положение.",
+    "Используйте ноги, чтобы поднять штангу вверх, одновременно выдыхая. Ваши руки должны полностью разогнуться по мере подъема штанги до вертикального положения.",
+    "Медленно опустите штангу вниз, втягивая воздух. Совет: Обязательно согните колени при опускании веса, чтобы избежать травм.",
+    "Повторите упражнение необходимое количество раз.",
+    "Смените руку и повторите движение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

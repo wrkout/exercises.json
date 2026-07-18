@@ -1,22 +1,23 @@
 {
-  "name": "Dumbbell Rear Lunge",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Выпады назад с гантелями",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
-    "Step backward with your right leg around two feet or so from the left foot and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Tip: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground. Keep the torso upright during the lunge; flexible hip flexors are important. A long lunge emphasizes the Gluteus Maximus; a short lunge emphasizes Quadriceps.",
-    "Push up and go back to the starting position as you exhale. Tip: Use the ball of your feet to push in order to accentuate the quadriceps. To focus on the glutes, press with your heels.",
-    "Now repeat with the opposite leg."
+    "Встаньте прямо, держа по однойгантели в каждой руке вдоль тела. Это ваша исходная позиция.",
+    "Сделайте шаг правой ногой назад примерно на полметра от левой ноги и опуститесь вниз, сохраняя прямую спину и равновесие. Вдохните во время спуска. Совет: Как и при выполнении других упражнений, не позволяйте колену выходить вперед за носки, чтобы избежать чрезмерной нагрузки на сустав. Убедитесь, что передняя часть голени перпендикулярна полу. Держите корпус прямым во время выпада; гибкие мышцы тазобедренного сгибателя важны для правильной техники. Большой шаг при выпаде акцентирует работу ягодичных мышц (большая ягодичная), а короткий - четырехглавой мышцы бедра.",
+    "Поднимитесь обратно в исходное положение, выдохните. Совет: Используйте подушечки стоп для отталкивания, чтобы больше задействовать переднюю часть бедра. Чтобы акцентировать работу ягодичных мышц, надавливайте на пятки.",
+    "Повторите то же самое левой ногой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

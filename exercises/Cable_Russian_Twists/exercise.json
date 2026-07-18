@@ -1,21 +1,22 @@
 {
-  "name": "Cable Russian Twists",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Трос для скручиваний в стиле русского поворота",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect a standard handle attachment, and position the cable to a middle pulley position.",
-    "Lie on a stability ball perpendicular to the cable and grab the handle with one hand. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable.",
-    "Grab the handle with both hands and fully extend your arms above your chest. You hands should be directly in-line with the pulley. If not, adjust the pulley up or down until they are.",
-    "Keep your hips elevated and abs engaged. Rotate your torso away from the pulley for a full-quarter rotation. Your body should be flat from head to knees.",
-    "Pause for a moment and in a slow and controlled manner reset to the starting position. You should still have side tension on the cable in the resting position.",
-    "Repeat the same movement to failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+    "Подсоедините стандартную рукоятку к тросу, установите кабель на среднюю позицию штанги.",
+    "Лягте спиной перпендикулярно кабелю на фитбол и возьмитесь за рукоятку одной рукой. Ваше тело должно находиться примерно на расстоянии вытянутой руки от блока с грузом, при этом трос должен быть слегка напряжен.",
+    "Возьмитесь за рукоятку обеими руками и полностью разогните руки над грудью. Ваши ладони должны располагаться прямо напротив штанги. Если это не так, отрегулируйте положение штанги вверх или вниз до достижения правильного положения.",
+    "Сохраняйте приподнятые бедра и напряженные мышцы живота. Поворачивайте корпус в сторону от блока на четверть оборота. Ваше тело должно быть прямым от головы до коленей.",
+    "На мгновение задержитесь, а затем медленно и контролируемо вернитесь в исходное положение. В начальном положении трос должен оставаться слегка напряженным сбоку.",
+    "Повторяйте упражнение до отказа.",
+    "Затем перейдите на другую сторону и повторите ту же последовательность движений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

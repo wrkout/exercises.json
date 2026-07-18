@@ -1,19 +1,20 @@
 {
-  "name": "Isometric Neck Exercise - Front And Back",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Изометрическое упражнение для шеи - передняя и задняя поверхности",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "neck"
+    "шея"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "With your head and neck in a neutral position (normal position with head erect facing forward), place both of your hands on the front side of your head.",
-    "Now gently push forward as you contract the neck muscles but resisting any movement of your head. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
-    "Hold for the recommended number of seconds.",
-    "Now release the tension slowly.",
-    "Rest for the recommended amount of time and repeat with your hands placed on the back side of your head."
+    "Начните в нейтральном положении головы, когда она прямо смотрит вперед. Положите обе руки на переднюю часть головы.",
+    "Аккуратно надавливайте вперёд, напрягая мышцы шеи, но при этом сопротивляйтесь любому движению головой. Начинайте с небольшого напряжения и постепенно увеличивайте его. Дышите ровно во время выполнения этого упражнения.",
+    "Удерживайте это положение в течение рекомендованного времени.",
+    "Медленно ослабьте напряжение.",
+    "Отдохните указанное количество времени, а затем повторите упражнение, положив руки на заднюю часть головы."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

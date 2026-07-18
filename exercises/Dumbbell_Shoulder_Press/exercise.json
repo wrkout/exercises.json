@@ -1,22 +1,23 @@
 {
-  "name": "Dumbbell Shoulder Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим штанги стоя (или сидя) с гантелями",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "While holding a dumbbell in each hand, sit on a military press bench or utility bench that has back support. Place the dumbbells upright on top of your thighs.",
-    "Now raise the dumbbells to shoulder height one at a time using your thighs to help propel them up into position.",
-    "Make sure to rotate your wrists so that the palms of your hands are facing forward. This is your starting position.",
-    "Now, exhale and push the dumbbells upward until they touch at the top.",
-    "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите по одной гантели в каждую руку и сядьте на скамью для жима со спиной или универсальную скамью, обеспечивающую поддержку. Поставьте гантели вертикально поверх своих бедер.",
+    "Теперь поднимайте гантели к уровню плеч одну за другой, используя свои бедра как опору для подъема в исходное положение.",
+    "Убедитесь, что поворачиваете запястья так, чтобы ладони были обращены вперед. Это ваше начальное положение.",
+    "Выдохните и поднимите гантели вверх до соприкосновения друг с другом (в верхней точке).",
+    "Затем сделайте небольшую паузу в верхнем положении, а после этого медленно опустите вес обратно в исходное положение на выдохе.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

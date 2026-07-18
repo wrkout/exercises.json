@@ -1,27 +1,28 @@
 {
-  "name": "Power Snatch",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Рывок",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "lower back",
-    "quadriceps",
-    "shoulders",
-    "traps",
-    "triceps"
+    "икры",
+    "ягодицы",
+    "поясница",
+    "квадрицепс",
+    "плечи",
+    "трапеции",
+    "трицепс"
   ],
   "instructions": [
-    "Begin with a loaded barbell on the floor. The bar should be close to or touching the shins, and a wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
-    "Begin the first pull by driving through the front of the heels, raising the bar from the ground. The back angle should stay the same until the bar passes the knees.",
-    "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
-    "As you move your feet into the receiving position, a slightly wider position, pull yourself below the bar as you elevate the bar overhead. The bar should be received in a partial squat. Continue raising the bar to the overhead position, receiving the bar locked out overhead.",
-    "Return to a standing position with the weight over head."
+    "Начните с штанги на полу. Штанга должна находиться близко к голеням или касаться их, при этом хват должен быть широким. Ноги должны располагаться прямо под бедрами, а стопы слегка развернуты наружу по мере необходимости. Опустите таз вниз, сохраняя прямую спину и смотря вперед. Лопатки должны находиться чуть впереди штанги. Это будет исходное положение.",
+    "Начните первый этап движения, отталкиваясь передней частью пяток и поднимая штангу с пола вверх. Угол наклона корпуса должен оставаться неизменным до тех пор, пока штанга не пройдет мимо коленей.",
+    "Перейдите к второму этапу движения, выпрямляясь в бедрах, коленных суставах и голеностопе, максимально быстро поднимая штангу вверх. Штанга должна находиться близко к телу. В момент максимального разгибания сделайте мах плечами и позвольте локтям согнуться.",
+    "Перемещая ноги в положение для приема (слегка более широкое), подтянитесь под штангу, одновременно поднимая ее над головой. Штанга должна быть принята в частичном приседании. Продолжите движение вверх, фиксируя вес прямо над головой.",
+    "Вернитесь в исходное стоячее положение с весом над головой."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

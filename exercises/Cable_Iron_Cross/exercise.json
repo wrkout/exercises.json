@@ -1,17 +1,20 @@
 {
-  "name": "Cable Iron Cross",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["chest"],
+  "name": "Тяга кроссовера на блоках",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "грудь"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.",
-    "Stand directly between both pulleys with your arms extended out to your sides. Your head and chest should be up while your arms form a \"T\". This will be your starting position.",
-    "Keeping the elbows extended, pull your arms straight to your sides.",
-    "Return your arms back to the starting position after a pause at the peak contraction.",
-    "Continue the movement for the prescribed number of repetitions."
+    "Начните с установки блоков в верхнее положение, выберите необходимый вес и возьмите по одной ручке в каждую руку.",
+    "Встаньте прямо между двумя блоками так, чтобы ваши руки были прямыми и расположены вдоль тела. Ваша голова и грудь должны быть подняты, а руки образуют букву \"Т\". Это будет ваше исходное положение.",
+    "Сохраняя локти выпрямленными, потяните ручки в стороны от себя.",
+    "Вернитесь к исходному положению после небольшой паузы на пике сокращения мышц.",
+    "Повторяйте упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

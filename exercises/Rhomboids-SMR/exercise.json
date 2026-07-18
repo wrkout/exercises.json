@@ -1,14 +1,19 @@
 {
-  "name": "Rhomboids-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Ромбовидные мышцы - самомассаж",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "foam roll",
-  "primaryMuscles": ["middle back"],
-  "secondaryMuscles": ["traps"],
-  "instructions": [
-    "Lay down with your back on the floor. Place a foam roll underneath your upper back, and cross your arms in front of you, protracting your shoulders. This will be your starting position.",
-    "Raise your hips off of the ground, placing your weight onto the foam roll. Shift your weight to one side at a time, rolling over your middle and upper back. Pause at points of tension for 10-30 seconds."
+  "equipment": "валик для МФР",
+  "primaryMuscles": [
+    "средняя часть спины"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "трапеции"
+  ],
+  "instructions": [
+    "Лягте на пол спиной. Поместите ролик для массажа под верхнюю часть вашей спины и скрести́те руки перед собой, отводя плечи вперед (протракция). Это будет ваша исходная позиция.",
+    "Поднимите бедра над полом, перенося вес тела на ролик для массажа. Переносите свой вес то в одну сторону, то в другую, прорабатывая среднюю и верхнюю часть спины роликом. Останавливайтесь в местах напряжения на 10-30 секунд."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,18 +1,19 @@
 {
-  "name": "Overhead Slam",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Удар мячом о землю над головой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Hold a medine ball with both hands and stand with your feet at shoulder width. This will be your starting position.",
-    "Initiate the countermovement by raising the ball above your head and fully extending your body.",
-    "Reverse the motion, slamming the ball into the ground directly in front of you as hard as you can.",
-    "Receive the ball with both hands on the bounce and repeat the movement."
+    "Возьмите медицинский мяч обеими руками и встаньте, расставив ноги на ширине плеч. Это ваша исходная позиция.",
+    "Начинайте движение, поднимая мяч вверх над головой, максимально выпрямляясь во всем теле.",
+    "Резко опустите мяч вниз, ударяя им об пол прямо перед собой с максимальной силой.",
+    "Поймайте мяч обеими руками после отскока и повторите упражнение."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

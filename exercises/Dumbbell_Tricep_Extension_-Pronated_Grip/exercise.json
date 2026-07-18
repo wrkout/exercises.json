@@ -1,18 +1,19 @@
 {
-  "name": "Dumbbell Tricep Extension -Pronated Grip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Разгибание рук с гантелями на трицепс (ладони вперед)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie down on a flat bench holding two dumbbells directly above your shoulders. Your arms should be fully extended and form a 90 degree angle from your torso and the floor.",
-    "The palms of your hands should be facing forward, and your elbows should be tucked in. This will be your starting position.",
-    "Now, inhale and slowly lower the dumbbells until they are near your ears. Be sure to keep your upper arms stationary and your elbows tucked in.",
-    "Then, exhale and use your triceps to return the weight to the starting position."
+    "Лягте плашмя на скамью, держа в руках по одной гантели прямо над плечами. Ваши руки должны быть полностью выпрямлены и образовывать угол 90 градусов относительно вашего торса и пола.",
+    "Ладонями вверх, локти прижаты к телу – это ваша исходная позиция.",
+    "Наберите воздух и медленно опускайте гантели вниз до уровня ушей. Следите за тем, чтобы верхняя часть рук оставалась неподвижной, а локти были плотно прижатыми к корпусу.",
+    "Выдохните и используйте мышцы трицепса, чтобы вернуть вес в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

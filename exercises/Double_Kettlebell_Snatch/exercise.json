@@ -1,21 +1,22 @@
 {
-  "name": "Double Kettlebell Snatch",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Двойной рывок гирей",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Place two kettlebells behind your feet. Bend your knees and sit back to pick up the kettlebells.",
-    "Swing the kettlebells between your legs forcefully and reverse the direction.",
-    "Drive through with your hips and lock the ketttlebells overhead in one uninterrupted motion."
+    "Поставьте две гири позади себя, согните колени и присядьте, чтобы взять их в руки.",
+    "Резко раскачайте гири между ногами, затем измените направление движения.",
+    "Выпрямитесь за счет силы бедер и поднимите обе гири над головой одним непрерывным движением."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

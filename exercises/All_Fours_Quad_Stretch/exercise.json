@@ -1,19 +1,20 @@
 {
-  "name": "All Fours Quad Stretch",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Растяжка квадрицепса в упоре на четвереньках",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "body only",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "instructions": [
-    "Start off on your hands and knees, then lift your leg off the floor and hold the foot with your hand.",
-    "Use your hand to hold the foot or ankle, keeping the knee fully flexed, stretching the quadriceps and hip flexors.",
-    "Focus on extending your hips, thrusting them towards the floor. Hold for 10-20 seconds and then switch sides."
+    "Начните, приняв положение стоя на коленях и вытянув руки вперед. Затем поднимите одну ногу от пола и удерживайте стопу рукой.",
+    "Используйте руку для удержания ступни или голеностопа, при этом полностью согнутое колено должно обеспечивать растяжение квадрицепса и мышц сгибателей бедра.",
+    "Сосредоточьтесь на том, чтобы выпятить таз вперед в направлении пола. Задержите это положение на 10-20 секунд, затем повторите упражнение для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

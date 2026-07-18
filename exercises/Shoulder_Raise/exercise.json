@@ -1,17 +1,18 @@
 {
-  "name": "Shoulder Raise",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Подъем плеч",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Relax your arms to your sides and raise your shoulders up toward your ears, then back down."
+    "Расслабьте руки и поднимите плечи вверх к ушам, затем медленно опустите их вниз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

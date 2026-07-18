@@ -1,22 +1,23 @@
 {
-  "name": "Single-Leg Stride Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Выпрыгивание с разведением ног у коробки",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Stand to the side of a box with your inside foot on top of it, close to the edge.",
-    "Begin by swinging the arms upward as you push through the top leg, jumping upward as high as possible. Attempt to drive the opposite knee upward.",
-    "Land in the same position that you started, using your inside leg to decelerate the impact."
+    "Встаньте рядом с ящиком так, чтобы одна нога стояла на нем, близко к краю.",
+    "Начните движение махом рук вверх и одновременно отталкивайтесь верхней ногой, прыгая как можно выше. Попытайтесь поднять противоположную коленную чашечку максимально высоко.",
+    "Приземлитесь в исходное положение, используя опорную ногу для смягчения удара."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

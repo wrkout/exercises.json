@@ -1,25 +1,26 @@
 {
-  "name": "Box Squat with Bands",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседания с коробкой и резинками",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Begin in a power rack with a box at the appropriate height behind you. Set up the bands on the sleeves, secured to either band pegs, the rack, or dumbbells so that there is appropriate tension. If dumbbells are used, secure them so that they don't move. Also, ensure that the dumbbells you are using are heavy enough for the bands that you are using. Additional plates can be used to hold the dumbbells down. If more tension is needed, you can either widen the base on the floor or choke the bands. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
-    "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
-    "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
-    "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe. Use care to return the barbell to the rack."
+    "Начните в стойке для приседаний со скамьей (коробкой) на подходящей высоте позади вас. Закрепите резинки на грифе, зафиксировав их к специальным креплениям, стойке или гантелям таким образом, чтобы обеспечить необходимое сопротивление. Если используются гантели, убедитесь, что они надежно закреплены и не двигаются. Также важно использовать достаточно тяжелые гантели для выбранного уровня натяжения резинок. Дополнительные блины можно использовать для удержания гантелей в нужном положении. Для увеличения напряжения резинки можно расположить шире или ближе к телу.",
+    "Начните, пройдя под грифом и положив его на верхнюю часть спины (трапециевидные мышцы). Сведите лопатки вместе и поверните предплечья вперед, стараясь зафиксировать гриф. Аккуратно снимите штангу со стоек, создавая небольшую дугообразную форму в пояснице, и отойдите назад на исходное расстояние. Расставьте ноги шире для большей нагрузки на заднюю поверхность бедра (ягодицы), приводящие мышцы и подколенные сухожилия или уже – для большего развития квадрицепсов. Держите голову прямо.",
+    "Напрягите спину, плечи и корпус, вытолкните колени вперед и начните приседать. Отводите таз назад до тех пор, пока не сядете на скамью (коробку). Идеально, чтобы ваши голени были перпендикулярны полу. Пауза в нижней точке – расслабьте сгибатели бедра. Не отталкивайтесь резко от коробки.",
+    "Сохраняя вес на пятках и продолжая выводить колени вперед, поднимитесь вверх со скамьи (коробки), ведя движение головой. Продолжайте подниматься, сохраняя напряжение во всем теле. Аккуратно верните штангу обратно в стойку."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

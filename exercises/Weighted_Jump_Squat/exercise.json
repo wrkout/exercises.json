@@ -1,23 +1,24 @@
 {
-  "name": "Weighted Jump Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседания с отягощением",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Position a lightly loaded barbell across the back of your shoulders. You could also use a weighted vest, sandbag, or other type of resistance for this exercise.",
-    "The weight should be light enough that it doesn't slow you down significantly. Your feet should be just outside of shoulder width with your head and chest up. This will be your starting position.",
-    "Using a countermovement, squat partially down and immediately reverse your direction to explode off of the ground, extending through your hips, knees, and ankles. Maintain good posture throughout the jump.",
-    "As you return to the ground, absorb the impact through your legs."
+    "Поместите штангу небольшого веса на спину (на плечи). Также можно использовать жилет-отягoщение, мешок с песком или другой вид утяжелителя.",
+    "Вес должен быть таким, чтобы он не сильно замедлял вас. Ваши ноги должны стоять чуть шире ширины ваших плеч, а голова и грудь - подняты. Это ваша исходная позиция.",
+    "Используя движение вниз (приседание), сразу же измените направление движения и резко выпрыгните вверх, максимально напрягая мышцы бедер, коленей и голеностопа. Сохраняйте правильную осанку во время прыжка.",
+    "При приземлении смягчите удар ногами."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

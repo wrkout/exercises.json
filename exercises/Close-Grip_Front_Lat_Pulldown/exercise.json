@@ -1,24 +1,25 @@
 {
-  "name": "Close-Grip Front Lat Pulldown",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Тяга верхнего блока к груди узким хватом",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back",
-    "shoulders"
+    "бицепс",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
-    "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
-    "As you have both arms extended in front of you - while holding the bar at the chosen grip width - bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
-    "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary (only the arms should move). The forearms should do no other work except for holding the bar; therefore do not try to pull the bar down using the forearms.",
-    "After a second in the contracted position, while squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
-    "6. Repeat this motion for the prescribed amount of repetitions."
+    "Сядьте на тренажер для тяг с широтой перекладиной, прикрепленной к верхней части. Отрегулируйте упор для коленей в соответствии со своим ростом. Эти опоры не должны позволять вашему телу подниматься под действием сопротивления.",
+    "Возьмитесь за перекладину ладонями вперед с хватом, соответствующим выбранной ширине хвата. Обратите внимание на захват: при широком хвате руки находятся шире плеч; при среднем - на уровне плеч; при узком - уже плечей.",
+    "Вытяните обе руки перед собой и слегка отклонитесь назад (примерно на 30 градусов), создавая небольшой изгиб в пояснице, выпятите грудь. Это ваше исходное положение.",
+    "Находясь в этом положении, медленно опустите перекладину вниз к верхней части грудной клетки, сводя лопатки и опуская верхнюю часть рук назад. Важно: сосредоточьтесь на сокращении мышц спины при достижении максимальной точки сжатия. Верхняя часть туловища должна оставаться неподвижной (только руки двигаются). Предплечья должны выполнять только функцию удержания перекладины, не участвуя в движении.",
+    "Задержите это положение на секунду, максимально сводя лопатки вместе, затем медленно поднимитесь обратно в исходное положение, полностью выпрямляясь и растягивая мышцы широчайших. Вдохните во время этого этапа движения.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,22 +1,25 @@
 {
-  "name": "Bent Press",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["abdominals"],
+  "name": "Жим гири в наклоне",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "quadriceps",
-    "shoulders",
-    "triceps"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "квадрицепс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so. This will be your starting position.",
-    "Begin my leaning to the side opposite the kettlebell, continuing until you are able to touch the ground with your free hand, keeping your eyes on the kettlebell. As you do so, press the weight vertically be extending through the elbow, keeping your arm perpendicular to the ground.",
-    "Return to an upright position, with the kettlebell above your head. Return the kettlebell to the shoulder and repeat for the desired number of repetitions."
+    "Поднимите гирю к плечу, используя энергию ног и бедер. Во время подъема поверните запястье таким образом, чтобы вес распределился равномерно. Это будет ваша исходная позиция.",
+    "Наклоняйтесь в сторону от гири до тех пор, пока не сможете коснуться земли свободной рукой, при этом следите за положением гири. Одновременно выпрямляйте руку в локте и поднимайте вес вертикально вверх, удерживая предплечье перпендикулярно полу.",
+    "Вернитесь в исходное положение, держа гирю над головой. Опустите гирю обратно к плечу и повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

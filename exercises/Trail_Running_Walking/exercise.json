@@ -1,20 +1,21 @@
 {
-  "name": "Trail Running/Walking",
+  "name": "Бег или ходьба по пересеченной местности",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Running or hiking on trails will get the blood pumping and heart beating almost immediately. Make sure you have good shoes. While you use the muscles in your calves and buttocks to pull yourself up a hill, the knees, joints and ankles absorb the bulk of the pounding coming back down. Take smaller steps as you walk downhill, keep your knees bent to reduce the impact and slow down to avoid falling.",
-    "A 150 lb person can burn over 200 calories for 30 minutes walking uphill, compared to 175 on a flat surface. If running the trail, a 150 lb person can burn well over 500 calories in 30 minutes."
+    "Занятия бегом или пешими прогулками по тропам быстро активизируют кровообращение и увеличивают частоту сердечных сокращений. Обязательно используйте удобную обувь, подходящую для бездорожья. При подъеме в гору вы задействуете мышцы икр и ягодиц, а при спуске колени, суставы и лодыжки испытывают основную нагрузку от ударов. Делайте более короткие шаги во время спуска по склону, слегка согните ноги для уменьшения нагрузки на суставы и замедлите темп, чтобы избежать падения.",
+    "Человек весом 68 кг может потратить больше 200 калорий за 30 минут ходьбы в гору, тогда как при передвижении по ровной поверхности – около 175. Если бежать по тропе, человек с тем же весом (68 кг) может сжечь более 500 калорий всего за 30 минут."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

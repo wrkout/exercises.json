@@ -1,24 +1,25 @@
 {
-  "name": "Snatch Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга-рыв (Snatch Deadlift)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "quadriceps",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "The snatch deadlift strengthens the first pull of the snatch. Begin with a wide snatch grip with the barbell placed on the platform. The feet should be directly under the hips, with the feet turned out. Squat down to the bar, keeping the back in absolute extension with the head facing forward.",
-    "Initiate the movement by driving through the heels, raising the hips. The back angle should remain the same until the bar passes the knees.",
-    "At that point, drive your hips through the bar as you lay back. Return the bar to the platform by reversing the motion."
+    "Упражнение \"тяга-рыв\" укрепляет первую фазу рывка гири или штанги. Начните с широкого хвата, как при выполнении тягового упражнения, расположив гриф на платформе. Ноги должны быть расположены прямо под бедрами, слегка развернутыми наружу. Присядьте к грифу, сохраняя прямую спину и смотря вперед.",
+    "Начинайте движение, отталкиваясь пятками и поднимая таз. Угол наклона корпуса должен оставаться неизменным до тех пор, пока гриф не пройдет мимо коленей.",
+    "В этот момент активно прогнитесь в пояснице и подтянете грудь к грифу, выполняя фазу рывка. Верните штангу на платформу, плавно возвращая движение назад."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

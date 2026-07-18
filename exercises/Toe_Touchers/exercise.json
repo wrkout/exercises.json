@@ -1,20 +1,21 @@
 {
-  "name": "Toe Touchers",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Прикосновения к носкам",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, lie down on the floor or an exercise mat with your back pressed against the floor. Your arms should be lying across your sides with the palms facing down.",
-    "Your legs should be touching each other. Slowly elevate your legs up in the air until they are almost perpendicular to the floor with a slight bend at the knees. Your feet should be parallel to the floor.",
-    "Move your arms so that they are fully extended at a 45 degree angle from the floor. This is the starting position.",
-    "While keeping your lower back pressed against the floor, slowly lift your torso and use your hands to try and touch your toes. Remember to exhale while perform this part of the exercise.",
-    "Slowly begin to lower your torso and arms back down to the starting position while inhaling. Remember to keep your arms straight out pointing towards your toes.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, лежа на полу или коврике для упражнений так, чтобы спина касалась пола. Ваши руки должны быть вытянуты вдоль тела с ладонями вниз.",
+    "Ваши ноги соединены вместе. Медленно поднимите ноги вверх в воздух до тех пор, пока они не станут почти перпендикулярными полу, слегка согнутыми в коленях. Ваше стопы должны быть параллельны полу.",
+    "Вытяните руки так, чтобы они образовали угол 45 градусов от пола. Это исходное положение.",
+    "Сохраняя поясницу прижатой к полу, медленно поднимите верхнюю часть тела и используйте руки, чтобы коснуться носков на обуви или пальцев ног (если вы занимаетесь без них). Не забывайте делать вдох во время этого этапа упражнения.",
+    "Медленно опуститесь обратно в исходное положение, одновременно делая глубокий вдох. Следите за тем, чтобы ваши руки оставались прямыми и направленными к ногам/носкам.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

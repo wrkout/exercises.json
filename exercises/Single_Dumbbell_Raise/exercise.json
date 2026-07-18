@@ -1,20 +1,21 @@
 {
-  "name": "Single Dumbbell Raise",
+  "name": "Подъем гантели одной рукой",
   "force": null,
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "traps"
+    "предплечья",
+    "трапеции"
   ],
   "instructions": [
-    "With a wide stance, hold a dumbell with both hands, grasping the head of the dumbbell instead of the handle. Your arms should be extended and hanging at the waist. This will be your starting position.",
-    "Raise the weight until it is above shoulder level, keeping your arms extended. Your torso and hips should remain stationary throughout the movement.",
-    "Return to the starting position and repeat for the recommended amount of repetitions."
+    "Встаньте широко расставив ноги, удерживайте гантель обеими руками за головку (не за ручку). Ваши руки должны быть выпрямлены и опущены вниз вдоль тела. Это исходное положение.",
+    "Медленно поднимите вес до уровня плеч или чуть выше, сохраняя прямые руки. Ваше туловище и бедра остаются неподвижными на протяжении всего движения.",
+    "Вернитесь в исходную позицию и повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

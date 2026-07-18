@@ -1,0 +1,3494 @@
+{
+  "exercises\\3_4_Sit-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\90_90_Hamstring\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ab_Crunch_Machine\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ab_Roller\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Adductor\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Adductor_Groin\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Advanced_Kettlebell_Windmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Air_Bike\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\All_Fours_Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternate_Hammer_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternate_Heel_Touchers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternate_Incline_Dumbbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternate_Leg_Diagonal_Bound\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Cable_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Deltoid_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Hang_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Kettlebell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Kettlebell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Alternating_Renegade_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ankle_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ankle_On_The_Knee\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Anterior_Tibialis-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Anti-Gravity_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Arm_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Arnold_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Around_The_Worlds\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Atlas_Stone_Trainer\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Atlas_Stones\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Axle_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Back_Flyes_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Backward_Drag\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Backward_Medicine_Ball_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Balance_Board\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ball_Leg_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Assisted_Pull-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Good_Morning\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Good_Morning_(Pull_Through)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Hip_Adductions\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Pull_Apart\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Band_Skull_Crusher\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Ab_Rollout\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Ab_Rollout_-_On_Knees\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Bench_Press_-_Medium_Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Curls_Lying_Against_An_Incline\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Full_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Glute_Bridge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Guillotine_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Hack_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Hip_Thrust\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Incline_Bench_Press_-_Medium_Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Incline_Shoulder_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Rear_Delt_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Rollout_from_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Seated_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Shrug_Behind_The_Back\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Side_Bend\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Side_Split_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Squat_To_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Step_Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Barbell_Walking_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Battling_Ropes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bear_Crawl_Sled_Drags\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Behind_Head_Chest_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Dips\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Press_-_Powerlifting\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Press_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Press_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bench_Sprint\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent-Arm_Barbell_Pullover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent-Arm_Dumbbell_Pullover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent-Knee_Hip_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Barbell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Low-Pulley_Side_Lateral\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_One-Arm_Long_Bar_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Two-Arm_Long_Bar_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Two-Dumbbell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Over_Two-Dumbbell_Row_With_Palms_In\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bent_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bicycling\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bicycling,_Stationary\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Board_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Body-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Body_Tricep_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bodyweight_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bodyweight_Mid_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bodyweight_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bodyweight_Walking_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bosu_Ball_Cable_Crunch_With_Side_Bends\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bottoms-Up_Clean_From_The_Hang_Position\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bottoms_Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Box_Jump_(Multiple_Response)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Box_Skip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Box_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Box_Squat_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Box_Squat_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Brachialis-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Bradford_Rocky_Presses\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Butt-Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Butt_Lift_(Bridge)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Butterfly\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Crossover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Deadlifts\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Hammer_Curls_-_Rope_Attachment\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Hip_Adduction\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Incline_Pushdown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Incline_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Internal_Rotation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Iron_Cross\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Judo_Flip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Lying_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_One_Arm_Tricep_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Preacher_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Rear_Delt_Fly\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Reverse_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Rope_Overhead_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Rope_Rear-Delt_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Russian_Twists\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Seated_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Seated_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Shrugs\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cable_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf-Machine_Shoulder_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Press_On_The_Leg_Press_Machine\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Raise_On_A_Dumbbell\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Raises_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Stretch_Elbows_Against_Wall\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calf_Stretch_Hands_Against_Wall\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Calves-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Car_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Car_Drivers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Carioca_Quick_Step\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cat_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Catch_and_Overhead_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chain_Handle_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chain_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chair_Leg_Extended_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chair_Lower_Back_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chair_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chair_Upper_Body_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_And_Front_Of_Shoulder_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_Push_(multiple_response)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_Push_(single_response)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_Push_from_3_point_stance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_Push_with_Run_Release\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chest_Stretch_on_Stability_Ball\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Child's_Pose\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chin-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Chin_To_Chest_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Circus_Bell\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_and_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_and_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_from_Blocks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clean_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Clock_Push-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_Barbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_EZ-Bar_Curl_with_Band\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_EZ-Bar_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_EZ_Bar_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_Front_Lat_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_Push-Up_off_of_a_Dumbbell\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Close-Grip_Standing_Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cocoons\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Conan's_Wheel\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Concentration_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cross-Body_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cross_Body_Hammer_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cross_Over_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Crossover_Reverse_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Crucifix\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Crunch_-_Hands_Overhead\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Crunch_-_Legs_On_Exercise_Ball\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Crunches\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Cuban_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dancer's_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dead_Bug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Deadlift_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Deadlift_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Barbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Close-Grip_Bench_To_Skull_Crusher\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Dumbbell_Bench_Press\\exercise.json": {
+    "status": "degraded",
+    "reason": "после --fix: в оригинале 'dumbbell', а в названии перевода — 'barbell' (перепутан инвентарь)"
+  },
+  "exercises\\Decline_Dumbbell_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_EZ_Bar_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Oblique_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Push-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Reverse_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Decline_Smith_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Deficit_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Depth_Jump_Leap\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dip_Machine\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dips_-_Chest_Version\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dips_-_Triceps_Version\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Donkey_Calf_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Kettlebell_Alternating_Hang_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Kettlebell_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Kettlebell_Push_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Kettlebell_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Kettlebell_Windmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Double_Leg_Butt_Kick\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Downward_Facing_Balance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Drag_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Drop_Push\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Alternate_Bicep_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Bench_Press_with_Neutral_Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Bicep_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Incline_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Incline_Shoulder_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Lunges\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Lying_One-Arm_Rear_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Lying_Pronation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Lying_Rear_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Lying_Supination\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_One-Arm_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_One-Arm_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_One-Arm_Upright_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Prone_Incline_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Rear_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Scaption\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Seated_Box_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Seated_One-Leg_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Side_Bend\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Squat_To_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Step_Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dumbbell_Tricep_Extension_-Pronated_Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dynamic_Back_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Dynamic_Chest_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elbow_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elbow_to_Knee\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elbows_Back\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elevated_Back_Lunge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elevated_Cable_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Elliptical_Trainer\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Exercise_Ball_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Exercise_Ball_Pull-In\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Extended_Range_One-Arm_Kettlebell_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\External_Rotation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\External_Rotation_with_Band\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\External_Rotation_with_Cable\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\EZ-Bar_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\EZ-Bar_Skullcrusher\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Face_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Farmer's_Walk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Fast_Skipping\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Finger_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Flat_Bench_Cable_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Flat_Bench_Leg_Pull-In\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Flat_Bench_Lying_Leg_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Flexor_Incline_Dumbbell_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Floor_Glute-Ham_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Floor_Press_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Flutter_Kicks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Foot-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Forward_Drag_with_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Frankenstein_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Freehand_Jump_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Frog_Hops\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Frog_Sit-Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Barbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Barbell_Squat_To_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Box_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Cable_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Cone_Hops_(or_hurdle_hops)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Dumbbell_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Incline_Dumbbell_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Leg_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Plate_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Raise_And_Pullover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Squat_(Clean_Grip)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Squats_With_Two_Kettlebells\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Front_Two-Dumbbell_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Full_Range-Of-Motion_Lat_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Gironda_Sternum_Chins\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Glute_Ham_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Glute_Kickback\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Goblet_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Good_Morning\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Good_Morning_off_Pins\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Gorilla_Chin_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Groin_and_Back_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Groiners\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hack_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hammer_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hammer_Grip_Incline_DB_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hamstring-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hamstring_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Handstand_Push-Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hang_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hang_Clean_-_Below_the_Knees\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hang_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hang_Snatch_-_Below_Knees\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hanging_Bar_Good_Morning\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hanging_Leg_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hanging_Pike\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Heaving_Snatch_Balance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Heavy_Bag_Thrust\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\High_Cable_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hip_Circles_(prone)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hip_Extension_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hip_Flexion_with_Band\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hip_Lift_with_Band\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hug_A_Ball\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hug_Knees_To_Chest\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hurdle_Hops\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hyperextensions_(Back_Extensions)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Hyperextensions_With_No_Hyperextension_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Iliotibial_Tract-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Inchworm\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Barbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Bench_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Cable_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Cable_Flye\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Dumbbell_Bench_With_Palms_Facing_In\\exercise.json": {
+    "status": "degraded",
+    "reason": "после --fix: в оригинале 'dumbbell', а в названии перевода — 'barbell' (перепутан инвентарь)"
+  },
+  "exercises\\Incline_Dumbbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Dumbbell_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Dumbbell_Flyes_-_With_A_Twist\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Dumbbell_Press\\exercise.json": {
+    "status": "degraded",
+    "reason": "после --fix: в оригинале 'dumbbell', а в названии перевода — 'barbell' (перепутан инвентарь)"
+  },
+  "exercises\\Incline_Hammer_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Inner_Biceps_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up_Close-Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up_Depth_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up_Medium\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up_Reverse_Grip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Incline_Push-Up_Wide\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Intermediate_Groin_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Intermediate_Hip_Flexor_and_Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Internal_Rotation_with_Band\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Inverted_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Inverted_Row_with_Straps\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Iron_Cross\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Iron_Crosses_(stretch)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Isometric_Chest_Squeezes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Isometric_Neck_Exercise_-_Front_And_Back\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Isometric_Neck_Exercise_-_Sides\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Isometric_Wipers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\IT_Band_and_Glute_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Jackknife_Sit-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Janda_Sit-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Jefferson_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Jerk_Balance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Jerk_Dip_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\JM_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Jogging,_Treadmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Keg_Load\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Arnold_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Dead_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Figure_8\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Hang_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_One-Legged_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Pass_Between_The_Legs\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Pirate_Ships\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Pistol_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Seated_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Seesaw_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Sumo_High_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Thruster\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Turkish_Get-Up_(Lunge_style)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Turkish_Get-Up_(Squat_style)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kettlebell_Windmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kipping_Muscle_Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Knee_Across_The_Body\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Knee_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Knee_Hip_Raise_On_Parallel_Bars\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Knee_Tuck_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Arm_Drill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Cable_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Forearm_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_High_Pulley_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Hip_Flexor\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Jump_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Single-Arm_High_Pulley_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Kneeling_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Landmine_180's\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Landmine_Linear_Jammer\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lateral_Bound\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lateral_Box_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lateral_Cone_Hops\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lateral_Raise_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Latissimus_Dorsi-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg-Over_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg-Up_Hamstring_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg_Extensions\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg_Lift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leg_Pull-In\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Decline_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_High_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Incline_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Iso_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Leverage_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Linear_3-Part_Start_Technique\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Linear_Acceleration_Wall_Drill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Linear_Depth_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Log_Lift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\London_Bridges\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Looking_At_Ceiling\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Low_Cable_Crossover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Low_Cable_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Low_Pulley_Row_To_Neck\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lower_Back-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lower_Back_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lunge_Pass_Through\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lunge_Sprint\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Bent_Leg_Groin\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Cable_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Cambered_Barbell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Close-Grip_Bar_Curl_On_High_Pulley\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Close-Grip_Barbell_Triceps_Press_To_Chin\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Crossover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Dumbbell_Tricep_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Face_Down_Plate_Neck_Resistance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Face_Up_Plate_Neck_Resistance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Glute\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Hamstring\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_High_Bench_Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Leg_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Machine_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_One-Arm_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Prone_Quadriceps\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Rear_Delt_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Supine_Dumbbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_T-Bar_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Lying_Triceps_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Machine_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Machine_Bicep_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Machine_Preacher_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Machine_Shoulder_(Military)_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Machine_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Medicine_Ball_Chest_Pass\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Medicine_Ball_Full_Twist\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Medicine_Ball_Scoop_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Middle_Back_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Middle_Back_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Mixed_Grip_Chin\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Monster_Walk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Mountain_Climbers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Moving_Claw_Series\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Muscle_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Muscle_Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Narrow_Stance_Hack_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Narrow_Stance_Leg_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Narrow_Stance_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Natural_Glute_Ham_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Neck-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Neck_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Oblique_Crunches\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Oblique_Crunches_-_On_The_Floor\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Olympic_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\On-Your-Back_Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\On_Your_Side_Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Dumbbell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Flat_Bench_Dumbbell_Flye\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_High-Pulley_Cable_Side_Bends\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Incline_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Clean_and_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Military_Press_To_The_Side\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Para_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Push_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Split_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Split_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Kettlebell_Swings\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Long_Bar_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Medicine_Ball_Slam\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Open_Palm_Kettlebell_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Overhead_Kettlebell_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Side_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Arm_Side_Laterals\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One-Legged_Cable_Kickback\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Against_Wall\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Chin-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Dumbbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Dumbbell_Preacher_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Floor_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Lat_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Pronated_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Arm_Supinated_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Half_Locust\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Handed_Hang\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Knee_To_Chest\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\One_Leg_Barbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Open_Palm_Kettlebell_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Otis-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Cable_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Lat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Slam\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Overhead_Triceps\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pallof_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pallof_Press_With_Rotation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Palms-Down_Wrist_Curl_Over_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Palms-Up_Barbell_Wrist_Curl_Over_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Parallel_Bar_Dip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pelvic_Tilt_Into_Bridge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Peroneals-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Peroneals_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Physioball_Hip_Bridge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pin_Presses\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Piriformis-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plank\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plate_Pinch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plate_Twist\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Platform_Hamstring_Slides\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plie_Dumbbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plyo_Kettlebell_Pushups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Plyo_Push-up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Posterior_Tibialis_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Clean_from_Blocks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Partials\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Snatch_from_Blocks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Power_Stairs\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Preacher_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Preacher_Hammer_Dumbbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Press_Sit-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Prone_Manual_Hamstring\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Prowler_Sprint\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pull_Through\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pullups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push-Up_Wide\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push-Ups_-_Close_Triceps_Position\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push-Ups_With_Feet_Elevated\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push-Ups_With_Feet_On_An_Exercise_Ball\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push_Press_-_Behind_the_Neck\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Push_Up_to_Side_Plank\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pushups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pushups_(Close_and_Wide_Hand_Positions)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Pyramid\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Quadriceps-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Quick_Leap\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rack_Delivery\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rack_Pull_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rack_Pulls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rear_Leg_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Recumbent_Bike\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Return_Push_from_Stance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Band_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Band_Box_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Band_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Band_Power_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Band_Sumo_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Barbell_Preacher_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Cable_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Flyes_With_External_Rotation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Grip_Bent-Over_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Grip_Triceps_Pushdown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Hyperextension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Machine_Flyes\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Plate_Curls\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Reverse_Triceps_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rhomboids-SMR\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rickshaw_Carry\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rickshaw_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Ring_Dips\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rocket_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rocking_Standing_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rocky_Pull-Ups_Pulldowns\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Romanian_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Romanian_Deadlift_from_Deficit\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rope_Climb\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rope_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rope_Jumping\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rope_Straight-Arm_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Round_The_World_Shoulder_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Rowing,_Stationary\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Runner's_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Running,_Treadmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Russian_Twist\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sandbag_Load\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Scapular_Pull-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Scissor_Kick\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Scissors_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Band_Hamstring_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Barbell_Military_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Barbell_Twist\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Bent-Over_Rear_Delt_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Biceps\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Cable_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Cable_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Calf_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Close-Grip_Concentration_Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Dumbbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Dumbbell_Inner_Biceps_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Dumbbell_Palms-Down_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Dumbbell_Palms-Up_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Flat_Bench_Leg_Pull-In\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Floor_Hamstring_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Front_Deltoid\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Glute\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Good_Mornings\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Hamstring\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Hamstring_and_Calf_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Head_Harness_Neck_Resistance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Leg_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Leg_Tucks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_One-arm_Cable_Pulley_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Overhead_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Palm-Up_Barbell_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Palms-Down_Barbell_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Side_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Triceps_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\See-Saw_Press_(Alternating_Side_Press)\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Shotgun_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Shoulder_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Shoulder_Press_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Shoulder_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Shoulder_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side-Lying_Floor_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Bridge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Hop-Sprint\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Jackknife\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Lateral_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Laterals_to_Front_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Leg_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Lying_Groin_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Neck_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Standing_Long_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_to_Side_Box_Shuffle\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_To_Side_Chins\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Side_Wrist_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Arm_Cable_Crossover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Arm_Linear_Jammer\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Arm_Push-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Cone_Sprint_Drill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Leg_High_Box_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Leg_Hop_Progression\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Leg_Lateral_Hop\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Leg_Leg_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single-Leg_Stride_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single_Dumbbell_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single_Leg_Butt_Kick\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single_Leg_Glute_Bridge\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Single_Leg_Push-off\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sit-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sit_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Skating\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Drag_-_Harness\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Overhead_Backward_Walk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Overhead_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Push\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Reverse_Flye\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sled_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sledgehammer_Swings\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Incline_Shoulder_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Behind_the_Back_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Bent_Over_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Close-Grip_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Decline_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Hang_Power_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Hip_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Incline_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Leg_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_One-Arm_Upright_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Overhead_Shoulder_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Pistol_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Reverse_Calf_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Stiff-Legged_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Machine_Upright_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Smith_Single-Leg_Split_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch_Balance\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch_from_Blocks\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch_Pull\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Snatch_Shrug\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Speed_Band_Overhead_Triceps\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Speed_Box_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Speed_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Spell_Caster\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Spider_Crawl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Spider_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Spinal_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Snatch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Squat_with_Dumbbells\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Split_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Squat_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Squat_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Squat_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Squat_with_Plate_Movers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Squats_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stairmaster\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Alternating_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Barbell_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Barbell_Press_Behind_Neck\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Biceps_Cable_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Biceps_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Bradford_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Cable_Chest_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Cable_Lift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Cable_Wood_Chop\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Calf_Raises\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Concentration_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Calf_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Reverse_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Dumbbell_Upright_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Elevated_Quad_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Front_Barbell_Raise_Over_Head\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Gastrocnemius_Calf_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Hamstring_and_Calf_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Hip_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Hip_Flexors\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Inner-Biceps_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Lateral_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Leg_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Long_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Low-Pulley_Deltoid_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Low-Pulley_One-Arm_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Military_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Olympic_Plate_Hand_Squeeze\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_One-Arm_Cable_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_One-Arm_Dumbbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Overhead_Barbell_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Palm-In_One-Arm_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Palms-In_Dumbbell_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Pelvic_Tilt\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Rope_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Soleus_And_Achilles_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Toe_Touches\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Towel_Triceps_Extension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Standing_Two-Arm_Overhead_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Star_Jump\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Step-up_with_Knee_Raise\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Step_Mill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stiff-Legged_Barbell_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stiff-Legged_Dumbbell_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stiff_Leg_Barbell_Good_Morning\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stomach_Vacuum\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Straight-Arm_Dumbbell_Pullover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Straight-Arm_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Straight_Bar_Bench_Mid_Rows\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Straight_Raises_on_Incline_Bench\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Stride_Jump_Crossover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sumo_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sumo_Deadlift_with_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Sumo_Deadlift_with_Chains\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Superman\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Supine_Chest_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Supine_One-Arm_Overhead_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Supine_Two-Arm_Overhead_Throw\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Suspended_Fallout\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Suspended_Push-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Suspended_Reverse_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Suspended_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Suspended_Split_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Svend_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\T-Bar_Row_with_Handle\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Tate_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\The_Straddle\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Thigh_Abductor\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Thigh_Adductor\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Tire_Flip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Toe_Touchers\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Torso_Rotation\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Trail_Running_Walking\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Trap_Bar_Deadlift\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Tricep_Dumbbell_Kickback\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Tricep_Side_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Triceps_Overhead_Extension_with_Rope\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Triceps_Pushdown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Triceps_Pushdown_-_Rope_Attachment\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Triceps_Pushdown_-_V-Bar_Attachment\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Triceps_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Tuck_Crunch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Two-Arm_Dumbbell_Preacher_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Two-Arm_Kettlebell_Clean\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Two-Arm_Kettlebell_Jerk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Two-Arm_Kettlebell_Military_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Two-Arm_Kettlebell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Underhand_Cable_Pulldowns\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upper_Back-Leg_Grab\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upper_Back_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upright_Barbell_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upright_Cable_Row\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upright_Row_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Upward_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\V-Bar_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\V-Bar_Pullup\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Vertical_Swing\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Walking,_Treadmill\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Ball_Hyperextension\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Ball_Side_Bend\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Bench_Dip\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Crunches\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Jump_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Pull_Ups\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Sissy_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Sit-Ups_-_With_Bands\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Weighted_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Barbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Decline_Barbell_Bench_Press\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Decline_Barbell_Pullover\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Lat_Pulldown\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Pulldown_Behind_The_Neck\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Rear_Pull-Up\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide-Grip_Standing_Barbell_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide_Stance_Barbell_Squat\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wide_Stance_Stiff_Legs\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wind_Sprints\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Windmills\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\World's_Greatest_Stretch\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wrist_Circles\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wrist_Roller\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Wrist_Rotations_with_Straight_Bar\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Yoke_Walk\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Zercher_Squats\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Zottman_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  },
+  "exercises\\Zottman_Preacher_Curl\\exercise.json": {
+    "status": "ok",
+    "reason": ""
+  }
+}

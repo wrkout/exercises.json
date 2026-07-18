@@ -1,22 +1,23 @@
 {
-  "name": "Medicine Ball Chest Pass",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Выброс медицинского мяча грудью",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "You will need a partner for this exercise. Lacking one, this movement can be performed against a wall.",
-    "Begin facing your partner holding the medicine ball at your torso with both hands.",
-    "Pull the ball to your chest, and reverse the motion by extending through the elbows. For sports applications, you can take a step as you throw.",
-    "Your partner should catch the ball, and throw it back to you.",
-    "Receive the throw with both hands at chest height."
+    "Для выполнения этого упражнения вам понадобится партнер. Если у вас нет партнера, вы можете выполнять это движение, отбивая мяч о стену.",
+    "Встаньте лицом к партнеру и держите медицинский мяч обеими руками перед собой на уровне живота.",
+    "Приведите мяч ближе к груди, а затем резко выбросьте его вперед за счет разгибания рук в локтях. Для спортивных упражнений можно сделать шаг при броске.",
+    "Ваш партнер должен поймать мяч и вернуть вам его.",
+    "Поймите вылетевший мяч обеими руками на уровне груди."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

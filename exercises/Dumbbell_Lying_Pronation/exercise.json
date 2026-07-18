@@ -1,20 +1,21 @@
 {
-  "name": "Dumbbell Lying Pronation",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Движение гантелей в положении лежа, пронация",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on a flat bench face down with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
-    "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm.",
-    "Now raise the upper arm so that the forearm is perpendicular to the floor and the upper arm is perpendicular to your torso. Tip: The upper arm should be parallel to the floor and also creating a 90-degree angle with your torso. This will be your starting position.",
-    "As you breathe out, externally rotate your forearm so that the dumbbell is lifted forward as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is parallel to the floor. At this point you will hold the contraction for a second.",
-    "As you breathe in, slowly go back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте на скамью спиной вниз, одна рука держит гантель, другая лежит сверху на скамейке так, чтобы вы могли опереться головой.",
+    "Согните локоть руки с гантелями таким образом, чтобы образовался прямой угол между верхней частью плеча и предплечьем.",
+    "Теперь поднимите верхнюю часть плеча вверх, пока передняя сторона предплечья не станет перпендикулярной полу, а верхняя часть плеча - перпендикулярной торсу. Совет: Верхняя часть плеча должна быть параллельной полу, образуя прямой угол с вашим туловищем. Это будет ваше исходное положение.",
+    "На выдохе выполните внешнюю ротацию предплечья так, чтобы гантель поднялась вперед, сохраняя при этом изгиб в 90 градусов между верхней частью плеча и передней стороной предплечья. Продолжайте эту вращательную движение до тех пор, пока верхняя сторона предплечья не станет параллельной полу. В этот момент удерживайте напряжение на секунду.",
+    "На вдох медленно вернитесь в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

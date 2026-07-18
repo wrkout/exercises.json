@@ -1,16 +1,23 @@
 {
-  "name": "Advanced Kettlebell Windmill",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["abdominals"],
-  "secondaryMuscles": ["glutes", "hamstrings", "shoulders"],
-  "instructions": [
-    "Clean and press a kettlebell overhead with one arm.",
-    "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Keep the non-working arm behind your back and turn your feet out at a forty-five degree angle from the arm with the kettlebell.",
-    "Lower yourself as far as possible.",
-    "Pause for a second and reverse the motion back to the starting position."
+  "name": "Продвинутый гиревой мельничный поворот",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "пресс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи"
+  ],
+  "instructions": [
+    "Возьмите гирю в одну руку и выполните жимовую тягу, подняв ее над головой.",
+    "В течение всего упражнения держите локоть прямой. Выдвиньте ягодицы в сторону от руки с гирей. Держите свободную руку позади спины и разверните стопы под углом сорок пять градусов относительно ноги, на которой находится гиря.",
+    "Опуститесь настолько низко, насколько это возможно.",
+    "Задержитесь на секунду и вернитесь в исходное положение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

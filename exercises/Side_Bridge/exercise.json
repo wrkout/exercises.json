@@ -1,11 +1,16 @@
 {
-  "name": "Side Bridge",
-  "force": "static",
-  "level": "beginner",
+  "name": "Боковая планка",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
-  "secondaryMuscles": ["shoulders"],
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
+  "secondaryMuscles": [
+    "плечи"
+  ],
   "instructions": [],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

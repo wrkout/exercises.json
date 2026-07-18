@@ -1,21 +1,24 @@
 {
-  "name": "Squat Jerk",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["quadriceps"],
+  "name": "Рывок приседом",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "triceps"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
-    "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athlete's effort to push the bar up will drive them down. The feet should move forcefully to just outside the hips, turned out as necessary. Receive the bar with your body in a full squat and the arms fully extended overhead.",
-    "Keeping the bar aligned over the front of the heels, your head and chest up, drive throught heels of the feet to move to a standing position. Carefully return the weight to floor."
+    "Начните в стойке с штангой на передних дельтах (в позиции «фронт-присед»). Ноги должны быть расположены прямо под бедрами. Слегка согните колени, не отводя таз назад. Опуститесь лишь немного и как можно быстрее измените направление движения. Отталкивайтесь пятками, создавая максимальную скорость и силу. Следите за тем, чтобы голова оставалась в нейтральном положении во время выполнения.",
+    "В момент, когда ноги оторвались от пола, необходимо максимально быстро перейти в позицию для приема штанги. В короткий промежуток времени между толчком ногами вверх и контактом стоп с полом спортсмен должен прилагать усилия, направленные на поднятие штанги, что приведет к его возвращению вниз. Ноги должны переместиться энергично немного за пределы бедер, при необходимости развернув их наружу. Примите вес в полную стойку приседа и полностью выпрямив руки над головой.",
+    "Сохраняя положение штанги прямо над пятками, голову поднятой, а грудь вперед, оттолкнитесь ногами для перехода в вертикальное положение. Осторожно верните штангу на пол."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

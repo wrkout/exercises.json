@@ -1,20 +1,21 @@
 {
-  "name": "Balance Board",
+  "name": "Баланс-борд",
   "force": null,
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [
-    "hamstrings",
-    "quadriceps"
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Place a balance board in front of you.",
-    "Stand up on it and try to balance yourself.",
-    "Hold the balance for as long as desired."
+    "Поставьте баланс-борд перед собой.",
+    "Встаньте на него и постарайтесь удержать равновесие.",
+    "Удерживайте положение, сколько потребуется."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

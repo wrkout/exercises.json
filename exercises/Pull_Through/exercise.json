@@ -1,14 +1,20 @@
 {
-  "name": "Pull Through",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
-  "primaryMuscles": ["glutes"],
-  "secondaryMuscles": ["hamstrings", "lower back"],
-  "instructions": [
-    "Begin standing a few feet in front of a low pulley with a rope or handle attached. Face away from the machine, straddling the cable, with your feet set wide apart.",
-    "Begin the movement by reaching through your legs as far as possible, bending at the hips. Keep your knees slightly bent. Keeping your arms straight, extend through the hip to stand straight up. Avoid pulling upward through the shoulders; all of the motion should originate through the hips."
+  "name": "Тяга к поясу",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "ягодицы"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "мышцы задней поверхности бедра",
+    "поясница"
+  ],
+  "instructions": [
+    "Встаньте перед низким блоком тренажера, держа в руках рукоятку или канат. Развернитесь спиной к машине и расставьте ноги на ширине плеч.",
+    "Начинайте движение, опуская руки между ног как можно ниже, слегка сгибаясь в талии. Держите колени немного согнутыми. Прямолинейно выпрямляйтесь за счет работы мышц бедер и ягодичных, возвращаясь в исходное положение. Избегайте подъема корпуса вверх; все движение должно исходить от области поясницы."
+  ],
+  "category": "сила",
+  "aliases": []
 }

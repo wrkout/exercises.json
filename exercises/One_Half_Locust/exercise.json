@@ -1,22 +1,23 @@
 {
-  "name": "One Half Locust",
-  "force": "static",
-  "level": "beginner",
+  "name": "Полулошадка",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "biceps",
-    "chest"
+    "пресс",
+    "бицепс",
+    "грудь"
   ],
   "instructions": [
-    "Lie facedown on the floor.",
-    "Put your left hand under your left hipbone to pad your hip and pubic bone.",
-    "Bend your right knee so you can hold the foot in your right hand.",
-    "Lift the foot in the air and simultaneously lift your shoulders off the floor. This also stretches the right hip flexor and the chest and shoulders. Switch sides. If it doesn't bother your back, you can try it with both arms and legs at the same time."
+    "Лягте животом на пол.",
+    "Поместите левую руку под костью таза слева для амортизации бедра и лобковой области.",
+    "Согните правое колено, чтобы вы могли ухватить стопу правой рукой.",
+    "Поднимите ногу в воздух одновременно с подъемом плеч от пола. Это также растягивает правую мышцу-сводную тазобедренного сустава, а также грудь и плечи. Повторите упражнение на другую сторону. Если это не вызывает дискомфорта у вас в спине, вы можете попробовать выполнить его сразу двумя руками и ногами."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

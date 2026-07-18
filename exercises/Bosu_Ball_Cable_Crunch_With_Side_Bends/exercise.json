@@ -1,22 +1,25 @@
 {
-  "name": "Bosu Ball Cable Crunch With Side Bends",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["abdominals"],
+  "name": "Скручивания на Босу с тросом и боковыми наклонами",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect a standard handle to each arm of a cable machine, and position them in the most downward position.",
-    "Grab a Bosu Ball and position it in front and center of the cable machine.",
-    "Lie down on the Bosu Ball with the small of your back arched around the ball. Your rear end should be close to the floor without touching it.",
-    "With both hands, reach back and grab the handle of each cable.",
-    "With your feet positioned in a wide stance, extend your arms straight out in front of you and in between your knees. Your hands should be at knee level.",
-    "Keep your arms straight and in-line with the upward angle of the cable. Elevate your torso in a crunching motion without dropping or bending your arms.",
-    "Maintain the rigid position with your arms. Slowly descend back to the starting position with your back arched around the Bosu Ball and your abdominals elongated.",
-    "Repeat the same series of movements to failure.",
-    "Once you reach failure, keep your abs tight and raise your torso into plank position so your back is elevated off the Bosu Ball.",
-    "Lower your arms down to your side; keep them straight. Start doing alternating side bends; reach for your heels! This finishing movement will focus on your obliques."
+    "Подсоедините стандартную рукоятку к каждой стороне тренажера со свободными весами (кабельного блока) и установите их в самое нижнее положение.",
+    "Возьмите полусферу Bosu Ball и расположите ее перед центральной частью тренажерного комплекса.",
+    "Лягте на Босу, слегка прогнув поясницу так, чтобы она опиралась о поверхность. Ваши ягодицы должны быть близко к полу, но не касаться его.",
+    "Обеими руками возьмитесь за рукоятки тросов сзади.",
+    "Расположите ноги широко и выпрямьте руки перед собой между коленями. Руки должны находиться на уровне коленей.",
+    "Держите руки прямыми в одной линии с углом, под которым тянутся кабели. Поднимайте верхнюю часть туловища (скручивайтесь), не прогибая локти и не опуская их.",
+    "Сохраняйте напряжение в руках. Медленно опускайтесь обратно в исходное положение, сохраняя изгиб поясницы на Босу Ball, а мышцы живота – сокращенными.",
+    "Повторите упражнение до ощущения усталости (отказа).",
+    "Когда почувствуете отказ, зафиксируйте напряжение в мышцах пресса и поднимите верхнюю часть туловища в положение планки так, чтобы спина оторвалась от поверхности Босу Ball.",
+    "Опустите руки вдоль тела, держа их прямыми. Начните выполнять попеременные боковые наклоны, стараясь дотянуться руками до пяток! Это заключительное упражнение направлено на проработку косых мышц живота."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

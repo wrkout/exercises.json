@@ -1,19 +1,20 @@
 {
-  "name": "Side Lying Groin Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка внутренней поверхности бедра из положения на боку",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Start off by lying on your right side and bend your right knee in front of you to stabilize the torso.",
-    "Rest your head on your right hand or shoulder. Lift your left leg upward and hold it by the back of the knee (easier) or the foot (harder).",
-    "Pull your left knee in toward your left shoulder and simultaneously press your foot or knee down to the floor. To intensify this stretch, straighten your left leg. Switch sides."
+    "Начните с того, что лягте на правый бок и согните правую ногу у колена, чтобы стабилизировать корпус.",
+    "Положите голову на праву руку или плечо. Поднимите левую ногу вверх и удерживайте ее за заднюю часть бедра (более легкий вариант) или за стопу (сложнее).",
+    "Притяните правое колено к правому плечу, одновременно надавливая ногой или коленом на пол. Чтобы усилить растяжку, выпрямите левую ногу. Повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Spinal Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка позвоночника",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "lats",
-    "lower back",
-    "neck",
-    "traps"
+    "широчайшие мышцы спины",
+    "поясница",
+    "шея",
+    "трапеции"
   ],
   "instructions": [
-    "Sit in a chair so your back is straight and your feet planted on the floor.",
-    "Interlace your fingers behind your head, elbows out and your chin down.",
-    "Twist your upper body to one side about 3 times as far as you can. Then lean forward and twist your torso to reach your elbow to the floor on the inside of your knee.",
-    "Return to upright position and then repeat for your other side."
+    "Сядьте на стул, выпрямив спину и поставив ноги прямо на пол.",
+    "Соедините пальцы рук за головой, локти отведены в стороны, подбородок опущен вниз.",
+    "Поверните верхнюю часть тела влево примерно 3 раза настолько далеко, насколько можете. Затем наклонитесь вперед и поверните корпус таким образом, чтобы один из ваших локтей коснулся пола у внутренней поверхности вашего бедра на той же стороне.",
+    "Вернитесь в исходное положение, а затем повторите упражнение для другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

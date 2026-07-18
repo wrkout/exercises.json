@@ -1,14 +1,17 @@
 {
-  "name": "Lower Back-SMR",
-  "force": "static",
-  "level": "beginner",
+  "name": "Самомассаж поясницы с помощью ролика",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "foam roll",
-  "primaryMuscles": ["lower back"],
+  "equipment": "валик для МФР",
+  "primaryMuscles": [
+    "поясница"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "In a seated position, place a foam roll under your lower back. Cross your arms in front of you and protract your shoulders. This will be your starting position.",
-    "Raise your hips off of the floor and lean back, keeping your weight on your lower back. Now shift your weight slightly to one side, keeping your weight off of the spine and on the muscles to the side of it. Roll over your lower back, holding points of tension for 10-30 seconds. Repeat on the other side."
+    "Сядьте на пол и поместите пеноролик под нижнюю часть спины. Скрести́те руки перед собой и сведите лопатки вместе. Это будет ваше исходное положение.",
+    "Поднимите таз от пола, отклонитесь назад, перенося вес тела на поясницу. Затем слегка сместите центр тяжести в одну сторону, стараясь не давить ролик непосредственно на позвоночник, а распределить нагрузку по мышцам с обеих сторон него. Перекатывайте пенороликом область нижней части спины, задерживаясь на болезненных участках от 10 до 30 секунд. Повторите то же самое с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

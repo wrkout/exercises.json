@@ -1,15 +1,18 @@
 {
-  "name": "Calf Stretch Elbows Against Wall",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка икроножных мышц с упором локтей о стену",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["calves"],
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand facing a wall from a couple feet away.",
-    "Lean against the wall, placing your weight on your forearms.",
-    "Attempt to keep your heels on the ground. Hold for 10-20 seconds. You may move further or closer the wall, making it more or less difficult, respectively."
+    "Встаньте лицом к стене на расстоянии примерно полуметра.",
+    "Прислонитесь спиной к стене, перенесите вес тела на предплечья.",
+    "Попытайтесь удерживать пятки касающимися пола. Задержитесь в этом положении от 10 до 20 секунд. Вы можете немного отойти или приблизиться к стене, чтобы увеличить или уменьшить сложность упражнения."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

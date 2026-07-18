@@ -1,16 +1,23 @@
 {
-  "name": "Natural Glute Ham Raise",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["hamstrings"],
-  "secondaryMuscles": ["calves", "glutes", "lower back"],
-  "instructions": [
-    "Using the leg pad of a lat pulldown machine or a preacher bench, position yourself so that your ankles are under the pads, knees on the seat, and you are facing away from the machine. You should be upright and maintaining good posture.",
-    "This will be your starting position. Lower yourself under control until your knees are almost completely straight.",
-    "Remaining in control, raise yourself back up to the starting position.",
-    "If you are unable to complete a rep, use a band, a partner, or push off of a box to aid in completing a repetition."
+  "name": "Естественное поднятие таза с опорой на ноги",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы",
+    "поясница"
+  ],
+  "instructions": [
+    "Примите положение, используя упор для ног тренажера или скамьи Пречера: расположите лодыжки под подушкой, колени — на сиденье, и смотрите в противоположную от оборудования сторону. Ваше тело должно быть выпрямлено, сохраняйте правильную осанку.",
+    "Это ваша исходная позиция. Медленно опускайтесь вниз до тех пор, пока ваши колена почти полностью не разогнутся.",
+    "Сохраняя контроль над движением, поднимитесь обратно в исходное положение.",
+    "Если вам трудно выполнить одно повторение самостоятельно, используйте эластичную ленту или попросите партнера помочь, либо оттолкнитесь ногами от скамьи."
+  ],
+  "category": "сила",
+  "aliases": []
 }

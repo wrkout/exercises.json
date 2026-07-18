@@ -1,17 +1,18 @@
 {
-  "name": "Iliotibial Tract-SMR",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "foam roll",
+  "name": "Массаж подколенных сухожилий с помощью ролика",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "валик для МФР",
   "primaryMuscles": [
-    "abductors"
+    "отводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lay on your side, with the bottom leg placed onto a foam roller between the hip and the knee. The other leg can be crossed in front of you.",
-    "Place as much of your weight as is tolerable onto your bottom leg; there is no need to keep your bottom leg in contact with the ground. Be sure to relax the muscles of the leg you are stretching.",
-    "Roll your leg over the foam from you hip to your knee, pausing for 10-30 seconds at points of tension. Repeat with the opposite leg."
+    "Лягте на бок так, чтобы нижняя нога находилась на валике для массажа между бедром и коленом. Другую ногу можно положить поверх первой.",
+    "Перенесите как можно больше веса на опорную (нижнюю) ногу; нет необходимости держать ее в контакте с землей. Важно расслабить мышцы ноги, которую вы растягиваете.",
+    "Прокатите валиком по поверхности бедра от тазобедренного сустава до колена, останавливаясь на 10-30 секунд там, где чувствуете напряжение. Повторите упражнение для другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

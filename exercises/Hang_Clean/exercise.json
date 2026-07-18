@@ -1,25 +1,26 @@
 {
-  "name": "Hang Clean",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга к груди (Hang Clean)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "shoulders",
-    "traps"
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
-    "Begin by aggressively extending through the hips, knees and ankles, driving the weight upward. As you do so, shrug your shoulders towards your ears.",
-    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position."
+    "Начните с хвата на ширине плеч: либо двойным обратным хватом, либо «крючковым» хватом. Штангу удерживайте в положении чуть ниже середины бедра. Спина должна быть прямой и слегка наклонена вперед.",
+    "Активно выпрямите таз, колени и голеностоп, поднимая вес вверх. Одновременно сведите лопатки вместе (совершите «шраг»).",
+    "Сразу же переходите к фазе подъема: продолжайте движение за счет усилия в пятках, удерживая корпус вертикально и выпрямленные руки."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

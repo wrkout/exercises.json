@@ -1,23 +1,27 @@
 {
-  "name": "Box Jump (Multiple Response)",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Прыжки на тумбу (несколько вариантов)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "quadriceps"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "квадрицепс"
   ],
   "instructions": [
-    "Assume a relaxed stance facing the box or platform approximately an arm's length away. Arms should be down at the sides and legs slightly bent.",
-    "Using the arms to aid in the initial burst, jump upward and forward, landing with feet simultaneously on top of the box or platform.",
-    "Immediately drop or jump back down to the original starting place; then repeat the sequence."
+    "Встаньте в расслабленную стойку перед тумбой или платформой, вытянув руки примерно на длину одной руки от объекта. Руки опущены по бокам, колени слегка согнуты.",
+    "Используя импульс рук для начального толчка, прыгните вверх и вперед так, чтобы одновременно приземлиться обеими стопами на тумбу или платформу.",
+    "Сразу после этого спрыгнуть вниз (или вернуться назад) в исходное положение; затем повторите цикл."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": [
+    "Прыжки на бокс",
+    "Тумба"
+  ]
 }

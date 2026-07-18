@@ -1,18 +1,21 @@
 {
-  "name": "Decline Oblique Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
+  "name": "Наклонный косой скручивание",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
-    "Raise your upper body off the bench until your torso is about 35-45 degrees if measured from the floor.",
-    "Put one hand beside your head and the other on your thigh. This will be your starting position.",
-    "Raise your upper body slowly from the starting position while turning your torso to the left. Continue crunching up as you exhale until your right elbow touches your left knee. Hold this contracted position for a second. Tip: Focus on keeping your abs tight and keeping the movement slow and controlled.",
-    "Lower your body back down slowly to the starting position as you inhale.",
-    "After completing one set on the right for the recommended amount of repetitions, switch to your left side. Tip: Focus on really twisting your torso and feeling the contraction when you are in the up position."
+    "Надежно зафиксируйте ноги в конце скамьи для наклоненных упражнений и медленно лягте на нее.",
+    "Поднимите верхнюю часть тела от скамьи, чтобы ваш торс находился под углом 35-45 градусов по отношению к полу.",
+    "Положите одну руку рядом с головой, а другую - на бедро. Это будет ваша исходная позиция.",
+    "Медленно поднимайте верхнюю часть тела из стартовой позиции, поворачивая корпус влево. Продолжайте подъем во время выдоха до тех пор, пока ваш правый локоть не коснется вашего левого колена. Задержитесь в этом напряженном положении на секунду. Совет: Сосредоточьте внимание на том, чтобы держать мышцы пресса напряженными и выполнять движение медленно и контролируемо.",
+    "Медленно опустите тело обратно в исходное положение во время вдоха.",
+    "После выполнения одного подхода справа для рекомендуемого количества повторений перейдите к левой стороне. Совет: Сосредоточьтесь на том, чтобы сильно поворачивать корпус и чувствовать сокращение мышц, когда вы находитесь в верхней точке."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

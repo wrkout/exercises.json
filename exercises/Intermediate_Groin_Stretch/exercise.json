@@ -1,16 +1,17 @@
 {
-  "name": "Intermediate Groin Stretch",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Растяжка паха (средний уровень)",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your back with your legs extended. Loop a belt, rope, or band around one of your feet, and swing that leg as far to the side as you can. This will be your starting position.",
-    "Pull gently on the belt to create tension in your groin and hamstring muscles. Hold for 10-20 seconds, and repeat on the other side."
+    "Лягте на спину и вытяните ноги. Оберните ремень, веревку или эластичную ленту вокруг одной стопы и отведите эту ногу в сторону настолько далеко, насколько можете. Это будет ваша исходная позиция.",
+    "Аккуратно потяните за ремешок/веревку/ленту, чтобы создать напряжение в мышцах паха и задней поверхности бедра. Задержитесь на 10-20 секунд, затем повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

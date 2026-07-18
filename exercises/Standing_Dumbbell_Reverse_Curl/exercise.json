@@ -1,20 +1,21 @@
 {
-  "name": "Standing Dumbbell Reverse Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей на бицепс стоя, обратным хватом",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "To begin, stand straight with a dumbbell in each hand using a pronated grip (palms facing down). Your arms should be fully extended while your feet are shoulder width apart from each other. This is the starting position.",
-    "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
-    "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните упражнение в вертикальном положении. Возьмите по одной гантели в каждую руку ладонями вниз (пронированный хват). Ваши руки должны быть полностью выпрямлены, а ноги расположены на ширине плеч.",
+    "Сохраняя верхнюю часть рук неподвижной, сгибайте предплечье и напрягайте бицепс при выдохе. В движении должна участвовать только передняя поверхность предплечий. Продолжайте движение до тех пор, пока ваш бицепс не будет полностью сокращен, а гантели окажутся на уровне плеч. Задержитесь в этом положении на секунду, максимально напрягая мышцу.",
+    "Медленно опустите гантели обратно в исходное положение при вдохе.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

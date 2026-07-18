@@ -1,23 +1,24 @@
 {
-  "name": "Standing Palm-In One-Arm Dumbbell Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим одной рукой над головой стоя, ладони внутрь",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Start by having a dumbbell in one hand with your arm fully extended to the side using a neutral grip. Use your other arm to hold on to an incline bench to keep your balance.",
-    "Your feet should be shoulder width apart from each other. Now slowly lift the dumbbell up until you create a 90 degree angle with your arm. Note: Your forearm should be perpendicular to the floor. Continue to maintain a neutral grip throughout the entire exercise.",
-    "Slowly lift the dumbbell up until your arm is fully extended. This the starting position.",
-    "While inhaling lower the weight down until your arm is at a 90 degree angle again.",
-    "Feel the contraction for a second and then lift the weight back up towards the starting position while exhaling. Remember to hold on to the incline bench and keep your feet positioned to keep balance during the exercise.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch arms and repeat the exercise."
+    "Начните с гантели в руке. Рука полностью выпрямлена и находится по боку тела (нейтральный хват). Используйте другую руку для опоры на скамейку под углом наклона, чтобы сохранить равновесие.",
+    "Ноги должны быть расставлены примерно на ширине плеч. Медленно поднимайте гантель вверх до тех пор, пока не образуется угол 90 градусов в локтевом суставе. Обратите внимание: предплечье должно находиться перпендикулярно полу. Сохраняйте нейтральный хват во время всего упражнения.",
+    "Медленно поднимите гантель вверх, полностью выпрямляя руку. Это исходное положение.",
+    "На вдохе медленно опустите вес вниз до тех пор, пока локоть снова не образует угол 90 градусов.",
+    "Почувствуйте сокращение мышц на секунду и затем плавно поднимите гантель обратно в стартовое положение на выдохе. Не забывайте держать скамейку для опоры и следите за положением ног, чтобы сохранять равновесие во время упражнения.",
+    "Выполните рекомендованное количество повторений.",
+    "Поменяйте руку и выполните упражнение снова."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

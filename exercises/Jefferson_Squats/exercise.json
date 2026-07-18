@@ -1,27 +1,28 @@
 {
-  "name": "Jefferson Squats",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседания Джефферсона",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "traps"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "Place a barbell on the floor.",
-    "Stand in the middle of the bar length wise.",
-    "Bend down by bending at the knees and keeping your back straight and grasp the front of the bar with your right hand. Your palm should be in (neutral grip) facing the left side.",
-    "Grasp the rear of the bar with your left hand. The palm of your hand should be in neutral grip alignment (palms facing the right side). Tip: Ensure that your grip is even on the bar. Your torso should be positioned right in the middle of the bar and the distance between your torso and your right hand (which should be at the front) should be the same as the distance between your torso and your left hand (which should be to your back).",
-    "Now stand straight up with the weight. Tip: Your feet should be shoulder width apart and your toes slightly pointed out.",
-    "Squat down by bending at the knees and keeping your back straight until your upper thighs are parallel with the floor. Tip: Keep your back as vertical as possible with the floor and your head up. Also remember to not let your knees go past your toes. Inhale during this portion of the movement.",
-    "Now drive yourself back up to the starting position by pushing with the feet . Tip: Keep the bar hanging at arm's length and your elbows locked with a slight bend. The arms only serve as hooks. Avoid doing any lifting with them. Do the lifting with your thighs; not your arms."
+    "Положите штангу на пол.",
+    "Встаньте посередине, вдоль длины перекладины.",
+    "Наклонитесь, сгибая колени и сохраняя прямую спину, возьмитесь за переднюю часть грифа правой рукой. Ваша ладонь должна быть обращена влево (нейтральный хват).",
+    "Возьмитесь за заднюю часть грифа левой рукой. Ладонь вашей руки также должна находиться в нейтральном положении (обращенная вправо). Совет: Убедитесь, что ваш захват равномерный.",
+    "Теперь встаньте прямо с весом. Совет: Ваши ноги должны быть на ширине плеч, а носки слегка развернуты наружу.",
+    "Присядьте, сгибая колени и сохраняя прямую спину, пока ваши верхние бедра не станут параллельны полу. Совет: Старайтесь держать спину максимально вертикально по отношению к полу, голову поднятой вверх. Также помните о том, чтобы коленей не выходило за носки.",
+    "Теперь поднимитесь обратно в исходное положение, отталкиваясь стопами. Совет: Держите штангу на расстоянии руки и слегка согните локти. Руки служат только для фиксации веса; используйте мышцы бедер для подъема."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

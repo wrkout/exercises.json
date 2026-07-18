@@ -1,20 +1,21 @@
 {
-  "name": "Cat Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Кошачья растяжка",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "middle back",
-    "traps"
+    "средняя часть спины",
+    "трапеции"
   ],
   "instructions": [
-    "Position yourself on the floor on your hands and knees.",
-    "Pull your belly in and round your spine, lower back, shoulders, and neck, letting your head drop.",
-    "Hold for 15 seconds."
+    "Примите положение на полу, стоя на четвереньках.",
+    "Втяните живот и округлите позвоночник в области поясницы, плеч и шеи, при этом опустив голову.",
+    "Задержитесь в этом положении на 15 секунд."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

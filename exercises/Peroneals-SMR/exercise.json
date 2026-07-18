@@ -1,14 +1,17 @@
 {
-  "name": "Peroneals-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Массаж икроножных мышц с помощью ролика",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "foam roll",
-  "primaryMuscles": ["calves"],
+  "equipment": "валик для МФР",
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lay on your side, supporting your weight on your forearm and on a foam roller placed on the outside of your lower leg. Your upper leg can either be on top of your lower leg, or you can cross it in front of you. This will be your starting position.",
-    "Raise your hips off of the ground and begin to roll from below the knee to above the ankle on the side of your leg, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
+    "Лягте на бок, опираясь весом тела на предплечье и валик для массажа, расположенный по внешней стороне нижней части ноги. Ваше верхнее бедро может быть либо поверх нижнего бедра, или вы можете перекрестить его перед собой. Это будет ваша исходная позиция.",
+    "Поднимите таз от пола и начинайте катать ролик от области под коленной чашкой до выше лодыжки по внешней стороне ноги, делая паузы в точках напряжения на 10-30 секунд. Повторите упражнение для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

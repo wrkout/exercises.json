@@ -1,23 +1,24 @@
 {
-  "name": "Stiff Leg Barbell Good Morning",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Становая тяга с прямыми ногами и грифом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
-    "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
-    "Step away from the rack and position your legs using a shoulder width medium stance. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position.",
-    "Keeping your legs stationary, move your torso forward by bending at the hips while inhaling. Lower your torso until it is parallel with the floor.",
-    "Begin to raise the bar as you exhale by elevating your torso back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Это упражнение лучше всего выполнять внутри стойки для приседаний из соображений безопасности. Сначала установите гриф на уровень, который наилучшим образом соответствует вашему росту. После выбора правильной высоты и загрузки грифа встаньте под него и положите заднюю часть плеч (слегка ниже шеи) на гриф.",
+    "Ухватитесь за штангу обеими руками по бокам и снимите ее со стойки, сначала отталкиваясь ногами, одновременно выпрямляя корпус.",
+    "Отойдите от стойки и расположите ноги в средне-широкой позиции. Всегда держите голову прямо вверх; опускание головы нарушит равновесие, а также поддерживайте прямую спину. Это будет ваша исходная позиция.",
+    "Сохраняя неподвижность ног, наклоните корпус вперед, сгибаясь в тазобедренных суставах и делая вдох. Опустите торс до тех пор, пока он не станет параллельным полу.",
+    "Начните поднимать гриф на выдохе, возвращаясь корпусом в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

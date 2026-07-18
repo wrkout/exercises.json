@@ -1,21 +1,22 @@
 {
-  "name": "Seated Dumbbell Palms-Down Wrist Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Сгибание запястья с гантелями сидя (ладони вниз)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by placing two dumbbells on the floor in front of a flat bench.",
-    "Sit down on the edge of the flat bench with your legs at about shoulder width apart. Make sure to keep your feet on the floor.",
-    "Use your arms to grab both of the dumbbells and bring them up so that your forearms are resting against your thighs with the palms of the hands facing down. Your wrists should be hanging over the edge of your thighs.",
-    "Start out by curling your wrist upwards and exhaling.",
-    "Slowly lower your wrists back down to the starting position while inhaling. Make sure to inhale during this part of the exercise. Tip: Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
-    "Repeat for the recommended amount of repetitions.",
-    "When finished, simply lower the dumbbells to the floor."
+    "Начните упражнение, поместив две гантели на пол перед скамьей.",
+    "Присядьте на край скамьи так, чтобы ноги были примерно на ширине плеч. Убедитесь, что ваши стопы твердо стоят на полу.",
+    "Возьмите обе гантели и поднимите их таким образом, чтобы предплечья опирались о бедра, а ладони смотрели вниз. Ваши запястья должны свисать над краем бедер.",
+    "Начните сгибание запястий вверх, выдыхайте при этом движение.",
+    "Медленно вернитесь в исходное положение, задержите дыхание во время этого этапа. Важно: предплечья остаются неподвижными; только запястья совершают движущееся действие.",
+    "Повторите упражнение необходимое количество раз.",
+    "Когда закончите, просто опустите гантели на пол."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

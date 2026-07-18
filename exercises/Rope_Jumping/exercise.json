@@ -1,19 +1,20 @@
 {
-  "name": "Rope Jumping",
+  "name": "Прыжки со скакалкой",
   "force": null,
-  "level": "intermediate",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "hamstrings"
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Hold an end of the rope in each hand. Position the rope behind you on the ground. Raise your arms up and turn the rope over your head bringing it down in front of you. When it reaches the ground, jump over it. Find a good turning pace that can be maintained. Different speeds and techniques can be used to introduce variation.",
-    "Rope jumping is exciting, challenges your coordination, and requires a lot of energy. A 150 lb person will burn about 350 calories jumping rope for 30 minutes, compared to over 450 calories running."
+    "Возьмите по одному концу веревки в каждую руку. Поместите веревку позади себя на пол. Поднимите руки вверх и перекрутите веревку над головой, опуская ее перед собой. Когда она достигнет земли, прыгните через нее. Найдите подходящий темп вращения, который можно поддерживать. Различные скорости и техники могут использоваться для внесения разнообразия.",
+    "Прыжки со скакалкой – это увлекательное упражнение, которое требует хорошей координации и затрачивает много энергии. Человек весом 68 кг может сжечь около 350 калорий за 30 минут прыжков на скакалке, по сравнению более чем 450 калориями при беге."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

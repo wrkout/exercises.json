@@ -1,21 +1,22 @@
 {
-  "name": "Heavy Bag Thrust",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Удар от груди по боксерскому мешку",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Utilize a heavy bag for this exercise. Assume an upright stance next to the bag, with your feet staggered, fairly wide apart. Place your hand on the bag at about chest height. This will be your starting position.",
-    "Begin by twisting at the waist, pushing the bag forward as hard as possible. Perform this move quickly, pushing the bag away from your body.",
-    "Receive the bag as it swings back by reversing these steps."
+    "Для выполнения этого упражнения используйте тяжелый боксерский мешок. Встаньте прямо перед мешком, немного расставив ноги для устойчивости и поставив одну ногу вперед. Поставьте руку на мешке примерно на уровне грудной клетки – это ваша исходная позиция.",
+    "Начните движение с поворота корпуса в талии, одновременно сильно отводя мешок вперёд. Выполняйте этот толчок быстро, отдаляя мешок от тела.",
+    "Вернитесь в исходное положение, принимая удар мешка и повторяя обратные движения."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

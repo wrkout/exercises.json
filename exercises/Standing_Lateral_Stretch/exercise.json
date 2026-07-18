@@ -1,18 +1,19 @@
 {
-  "name": "Standing Lateral Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Боковая растяжка стоя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Take a slightly wider than hip distance stance with your knees slightly bent.",
-    "Place your right hand on your right hip to support the spine.",
-    "Raise your left arm in a vertical line and place your left hand behind your head. Keep it there as you incline your torso to the right.",
-    "Keep your weight evenly distributed between both legs (don't lean into your left hip). Switch sides."
+    "Встаньте, ноги шире плеч, слегка согните колени.",
+    "Поставьте правую руку на правом бедре для поддержки позвоночника.",
+    "Поднимите левую руку вверх по вертикали и положите ее за голову. Удерживайте положение руки во время наклона туловища вправо.",
+    "Равномерно распределите вес между обеими ногами (не перекладывайте его на левое бедро). Повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

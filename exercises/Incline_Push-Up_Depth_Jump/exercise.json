@@ -1,21 +1,22 @@
 {
-  "name": "Incline Push-Up Depth Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Выпрыгивание с отжимания на возвышении",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "For this drill you will need a box about 12 inches high, and two thick mats or aerobics steps.",
-    "Place the steps just outside of your shoulders, and place your feet on top of the box so that you are in an incline pushup position, your hands just inside the steps. This will be your starting position.",
-    "Begin by bending at the elbows to lower your body, quickly reversing position to push your body off of the ground. As you leave the ground, move your hands onto the steps, bending your elbows to absorb the impact.",
-    "Repeat the motion to return to the starting position."
+    "Для этого упражнения вам понадобится ящик высотой около 30 сантиметров и две толстые коврики или платформы для аэробики.",
+    "Поместите платформы по обе стороны от плеч, а поставьте ноги поверх ящика так, чтобы вы оказались в положении наклонных отжиманий. Ваши руки должны быть расположены чуть внутри платформ. Это будет ваша исходная позиция.",
+    "Начинайте движение с изгиба локтей для опускания тела вниз, затем быстро меняете положение и толкаете тело вверх. Отрываясь от земли, переместите ваши руки на платформы, согнув локти, чтобы смягчить удар.",
+    "Повторите это движение, возвращаясь в исходную позицию."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

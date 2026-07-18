@@ -1,20 +1,21 @@
 {
-  "name": "Standing Olympic Plate Hand Squeeze",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Сжатие блинов стоя",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "secondaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "instructions": [
-    "To begin, stand straight while holding a weight plate by the ridge at arm's length in each hand using a neutral grip (palms facing in). You feet should be shoulder width apart from each other. This will be your starting position.",
-    "Lower the plates until the fingers are nearly extended but can still hold weights. Inhale as you lower the plates.",
-    "Now raise the plates back to the starting position as you exhale by closing your hands.",
-    "Repeat for the recommended amount of repetitions prescribed in your program."
+    "Начните, встаньте прямо и удерживайте по одному весу в каждой руке за край. Ладони должны быть обращены внутрь (нейтральный хват). Ноги расставьте на ширине плеч – это ваша исходная позиция.",
+    "Медленно опустите блины вниз до тех пор, пока пальцы почти не разогнутся, но вы все еще можете удерживать вес. Вдохните при этом движении.",
+    "Теперь поднимите блины обратно в начальное положение, сжимая руки и выдыхая.",
+    "Повторите упражнение необходимое количество раз согласно вашей программе."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

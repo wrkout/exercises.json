@@ -1,24 +1,25 @@
 {
-  "name": "Incline Dumbbell Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим штанги лежа на скамье с наклоном",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie back on an incline bench with a dumbbell in each hand atop your thighs. The palms of your hands will be facing each other.",
-    "Then, using your thighs to help push the dumbbells up, lift the dumbbells one at a time so that you can hold them at shoulder width.",
-    "Once you have the dumbbells raised to shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
-    "Be sure to keep full control of the dumbbells at all times. Then breathe out and push the dumbbells up with your chest.",
-    "Lock your arms at the top, hold for a second, and then start slowly lowering the weight. Tip Ideally, lowering the weights should take about twice as long as raising them.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "When you are done, place the dumbbells back on your thighs and then on the floor. This is the safest manner to release the dumbbells."
+    "Лягте спиной на скамью, угол которой составляет примерно 30-45 градусов. Возьмите гантели в каждую руку и поместите их поверх своих бедер.",
+    "Используйте свои бедра, чтобы помочь поднять гантели вверх, поднимая по одной до тех пор, пока не сможете удерживать их на уровне плеч.",
+    "Когда вы подняли обе гантели к уровню плеч, поверните запястья так, чтобы ладони были обращены от вас. Это будет ваше исходное положение.",
+    "В течение всего упражнения сохраняйте полный контроль над гантелями. Выдохните и поднимите гантели вверх за счет работы грудью.",
+    "Выпрямите руки в верхней точке, удерживайте это положение на секунду, а затем медленно опустите вес вниз. Важно: Опускание веса должно занимать примерно столько же времени, сколько поднятие.",
+    "Повторите упражнение необходимое количество раз.",
+    "Когда закончите, аккуратно положите гантели обратно на свои бедра и затем на пол – это самый безопасный способ их опустить."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

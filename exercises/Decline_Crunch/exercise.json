@@ -1,18 +1,21 @@
 {
-  "name": "Decline Crunch",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
+  "name": "Обратные скручивания на скамье",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Secure your legs at the end of the decline bench and lie down.",
-    "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
-    "While pushing the small of your back down in the bench to better isolate your abdominal muscles, begin to roll your shoulders off it.",
-    "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the bench only about four inches, and your lower back should remain on the bench. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
-    "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Надежно зафиксируйте ноги в конце скамьи для обратных упражнений и лягте вниз спиной. ",
+    "Теперь положите руки легко по обеим сторонам головы, согнув локти внутрь. Совет: Не сжимайте пальцы позади своей головы.",
+    "Прижимая поясницу к скамье, чтобы лучше изолировать мышцы живота, начинайте поднимать плечи от скамьи.",
+    "Продолжайте прижать нижнюю часть спины к скамье как можно сильнее во время сокращения мышц пресса и выдоха. Ваши лопатки должны оторваться от скамьи примерно на 10 сантиметров, а поясница должна остаться касающейся скамьи. В верхней точке движения сильно напрягите мышцы живота и удерживайте это положение в течение секунды. Совет: Сосредоточьтесь на медленных контролируемых движениях - не используйте импульс.",
+    "После удержания напряжения начните плавно опускайтесь обратно в исходное положение, выполняя вдох.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

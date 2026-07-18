@@ -1,19 +1,20 @@
 {
-  "name": "Cable Seated Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Скручивания на тренажере с тросом (сидя)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Seat on a flat bench with your back facing a high pulley.",
-    "Grasp the cable rope attachment with both hands (with the palms of the hands facing each other) and place your hands securely over both shoulders. Tip: Allow the weight to hyperextend the lower back slightly. This will be your starting position.",
-    "With the hips stationary, flex the waist so the elbows travel toward the hips. Breathe out as you perform this step.",
-    "As you inhale, go back to the initial position slowly.",
-    "Repeat for the recommended amount of repetitions."
+    "Упритесь спиной в скамью перед блочным тренажером, настроенным на верхний блок.",
+    "Возьмитесь за рукоятку для тяги кабеля обеими руками ладонями друг к другу и положите руки поверх плеч. Совет: Позвольте весу немного прогнуть поясницу в нижней точке. Это будет ваше исходное положение.",
+    "Сохраняя неподвижным таз, скрутитесь корпусом так, чтобы локти приближались к бедрам. Выдыхайте при этом движении.",
+    "Набирая воздух, медленно вернитесь в начальное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

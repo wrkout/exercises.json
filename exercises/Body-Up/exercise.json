@@ -1,21 +1,22 @@
 {
-  "name": "Body-Up",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Подъем корпуса от пола",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "forearms"
+    "пресс",
+    "предплечья"
   ],
   "instructions": [
-    "Assume a plank position on the ground. You should be supporting your bodyweight on your toes and forearms, keeping your torso straight. Your forearms should be shoulder-width apart. This will be your starting position.",
-    "Pressing your palms firmly into the ground, extend through the elbows to raise your body from the ground. Keep your torso rigid as you perform the movement.",
-    "Slowly lower your forearms back to the ground by allowing the elbows to flex.",
-    "Repeat."
+    "Примите положение планки, опираясь на носки и предплечья. Ваше тело должно быть прямым, а расстояние между предплечьями — примерно равным ширине плеч. Это будет ваша исходная позиция.",
+    "Плотно прижав ладони к полу, выпрямите руки в локтях и поднимите свое тело над полом. Старайтесь держать корпус напряженным во время выполнения движения.",
+    "Медленно опуститесь обратно на предплечья, сгибая руки в локтях.",
+    "Повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

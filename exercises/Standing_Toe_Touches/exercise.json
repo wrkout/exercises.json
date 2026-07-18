@@ -1,18 +1,19 @@
 {
-  "name": "Standing Toe Touches",
-  "force": "static",
-  "level": "beginner",
+  "name": "Наклоны вперед стоя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves"
+    "икры"
   ],
   "instructions": [
-    "Stand with some space in front and behind you.",
-    "Bend at the waist, keeping your legs straight, until you can relax and let your upper body hang down in front of you. Let your arms and hands hang down naturally. Hold for 10 to 20 seconds."
+    "Встаньте, оставив немного свободного пространства перед собой и позади себя.",
+    "Согнитесь в талии, держа ноги прямыми, пока не почувствуете расслабление и верхняя часть тела опустится вниз. Дайте рукам и кистям свободно висеть. Задержитесь в этом положении от 10 до 20 секунд."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

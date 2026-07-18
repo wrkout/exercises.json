@@ -1,19 +1,25 @@
 {
-  "name": "Bench Press - With Bands",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Using a flat bench secure a band under the leg of the bench that is nearest to your head.",
-    "Once the band is secure, grab it by both handles and lie down on the bench.",
-    "Extend your arms so that you are holding the band handles in front of you at shoulder width.",
-    "Once at shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
-    "Bring down the handles slowly until your elbow forms a 90 degree angle. Keep full control at all times.",
-    "As you breathe out, bring the handles up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions of your training program."
+  "name": "Жим штанги лежа с резинками",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Установите плоскую скамью, закрепив резинки под ножкой скамьи, расположенной ближе к голове.",
+    "Захватитесь руками за ручки резинок и лягте на скамью.",
+    "Выпрямите руки так, чтобы держать ручки резинок перед собой на ширине плеч.",
+    "Поверните запястья вперед таким образом, чтобы ладони были обращены от вас. Это будет ваше исходное положение.",
+    "Медленно опустите ручки до тех пор, пока локоть не образует угол в 90 градусов. Всегда сохраняйте полный контроль над движением.",
+    "На выдохе поднимите ручки вверх за счет работы грудных мышц. Зафиксируйте руки в сокращенном положении, сожмите грудь и удерживайте это положение на секунду, затем медленно начинайте опускать вниз. Совет: Подъем должен занимать как минимум столько же времени, сколько спуск.",
+    "Повторите упражнение необходимое количество раз согласно вашей тренировочной программе."
+  ],
+  "category": "сила",
+  "aliases": []
 }

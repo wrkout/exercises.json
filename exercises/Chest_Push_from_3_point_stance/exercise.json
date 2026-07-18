@@ -1,21 +1,22 @@
 {
-  "name": "Chest Push from 3 point stance",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Отжимания от пола в стойке на трех точках",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Begin in a three point stance, squatted down with your back flat and one hand on the ground. Place the medicine ball directly in front of you.",
-    "To begin, take your first step as you pull the ball to your chest, positioning both hands to prepare for the throw.",
-    "As you execute the second step, explosively release the ball forward as hard as possible."
+    "Начните из положения стоя на трех опорах (две руки и одна нога), присядьте, выпрямляя спину, поставьте одну руку на пол. Поместите мяч для фитнеса прямо перед собой.",
+    "Чтобы начать движение, сделайте первый шаг вперед одновременно подтягивая мяч к груди, расположив обе ладони так, чтобы подготовиться к броску.",
+    "На втором шаге резко выбросьте мяч вперёд с максимальным усилием."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

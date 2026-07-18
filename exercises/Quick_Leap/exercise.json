@@ -1,21 +1,22 @@
 {
-  "name": "Quick Leap",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Быстрый прыжок на платформу",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "hamstrings"
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "You will need a box for this exerise.",
-    "Begin facing the box standing 1-2 feet from its edge.",
-    "By utilizing your hips, hop onto the box, landing on both legs. Ensure that you land with your legs bent and your feet flat.",
-    "Immediately upon landing, fully extend through the entire body and swing your arms overhead to explode off of the box. Use your legs to absorb the impact of landing."
+    "Для выполнения этого упражнения вам понадобится платформа.",
+    "Начните, стоя лицом к платформе на расстоянии от одного до двух футов (около 30-61 см) от ее края.",
+    "Используя силу бедер, подпрыгните на платформу и приземлитесь обеими ногами. Убедитесь, что вы садитесь с согнутыми коленями и плотно стопами.",
+    "Сразу после касания земли полностью разожмите все тело и сделайте мах руками вверх над головой, чтобы оттолкнуться от платформы. Используйте ноги для смягчения удара при посадке."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,16 +1,17 @@
 {
-  "name": "Quadriceps-SMR",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "foam roll",
+  "name": "Растяжка квадрицепса с помощью ролика",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "валик для МФР",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.",
-    "Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides."
+    "Лягте на пол лицом вниз, опираясь руками или предплечьями о поверхность. Поместите массажный валик под одну ногу в область передней поверхности бедра (квадрицепс), при этом стопу держите поднятой над полом. Старайтесь максимально расслабить эту ногу. Это будет ваша исходная позиция.",
+    "Перенесите вес тела на растягиваемую ногу настолько, насколько это комфортно, и перемещайте валик от области выше колена до ниже бедра, удерживая его в точках напряжения 10-30 секунд. Затем перейдите к другой стороне."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

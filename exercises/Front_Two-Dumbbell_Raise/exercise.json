@@ -1,18 +1,19 @@
 {
-  "name": "Front Two-Dumbbell Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей перед собой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Pick a couple of dumbbells and stand with a straight torso and the dumbbells on front of your thighs at arms length with the palms of the hand facing your thighs. This will be your starting position.",
-    "While maintaining the torso stationary (no swinging), lift the dumbbells to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arms are slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
-    "As you inhale, lower the dumbbells back down slowly to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Выберите две гантели и встаньте прямо, удерживая их на внешней стороне бедер. Ладони должны быть обращены к вам.",
+    "Сохраняя корпус неподвижным (без разворотов), поднимите гантели вперед с небольшим изгибом в локтевых суставах, при этом ладонями всегда вниз. Продолжайте движение вверх до тех пор, пока руки не окажутся чуть выше параллели полу. Выдохните во время этого движения и сделайте паузу на секунду.",
+    "На вдох медленно опустите гантели обратно в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

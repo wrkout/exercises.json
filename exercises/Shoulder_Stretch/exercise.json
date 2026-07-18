@@ -1,13 +1,16 @@
 {
-  "name": "Shoulder Stretch",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Растяжка плеч",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
-  "primaryMuscles": ["shoulders"],
+  "primaryMuscles": [
+    "плечи"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Reach your left arm across your body and hold it straight."
+    "Вытяните левую руку через тело и удерживайте ее прямой."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

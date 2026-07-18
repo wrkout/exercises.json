@@ -1,21 +1,22 @@
 {
-  "name": "Olympic Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Олимпийский присед со штангой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Begin with a barbell supported on top of the traps. The chest should be up, and the head facing forward. Adopt a hip width stance with the feet turned out as needed.",
-    "Descend by flexing the knees, refraining from moving the hips back as much as possible. This requires that the knees travel forward; ensure that they stay aligned with the feet. The goal is to keep the torso as upright as possible. Continue all the way down, keeping the weight on the front of the heel.",
-    "At the moment the upper legs contact the lower, reverse the motion, driving the weight upward."
+    "Начните с того, что расположите гриф штанги на верхней части трапециевидных мышц. Спина должна быть прямой, грудь расправлена, а голова направлена вперед. Примите стойку шириной плечи или немного шире, слегка развернув стопы наружу.",
+    "Опускайтесь вниз, сгибая колени и стараясь максимально избегать отведения бедер назад. Это требует того, чтобы колени двигались вперёд; убедитесь, что они остаются на одной линии со ступнями. Важно держать корпус как можно более вертикально. Продолжайте опускаться до тех пор, пока верхняя часть бёдра не коснется нижней части голени или будет достигнут нижний предел амплитуды движения, сохраняю вес над передней частью пятки.",
+    "В момент касания верхней части бедер и нижней части голеней (или в конце диапазона), разверните движение, поднимая штангу вверх."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

@@ -1,16 +1,19 @@
 {
-  "name": "Hip Flexion with Band",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
-  "primaryMuscles": ["quadriceps"],
+  "name": "Сгибание бедра с эластичной лентой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Secure one end of the band to the lower portion of a post and attach the other to one ankle.",
-    "Face away from the attachment point of the band.",
-    "Keeping your head and your chest up, raise your knee up to 90 degrees and pause.",
-    "Return the leg to the starting position."
+    "Закрепите один конец резиновой петли в нижней части стойки, а другой - на лодыжке.",
+    "Встаньте спиной к точке крепления резинки.",
+    "Держа голову и грудь прямо, поднимите колено до угла 90 градусов и задержитесь в этом положении.",
+    "Верните ногу обратно в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

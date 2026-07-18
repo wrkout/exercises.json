@@ -1,26 +1,27 @@
 {
-  "name": "Power Jerk",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Прыжок с толком (Power Jerk)",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Standing with the weight racked on the front of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible.",
-    "Drive through the heels create as much speed and force as possible, and be sure to move your head out of the way as the bar leaves the shoulders.",
-    "At this moment as the feet leave the floor, the feet must be placed into the receiving position as quickly as possible. In the brief moment the feet are not actively driving against the platform, the athletes effort to push the bar up will drive them down. The feet should be moved to a slightly wider stance, with the knees partially bent.",
-    "Receive the bar with the arms locked out overhead.",
-    "Return to a standing position."
+    "Исходное положение: встаньте прямо, вес находится на передней части плеч. Начинайте движение вниз в приседании («дим»). Ноги должны быть расположены под бедрами, слегка согните колени, не отводя таз назад. Присядьте лишь немного и сразу же резко измените направление движения.",
+    "Мощно толкайтесь ногами (через пятки), создавая максимальную скорость и усилие. Важно также убрать голову из-под штанги в момент ее подъема с плеч.",
+    "В тот момент, когда ноги отрываются от пола, необходимо как можно быстрее перевести их в положение для приема: немного шире на ширине плеч или чуть больше, колени слегка согнуты.",
+    "Зафиксируйте штангу над головой, полностью выпрямив руки.",
+    "Вернитесь в исходное стоячее положение."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

@@ -1,22 +1,23 @@
 {
-  "name": "Weighted Ball Hyperextension",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "exercise ball",
+  "name": "Гиперэкстензия с отягощением",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "фитнес-мяч",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "middle back"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "средняя часть спины"
   ],
   "instructions": [
-    "To begin, lie down on an exercise ball with your torso pressing against the ball and parallel to the floor. The ball of your feet should be pressed against the floor to help keep you balanced. Place a weighted plate under your chin or behind your neck. This is the starting position.",
-    "Slowly raise your torso up by bending at the waist and lower back. Remember to exhale during this movement.",
-    "Hold the contraction on your lower back for a second and lower your torso back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions prescribed in your program."
+    "Начните, лежа на фитболе так, чтобы ваш торс касался мяча и был параллелен полу. Пятки должны быть плотно прижаты к полу для сохранения равновесия. Поместите утяжеленный диск под подбородок или за шею. Это исходное положение.",
+    "Медленно поднимайте верхнюю часть тела, сгибаясь в талии и пояснице. Не забывайте выдыхать во время этого движения.",
+    "Задержитесь на секунду в верхней точке, чувствуя напряжение в нижней части спины, а затем медленно опустите тело обратно в исходное положение, выполняя вдох.",
+    "Повторите упражнение необходимое количество раз согласно вашей программе."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

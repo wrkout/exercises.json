@@ -1,24 +1,25 @@
 {
-  "name": "Cable Seated Lateral Raise",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Тяга стоя на скамье, сидя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "middle back",
-    "traps"
+    "средняя часть спины",
+    "трапеции"
   ],
   "instructions": [
-    "Stand in the middle of two low pulleys that are opposite to each other and place a flat bench right behind you (in perpendicular fashion to you; the narrow edge of the bench should be the one behind you). Select the weight to be used on each pulley.",
-    "Now sit at the edge of the flat bench behind you with your feet placed in front of your knees.",
-    "Bend forward while keeping your back flat and rest your torso on the thighs.",
-    "Have someone give you the single handles attached to the pulleys. Grasp the left pulley with the right hand and the right pulley with the left after you select your weight. The pulleys should run under your knees and your arms will be extended with palms facing each other and a slight bend at the elbows. This will be the starting position.",
-    "While keeping the arms stationary, raise the upper arms to the sides until they are parallel to the floor and at shoulder height. Exhale during the execution of this movement and hold the contraction for a second.",
-    "Slowly lower your arms to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions. Tip: Maintain upper arms perpendicular to torso and a fixed elbow position (10 degree to 30 degree angle) throughout exercise."
+    "Встаньте посередине двух нижних блоков тренажера, расположенных друг напротив друга. Поставьте плоскую лавку прямо за собой (перпендикулярно вам; узкий край скамейки должен быть обращен к вам). Выберите вес для каждого блока.",
+    "Теперь сядьте на края этой скамьи так, чтобы ваши ноги были перед коленями.",
+    "Наклонитесь вперед, сохраняя прямую спину и опираясь торсом на бедра.",
+    "Попросите кого-нибудь подать вам одинаковые рукоятки для блоков. Возьмите левую рукоятку правой рукой и правую – левой после выбора веса. Блоки должны проходить под коленями, а ваши руки будут выпрямлены с ладонями, обращенными друг к другу, при небольшом изгибе в локтях. Это будет исходное положение.",
+    "Сохраняя неподвижность верхней части рук, поднимайте их по сторонам до тех пор, пока они не станут параллельными полу и будут находиться на уровне плеч. Выдыхайте во время выполнения этого движения и удерживайте напряжение одну секунду.",
+    "Медленно опустите руки в исходное положение, выполняя вдох.",
+    "Повторите упражнение необходимое количество раз. Совет: Держите верхнюю часть рук перпендикулярно туловищу и сохраняйте фиксированное положение локтей (угол от 10 до 30 градусов) на протяжении всего выполнения."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

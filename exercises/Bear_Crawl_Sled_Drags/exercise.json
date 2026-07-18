@@ -1,20 +1,21 @@
 {
-  "name": "Bear Crawl Sled Drags",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Проходы «медвежьим» шагом с отягощенной санями",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Wearing either a harness or a loose weight belt, attach the chain to the back so that you will be facing away from the sled. Bend down so that your hands are on the ground. Your back should be flat and knees bent. This is your starting position.",
-    "Begin by driving with legs, alternating left and right. Use your hands to maintain balance and to help pull. Try to keep your back flat as you move over a given distance."
+    "Наденьте либо специальный жилет, либо свободный пояс для утяжелителей и закрепите цепь на нем так, чтобы вы двигались спиной к сани. Наклонитесь вперед, поставив руки на пол. Ваша спина должна быть прямой, а колени согнуты. Это ваша исходная позиция.",
+    "Начните движение, отталкиваясь ногами поочередно левой и правой сторонами. Используйте руки для поддержания равновесия и помощи в тяге. Старайтесь держать спину ровной во время движения на определенное расстояние."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

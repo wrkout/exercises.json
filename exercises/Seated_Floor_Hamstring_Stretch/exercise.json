@@ -1,18 +1,19 @@
 {
-  "name": "Seated Floor Hamstring Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка задней поверхности бедра сидя на полу",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves"
+    "икры"
   ],
   "instructions": [
-    "Sit on a mat with your right leg extended in front of you and your left leg bent with your foot against your right inner thigh.",
-    "Lean forward from your hips and reach for your ankle until you feel a stretch in your hamstring. Hold for 15 seconds, then repeat for your other side."
+    "Сядьте на коврик, вытянув правую ногу вперед и согнув левую с упором стопы во внутреннюю поверхность правого бедра.",
+    "Наклонитесь вперед от таза и дотроньтесь рукой до лодыжки правой ноги, чувствуя растяжение в задней поверхности бедра. Задержите положение на 15 секунд, затем повторите упражнение для другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

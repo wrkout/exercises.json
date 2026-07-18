@@ -1,18 +1,19 @@
 {
-  "name": "Shoulder Circles",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Круговые движения плечами",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "instructions": [
-    "With shoulders relaxed and arms resting loosely at your sides (or in your lap if you're seated), gently roll your shoulders forward, up, back, and down.",
-    "Reverse direction. You can do this exercise alternating shoulders or both at the same time."
+    "Расслабьте плечи и опустите руки вдоль тела (или положите их на колени, если вы сидите). Плавно вращайте плечами вперед, вверх, назад и вниз.",
+    "Повторите движение в обратном направлении. Вы можете выполнять это упражнение поочередно для каждой стороны или одновременно."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

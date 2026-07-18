@@ -1,27 +1,28 @@
 {
-  "name": "Hang Snatch - Below Knees",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Рывок с виса – ниже коленей",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "calves",
-    "forearms",
-    "glutes",
-    "lower back",
-    "quadriceps",
-    "shoulders",
-    "traps"
+    "пресс",
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "поясница",
+    "квадрицепс",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "Begin with a wide grip on the bar, with an overhand or hook grip. The feet should be directly below the hips with the feet turned out. Your knees should be slightly bent, and the torso inclined forward. The spine should be fully extended and the head facing forward. The bar should be just below the knees. This will be your starting position.",
-    "Aggressively extend through the legs and hips. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
-    "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. Receive the bar with your body as low as possible and the arms fully extended overhead.",
-    "Return to a standing position with the weight overhead, and then return the weight to the floor under control."
+    "Начните движение с широкого хвата на грифе (прямым или обратным хватом). Ноги должны быть расположены прямо под бедрами, слегка развернутыми наружу. Колени немного согнуты, корпус наклонен вперед. Спина должна быть прямой, а голова направлена вперед. Гриф находится чуть ниже коленей – это ваша исходная позиция.",
+    "Резко выпрямите ноги и таз. В момент максимального удлинения сделайте разводку плечами вверх и согните локти в стороны.",
+    "Одновременно с перемещением ног в положение для приема, энергично подтянитесь к грифе, поднимая его над головой. Приемьте гриф как можно ниже, полностью выпрямив руки над собой.",
+    "Вернувшись в стоячее положение с весом над головой, плавно опустите вес на пол."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

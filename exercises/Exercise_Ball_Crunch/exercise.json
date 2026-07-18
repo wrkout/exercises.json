@@ -1,19 +1,20 @@
 {
-  "name": "Exercise Ball Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "exercise ball",
+  "name": "Скручивания на фитболе",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "фитнес-мяч",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on an exercise ball with your lower back curvature pressed against the spherical surface of the ball. Your feet should be bent at the knee and pressed firmly against the floor. The upper torso should be hanging off the top of the ball. The arms should either be kept alongside the body or crossed on top of your chest as these positions avoid neck strains (as opposed to the hands behind the back of the head position).",
-    "Lower your torso into a stretch position keeping the neck stationary at all times. This will be your starting position.",
-    "With the hips stationary, flex the waist by contracting the abdominals and curl the shoulders and trunk upward until you feel a nice contraction on your abdominals. The arms should simply slide up the side of your legs if you have them at the side or just stay on top of your chest if you have them crossed. The lower back should always stay in contact with the ball. Exhale as you perform this movement and hold the contraction for a second.",
-    "As you inhale, go back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте спиной на фитбол так, чтобы поясница плотно прилегала к поверхности мяча. Согните ноги в коленях и твердо поставьте их на пол. Верхняя часть туловища должна свисать с верхней части мяча. Руки можно держать вдоль тела или сложить поверх груди – это поможет избежать напряжения шеи (в отличие от положения, когда руки находятся за головой).",
+    "Примите исходное положение: опустите верхнюю часть торса в растянутое состояние, при этом держите голову неподвижно.",
+    "Сохраняя бедра на месте, согните корпус, напрягая мышцы живота и поднимая плечи вверх. Вы должны почувствовать сокращение мышц пресса. Если руки находятся вдоль тела, они просто скользят по ногам во время подъема; если же вы скрестили их поверх груди, оставьте их в этом положении. Поясница всегда должна оставаться касаться мяча. Напрягите пресс и сделайте вдох.",
+    "Начните движение вверх, выполняя эксцентрическую фазу (медленно опускайтесь).",
+    "Выдохните во время подъема корпуса."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

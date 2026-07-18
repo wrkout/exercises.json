@@ -1,19 +1,25 @@
 {
-  "name": "Elevated Cable Rows",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "cable",
-  "primaryMuscles": ["lats"],
-  "secondaryMuscles": ["middle back", "traps"],
-  "instructions": [
-    "Get a platform of some sort (it can be an aerobics or calf raise platform) that is around 4-6 inches in height.",
-    "Place it on the seat of the cable row machine.",
-    "Sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
-    "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
-    "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
-    "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Тяга верхнего блока к груди стоя на возвышении",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "широчайшие мышцы спины"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "средняя часть спины",
+    "трапеции"
+  ],
+  "instructions": [
+    "Используйте платформу высотой около 10-15 см (это может быть платформа для аэробики или тренажер для подъема икр).",
+    "Поместите ее на сиденье тренажера для тяги верхнего блока.",
+    "Сядьте на тренажёр, поставьте ноги на переднюю платформу или перекладину, убедитесь, что колени слегка согнуты и не зафиксированы в прямом положении.",
+    "Наклонитесь вперед, сохраняя естественное положение спины, и возьмитесь V-образные рукоятки.",
+    "Выпрямив руки, оттяните корпус назад до тех пор, пока ваше тело не образует угол 90 градусов с ногами. Спина должна быть слегка прогнута, а грудь выведена вперед. Вы должны чувствовать растяжение широчайших мышц спины в исходном положении.",
+    "Сохраняя неподвижность корпуса, тяните рукоятки к себе, держа руки близко к телу, пока не коснетесь животом. Делайте вдох во время этого движения. В этот момент вы должны сильно напрягать мышцы спины. Задержитесь в этом состоянии на секунду и медленно вернитесь в исходное положение, делая глубокий вздох.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

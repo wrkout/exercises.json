@@ -1,24 +1,25 @@
 {
-  "name": "One Arm Floor Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги одной рукой от пола",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Lie down on a flat surface with your back pressing against the floor or an exercise mat. Make sure your knees are bent.",
-    "Have a partner hand you the bar on one hand. When starting, your arm should be just about fully extended, similar to the starting position of a barbell bench press. However, this time your grip will be neutral (palms facing your torso).",
-    "Make sure the hand you are not using to lift the weight is placed by your side.",
-    "Begin the exercise by lowering the barbell until your elbow touches the ground. Make sure to breathe in as this is the eccentric (lowering part of the exercise).",
-    "Then start lifting the barbell back up to the original starting position. Remember to breathe out during the concentric (lifting part of the exercise).",
-    "Repeat until you have performed your recommended repetitions.",
-    "Switch arms and repeat the movement."
+    "Лягте на ровную поверхность, прижавшись спиной к полу или коврику. Убедитесь, что ваши колени согнуты.",
+    "Попросите партнера передать вам штангу в одну руку. В начале упражнения ваша рука должна быть почти полностью выпрямлена, как и во время жима лежа со штангой. Однако на этот раз хват должен быть нейтральным (ладони обращены к вашему торсу).",
+    "Убедитесь, что рука, которой вы не используете для поднятия веса, находится у вашего бока.",
+    "Начните упражнение, опуская штангу до тех пор, пока ваш локоть не коснется пола. На этом этапе сделайте вдох (эксцентрическая фаза).",
+    "Затем начните поднимать штангу обратно в исходное положение. Не забудьте выдохнуть во время подъема (концентрическая фаза).",
+    "Повторяйте упражнение, пока не выполните рекомендованное количество повторений.",
+    "Смените руку и повторяйте движение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

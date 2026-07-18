@@ -1,19 +1,20 @@
 {
-  "name": "Upper Back-Leg Grab",
-  "force": "static",
-  "level": "beginner",
+  "name": "Упражнение \"Обхват спины и бедер сидя\"",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "lower back",
-    "middle back"
+    "поясница",
+    "средняя часть спины"
   ],
   "instructions": [
-    "While seated, bend forward to hug your thighs from underneath with both arms.",
-    "Keep your knees together and your legs extended out as you bring your chest down to your knees. You can also stretch your middle back by pulling your back away from your knees as your hugging them."
+    "Сидя на полу, наклонитесь вперед, чтобы обнять своими руками внутреннюю поверхность своих бедренных мышц.",
+    "Держите колени вместе и выпрямите ноги во время опускания груди к коленям. Вы также можете растянуть среднюю часть спины, отводя ее назад от коленей при одновременном объятии их руками."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

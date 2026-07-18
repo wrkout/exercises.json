@@ -1,17 +1,18 @@
 {
-  "name": "Triceps Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка трицепса",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Reach your hand behind your head, grasp your elbow and gently pull. Hold for 10 to 20 seconds, then switch sides."
+    "Одним из способов выполнения растяжки является следующее: поднимите руку за голову и захватите ее локоть. Аккуратно потяните, чтобы почувствовать натянутость в мышце. Задержитесь в этом положении от 10 до 20 секунд, затем повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

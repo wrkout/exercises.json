@@ -1,24 +1,27 @@
 {
-  "name": "Reverse Band Deadlift",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["lower back"],
+  "name": "Обратное тяговое упражнение с резинками",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "поясница"
+  ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Set the bar up in a power rack. Attach bands to the top of the rack, using either bands pegs or the frame itself. Attach the other end of the bands to the bar.",
-    "Approach the bar so that it is centered over your feet. You feet should be about hip width apart. Bend at the hip to grip the bar at shoulder width, allowing your shoulder blades to protract. Typically, you would use an overhand grip or an over/under grip on heavier sets.",
-    "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward.",
-    "After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
-    "Lower the bar by bending at the hips and guiding it to the floor."
+    "Установите штангу в стойку для жима. Закрепите резинки на верхней части стойки, используя либо специальные крепления для трубок (пеги), либо саму раму. Прикрепите другой конец резинок к грифе.",
+    "Подойдите к грифу так, чтобы он был расположен по центру относительно ваших ног. Ваши ноги должны быть примерно на ширине бедер. Наклонитесь в талии и возьмите хват чуть шире плеч, позволяя лопаткам развернуться вперед. Обычно используется прямой (верхний) или смешанный (сверху вниз/снизу вверх) хват для более тяжелых подходов.",
+    "Зафиксировав положение ног и хвата, сделайте глубокий вдох, затем опустите бедра и согните колени до касания голеней грифа. Смотрите вперед, держите грудь расправленной, спину прямой и начинайте отталкиваться пятками вверх, поднимая вес.",
+    "После того как гриф пройдет мимо коленей, активно тяните его назад, сводя лопатки вместе одновременно с тем, как выводите бедра вперед в сторону грифа.",
+    "Опустите штангу на пол, слегка прогибаясь в талии."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

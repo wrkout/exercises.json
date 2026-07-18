@@ -1,17 +1,23 @@
 {
-  "name": "Weighted Bench Dip",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["chest", "shoulders"],
-  "instructions": [
-    "For this exercise you will need to place a bench behind your back and another one in front of you. With the benches perpendicular to your body, hold on to one bench on its edge with the hands close to your body, separated at shoulder width. Your arms should be fully extended.",
-    "The legs will be extended forward on top of the other bench. Your legs should be parallel to the floor while your torso is to be perpendicular to the floor. Have your partner place the dumbbell on your lap. Note: This exercise is best performed with a partner as placing the weight on your lap can be challenging and cause injury without assistance. This will be your starting position.",
-    "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
-    "Using your triceps to bring your torso up again, lift yourself back to the starting position while exhaling.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Отжимания на брусьях с отягощением",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "грудь",
+    "плечи"
+  ],
+  "instructions": [
+    "Для выполнения этого упражнения вам понадобится скамья, которую нужно расположить позади спины и еще одна - перед собой. Скамьи должны быть расположены перпендикулярно вашему телу. Возьмитесь за одну из скамей за ее край руками, при этом руки должны располагаться близко к корпусу на ширине плеч. Ваши руки должны быть полностью выпрямлены.",
+    "Ноги необходимо расположить вперед поверх другой скамьи так, чтобы они были параллельны полу, а ваш торс - перпендикулярен полу. Попросите партнера положить груз (другое) вам на колени. Обратите внимание: это упражнение лучше всего выполнять с партнером, поскольку размещение веса на коленях может быть сложным и привести к травмам без посторонней помощи. Это будет ваша исходная позиция.",
+    "Медленно опускайте тело вниз во время вдоха, согнув руки в локтях до тех пор, пока угол между верхней частью плеча и предплечьем не станет немного меньше 90 градусов. Совет: старайтесь держать локти максимально близко к телу на протяжении всего движения. Предплечья всегда должны быть направлены вниз.",
+    "Используя трицепсы, поднимите тело обратно в исходное положение во время выдоха.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

@@ -1,19 +1,20 @@
 {
-  "name": "Elbow Circles",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Круговые движения локтями",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "instructions": [
-    "Sit or stand with your feet slightly apart.",
-    "Place your hands on your shoulders with your elbows at shoulder level and pointing out.",
-    "Slowly make a circle with your elbows. Breathe out as you start the circle and breathe in as you complete the circle."
+    "Сядьте или встаньте, слегка расставив ноги.",
+    "Поставьте руки на плечи так, чтобы предплечья были расположены горизонтально и направлены наружу.",
+    "Медленно выполняйте круговое движение руками в области локтей. Выдыхайте при начале движения и вдыхайте по завершении полного оборота."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

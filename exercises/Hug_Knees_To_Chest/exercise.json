@@ -1,19 +1,20 @@
 {
-  "name": "Hug Knees To Chest",
-  "force": "static",
-  "level": "beginner",
+  "name": "Подтягивание коленей к груди",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "instructions": [
-    "Lie down on your back and pull both knees up to your chest.",
-    "Hold your arms under the knees, not over (that would put to much pressure on your knee joints).",
-    "Slowly pull the knees toward your shoulders. This also stretches your buttocks muscles."
+    "Лягте на спину и подтяните оба колени к животу.",
+    "Оберните руками ноги под коленями, а не сверху (это может создать излишнее давление на суставы).",
+    "Медленно прижимайте колени ближе к плечам. Это также растягивает мышцы ягодиц."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,16 +1,19 @@
 {
-  "name": "Push Press",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим стоя с выпрыгиванием (толчковый жим)",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "quadriceps",
-    "triceps"
+    "квадрицепс",
+    "трицепс"
   ],
   "instructions": [],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": [
+    "жим толчком стоя"
+  ]
 }

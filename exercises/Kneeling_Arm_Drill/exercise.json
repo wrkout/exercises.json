@@ -1,20 +1,21 @@
 {
-  "name": "Kneeling Arm Drill",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Упражнение \"Движения руками в положении на коленях\"",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "instructions": [
-    "This drill helps increase arm efficiency during the run. Begin kneeling, left foot in front, right knee down. Apply pressure through the front heel to keep your glutes and hamstrings activated.",
-    "Begin by blocking the arms in long, pendulum like swings. Close the arm angle, blocking with the arms as you would when jogging, progressing to a run and finally a sprint.",
-    "As soon as your hands pass the hip, accelerate them forward during the sprinting motion to move them as quickly as possible.",
-    "Switch knees and repeat."
+    "Это упражнение помогает улучшить эффективность движений рук во время бега. Начните, стоя на левом колене (левая нога спереди), правое колено опустите вниз. Приложите усилие через пятку передней ноги, чтобы активировать ягодичные мышцы и заднюю поверхность бедра.",
+    "Начинайте движение руками широкими маятникообразными движениями. Согните руки в локтях, блокируя их как при обычной пробежке, постепенно переходя к более быстрому темпу и затем – спринту.",
+    "Как только ваши кисти проходят мимо талии, ускоряйте движение рук вперед во время бега на максимальной скорости.",
+    "Поменяйтесь коленями и повторите упражнение."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

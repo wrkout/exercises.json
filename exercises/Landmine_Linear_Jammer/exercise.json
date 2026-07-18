@@ -1,26 +1,27 @@
 {
-  "name": "Landmine Linear Jammer",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Линейный джеммер для установки Landmine",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "calves",
-    "chest",
-    "hamstrings",
-    "quadriceps",
-    "triceps"
+    "пресс",
+    "икры",
+    "грудь",
+    "мышцы задней поверхности бедра",
+    "квадрицепс",
+    "трицепс"
   ],
   "instructions": [
-    "Position a bar into landmine or, lacking one, securely anchor it in a corner. Load the bar to an appropriate weight and position the handle attachment on the bar.",
-    "Raise the bar from the floor, taking the handles to your shoulders. This will be your starting position.",
-    "In an athletic stance, squat by flexing your hips and setting your hips back, keeping your arms flexed.",
-    "Reverse the motion by powerfully extending through the hips, knees, and ankles, while also extending the elbows to straighten the arms. This movement should be done explosively, coming out of the squat to full extension as powerfully as possible.",
-    "Return to the starting position."
+    "Установите штангу в специальную подставку (landmine) или, при ее отсутствии, надежно закрепите её в углу. Нагрузите штангу подходящим весом и установите рукоятку на грифе.",
+    "Поднимите штангу с пола так, чтобы ручки оказались у плеч. Это будет ваша исходная позиция.",
+    "Примите атлетическую стойку: присядьте, отводя бедра назад и сохраняя согнутые руки.",
+    "Вернитесь в исходное положение, мощно выпрямляясь за счет работы мышц ягодиц, коленей и голеностопа. Одновременно разогните локти, чтобы полностью расправить руки. Движение должно быть взрывным: выйдите из приседа максимально быстро.",
+    "Вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

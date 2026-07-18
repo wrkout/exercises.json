@@ -1,19 +1,25 @@
 {
-  "name": "One Arm Dumbbell Bench Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Lie down on a flat bench with a dumbbell in one hand on top of your thigh.",
-    "By using your thigh to help you get the dumbbell up, clean the dumbbell up so that you can hold it in front of you at shoulder width. Use the hand you are not lifting with to help position the dumbbell over you properly.",
-    "Once at shoulder width, rotate your wrist forward so that the palm of your hand is facing away from you. This will be your starting position.",
-    "Bring down the weights slowly to your side as you breathe in. Keep full control of the dumbbell at all times. Tip: Use the hand that you are not lifting with to help keep the dumbbell balance as you may struggle a bit at first. Only use your non-lifting hand if it is needed. Otherwise, keep it resting to the side.",
-    "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, squeeze your chest, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions of your training program.",
-    "Switch arms and repeat the movement."
+  "name": "Жим штанги лежа одной рукой с гантелью",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Лягте на скамью, плотно прижав одну гантелю к бедру той же стороны.",
+    "Используйте ногу для подъема гантели и переведите ее вперед так, чтобы вы могли держать её перед собой примерно на ширине плеч. Другой рукой помогите правильно расположить гантель над вами.",
+    "Когда гантель окажется в положении на уровне плеч, поверните запястье таким образом, чтобы ладонь была обращена от вас. Это будет ваше исходное положение.",
+    "Медленно опускайте вес к боку во время выдоха. Всегда сохраняйте полный контроль над гантелей. Совет: используйте руку, которой не поднимаете груз, для стабилизации веса, особенно в начале упражнения. Используйте ее только при необходимости; иначе оставьте её на скамье.",
+    "Во время вдохa поднимите вес вверх за счет мышц груди. Выпрямите руки в верхней точке движения, сожмите грудь и удерживайте это положение секунду, затем медленно опустите гантель вниз.",
+    "Повторите упражнение необходимое количество раз согласно вашей программе тренировок.",
+    "Смените руку и повторите движение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

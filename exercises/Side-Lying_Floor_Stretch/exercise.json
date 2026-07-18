@@ -1,16 +1,17 @@
 {
-  "name": "Side-Lying Floor Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка лежа на боку",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "First lie on your left side, bending your left knee in front of you to stabilize your torso (use your abdominal muscles as well to hold you upright).",
-    "Straighten your right leg and rest the right foot on the floor behind your left. Straighten your right arm over your head and gently pull on your right wrist to stretch the entire right side of the body. Switch sides."
+    "Сначала лягте на левый бок, согнув колено и поместив его перед собой для стабилизации корпуса (также задействуйте мышцы живота, чтобы удерживать тело в вертикальном положении).",
+    "Выпрямите правую ногу и поставьте стопу правой ноги на пол позади левой. Вытяните правую руку над головой и аккуратно потянитесь рукой к запястью, растягивая всю правую сторону тела. Перевернитесь на другую сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

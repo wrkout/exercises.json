@@ -1,26 +1,27 @@
 {
-  "name": "Hang Clean - Below the Knees",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга штанги к плечам (ниже колен)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "shoulders",
-    "traps"
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "Begin with a shoulder width, double overhand or hook grip, with the bar hanging just below the knees. Your back should be straight and inclined slightly forward.",
-    "Begin by aggressively extending through the hips, knees and ankles, driving the weight upward. As you do so, shrug your shoulders towards your ears. As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out.",
-    "At peak extension, aggressively pull yourself down, rotating your elbows under the bar as you do so. Receive the bar in a front squat position, the depth of which is dependent upon the height of the bar at the end of the third pull. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom squat position, which will help in the recovery.",
-    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position."
+    "Начните с хватом на ширине плеч: либо двойным верхним, либо обратным. Штангу расположите чуть ниже уровня коленей. Спина должна быть прямой и слегка наклонена вперед.",
+    "Активно выпрямите бедра, колени и голеностоп, поднимая вес вверх. Одновременно сведите лопатки вместе (совершите «тянучку» плечами). Достигнув максимального удлинения тела, перейдите к третьему этапу: интенсивно поднимите плечи («покачайте») и согните руки в предплечьях, вынося локти вверх.",
+    "В момент полного разгибания корпуса резко опуститесь вниз, поворачивая локти из-под штанги. Примите вес в переднем приседании на глубину, зависящую от положения штанги после третьего этапа движения. Штанга должна касаться плеч (впереди), а руки быть расслаблены и слегка касаться горла.",
+    "Немедленно вернитесь в исходное положение, активно толкая пол пятками, сохраняя прямую спину и поднятые локти. Продолжайте движение до полного выпрямления."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

@@ -1,18 +1,19 @@
 {
-  "name": "Seated Overhead Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка спины сидя",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit up straight on an exercise mat.",
-    "Touch the soles of your feet together with your feet six to eight inches in front of your hips.",
-    "Place one hand on the floor beside you and your other hand behind your head.",
-    "Lift your elbow to the ceiling as you incline your torso to the other side. Hold for 10 to 20 seconds, then switch sides."
+    "Сядьте прямо на коврик для упражнений.",
+    "Соедините подошвы ног вместе и расположите стопы примерно в 15-20 сантиметрах перед бедрами.",
+    "Поставьте одну руку на пол рядом с собой, а другую положите за голову.",
+    "Поднимите локоть вверх к потолку одновременно наклоняясь туловищем в противоположную сторону. Задержитесь в этом положении от 10 до 20 секунд, затем повторите упражнение на другой стороне."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

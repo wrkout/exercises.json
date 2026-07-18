@@ -1,20 +1,21 @@
 {
-  "name": "Kettlebell Pass Between The Legs",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Передача гири между ногами",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "shoulders"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи"
   ],
   "instructions": [
-    "Place one kettlebell between your legs and take a comfortable stance. Bend over by pushing your butt out and keeping your back flat.",
-    "Pick up a kettlebell and pass it to your other hand between your legs, in the fashion of a \"W\". Go back and forth for several repetitions."
+    "Поставьте одну гирю между ног и примите удобную стойку. Наклонитесь вперед, отводя таз назад и сохраняя прямую спину.",
+    "Поднимите гирю и передайте ее в другую руку через пространство между вашими ногами, выполняя движение похожей на букву \"W\". Повторите это несколько раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

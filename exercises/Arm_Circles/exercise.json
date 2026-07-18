@@ -1,15 +1,20 @@
 {
-  "name": "Arm Circles",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Круговые движения руками",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["traps"],
-  "instructions": [
-    "Stand up and extend your arms straight out by the sides. The arms should be parallel to the floor and perpendicular (90-degree angle) to your torso. This will be your starting position.",
-    "Slowly start to make circles of about 1 foot in diameter with each outstretched arm. Breathe normally as you perform the movement.",
-    "Continue the circular motion of the outstretched arms for about ten seconds. Then reverse the movement, going the opposite direction."
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "трапеции"
+  ],
+  "instructions": [
+    "Встаньте прямо и вытяните руки в стороны на уровне плеч. Руки должны быть параллельны полу и перпендикулярны туловищу (угол 90 градусов). Это будет ваша исходная позиция.",
+    "Медленно начните делать круговые движения каждой рукой, диаметром примерно 30 сантиметров.",
+    "Продолжайте круговые движения рук в течение приблизительно десяти секунд. Затем измените направление и делайте круги в обратную сторону."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

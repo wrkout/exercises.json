@@ -1,22 +1,23 @@
 {
-  "name": "Close-Grip Barbell Bench Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги узким хватом лежа",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Lie back on a flat bench. Using a close grip (around shoulder width), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
-    "As you breathe in, come down slowly until you feel the bar on your middle chest. Tip: Make sure that - as opposed to a regular bench press - you keep the elbows close to the torso at all times in order to maximize triceps involvement.",
-    "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your triceps muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "When you are done, place the bar back in the rack."
+    "Лягте на скамью спиной вниз. Возьмитесь за гриф близко друг к другу (примерно на ширине плеч), поднимите штангу из стойки и удерживайте ее прямо над собой, выпрямив руки. Это будет ваше исходное положение.",
+    "На вдохе медленно опускайте штангу вниз до тех пор, пока она не коснется средней части груди. Совет: В отличие от обычного жима лежа, старайтесь держать локти максимально близко к корпусу на протяжении всего упражнения, чтобы больше задействовать трицепс.",
+    "После короткой паузы выжмите штангу обратно в исходное положение на выдохе, используя мышцы трицепса. Зафиксируйте руки в полностью разогнутом положении на секунду, затем медленно начните опускать штангу вниз снова. Совет: Опускание должно занимать как минимум вдвое больше времени, чем подъем.",
+    "Повторите упражнение необходимое количество раз.",
+    "Когда закончите, аккуратно положите штангу обратно в стойки."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

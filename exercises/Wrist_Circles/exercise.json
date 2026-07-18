@@ -1,15 +1,18 @@
 {
-  "name": "Wrist Circles",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
-  "primaryMuscles": ["forearms"],
+  "name": "Вращения кистями",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "предплечья"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start by standing straight with your feet being shoulder width apart from each other. Elevate your arms to the side of you until they are fully extended and parallel to the floor at a height that is evenly aligned with your shoulders. Tip: Your torso and arms should form the letter \"T: Your palms should be facing down. This is the starting position.",
-    "Keeping your entire body stationary except for the wrists, begin to rotate both wrists forward in a circular motion. Tip: Pretend that you are trying to draw circles by using your hands as the brush. Breathe normally as you perform this exercise.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, стоя прямо с ногами на ширине плеч друг от друга. Поднимите руки в стороны до уровня пола, параллельно полу, так чтобы они были расположены примерно на уровне ваших плечей. Совет: Ваше тело и руки должны образовывать букву «Т». Ладони рук направлены вниз. Это исходное положение.",
+    "Сохраняя неподвижным все свое тело, кроме запястий, начните вращать обе кисти вперед по кругу. Совет: Представьте себе, что вы рисуете окружности руками как кистью.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

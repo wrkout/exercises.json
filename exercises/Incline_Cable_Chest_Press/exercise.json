@@ -1,20 +1,21 @@
 {
-  "name": "Incline Cable Chest Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Жим штанги на скамье с наклоном (с тренажером)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 45 degrees to the body, with your head and chest up. The elbows should be bent to about 90 degrees. This will be your starting position.",
-    "Begin by extending through the elbow, pressing the handles together straight in front of you. Keep your shoulder blades retracted as you execute the movement.",
-    "After pausing at full extension, return to the starting position, keeping tension on the cables."
+    "Отрегулируйте вес так, чтобы он был для вас подходящим. Сядьте и возьмитесь за рукоятки тренажера. Ваши верхние руки должны быть расположены под углом примерно 45 градусов к телу, а голова и грудная клетка – приподняты. Локти согнуты приблизительно в 90 градусов. Это будет ваше исходное положение.",
+    "Начните движение, выпрямляя локоть и отводя рукоятки вперед друг к другу. В процессе движения старайтесь сводить плечевые суставы вместе.",
+    "После кратковременной паузы в максимально расширенном положении вернитесь в исходную позицию, сохраняя постоянное натяжение тросов."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

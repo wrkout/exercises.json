@@ -1,22 +1,23 @@
 {
   "name": "Anti-Gravity Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "middle back",
-    "traps",
-    "triceps"
+    "средняя часть спины",
+    "трапеции",
+    "трицепс"
   ],
   "instructions": [
-    "Place a bar on the ground behind the head of an incline bench.",
-    "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor. Flex the elbows, performing a reverse curl to bring the bar near your chest. This will be your starting position.",
-    "To begin, press the barbell out in front of your head by extending your elbows. Keep your arms parallel to the ground throughout the movement.",
-    "Return to the starting position and repeat to complete the set."
+    "Положите гриф на пол позади спинкой скамьи для жима под углом. ",
+    "Лячьтесь на скамью животом вниз (лицом вниз). Хватом сверху возьмите штангу с пола. Сгибая локти, выполните обратное сгибание рук к груди — это ваше исходное положение.",
+    "В начале движения выжмите штангу перед собой над головой за счет разгибания локтей. Держите руки параллельно полу на протяжении всего упражнения.",
+    "Вернитесь в исходную позицию и повторите до завершения подхода."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

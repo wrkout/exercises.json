@@ -1,20 +1,21 @@
 {
-  "name": "Full Range-Of-Motion Lat Pulldown",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Тяга верхнего блока широчайшими мышцами спины с полным диапазоном движений",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back",
-    "shoulders"
+    "бицепс",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Either standing or seated on a high bench, grasp two stirrup cables that are attached to the high pulleys. Grab with the opposing hand so your arms are crisscrossed about you and your palms are facing forward.",
-    "Keeping your chest up and maintaining a slight arch in your lower back, pull the handles down as if you were doing a regular pulldown. The range of motion will be more of an arc. During the movement, rotate your hands so that in the bottom position your palms face each other rather than forward. Return slowly to the starting position and repeat."
+    "Встаньте или сядьте на скамью, расположенную под высокими блоками. Возьмитесь за два троса (кабеля), прикрепленные к высоким блокам, перекрестив руки так, чтобы ладони были обращены вперед.",
+    "Держите грудную клетку поднятой и сохраняйте небольшой прогиб в пояснице. Выполните тягу вниз как обычную тягу верхнего блока. Диапазон движения будет больше – дугообразный. Во время выполнения упражнения поворачивайте ладони так, чтобы в нижней точке они были обращены друг к другу, а не вперед. Медленно вернитесь в исходное положение и повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

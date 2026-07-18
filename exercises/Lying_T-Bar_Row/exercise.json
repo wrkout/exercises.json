@@ -1,23 +1,24 @@
 {
-  "name": "Lying T-Bar Row",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Тяга штанги в тренажере \"T-bar\" (в положении лежа)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Load up the T-bar Row Machine with the desired weight and adjust the leg height so that your upper chest is at the top of the pad. Tip: In some machines all you can do is stand on the appropriate step that allows you to be at a height that has the upper chest at the top of the pad.",
-    "Lay face down on the pad and grab the handles. You can either use a palms down, palms up, or palms in position depending on what part of your back you want to emphasize.",
-    "Lift the bar off the rack and extend your arms in front of you. This will be your starting position.",
-    "As you exhale slowly pull the weight up and squeeze your back at the top of the movement. Tip: Keep the upper arms as close to the torso as possible throughout the movement in order to better engage the back muscles. Also, do not lift your body off of the pad at any time and refrain from using the biceps to lift the weight.",
-    "After a second contraction at the top of the movement, as you inhale, slowly go back down to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Загрузите вес на тренажер для тяг, используя рукоятку T-Bar. Отрегулируйте высоту упора так, чтобы верхняя часть груди находилась у самой верхней точки опоры. Совет: В некоторых моделях оборудования единственная возможность регулировки высоты - это использование ступеньки.",
+    "Лягте лицом вниз на опорную платформу и возьмитесь за рукоятку тренажера. Вы можете использовать хват ладонями вниз, вверх или внутрь, в зависимости от того, какую часть спины вы хотите проработать сильнее.",
+    "Поднимите штангу с упора и полностью разогните руки перед собой. Это будет ваше исходное положение.",
+    "Находясь в исходном положении медленно подтягивайте рукоятку к себе, максимально напрягая мышцы спины в верхней точке движения. Совет: Старайтесь держать верхнюю часть рук как можно ближе к корпусу на протяжении всего упражнения для более эффективной проработки мышц спины. Также не отрывайте корпус от платформы и избегайте использования бицепсов при подъеме веса.",
+    "После кратковременного напряжения в верхней точке, медленно опустите штангу обратно в исходное положение на выдохе.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

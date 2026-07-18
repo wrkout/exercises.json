@@ -1,17 +1,18 @@
 {
-  "name": "One Handed Hang",
-  "force": "static",
-  "level": "beginner",
+  "name": "Подтягивание одной рукой",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "instructions": [
-    "Grab onto a chinup bar with one hand, using a pronated grip. Keep your feet on the floor or a step. Allow the majority of your weight to hang from that hand, while keeping your feet on the ground. Hold for 10-20 seconds and switch sides."
+    "Возьмитесь за перекладину для подтягиваний одной рукой хватом ладонями от себя. Поставьте ноги на пол или ступеньку. Перенесите большую часть веса тела на эту руку, удерживая при этом положение ног на полу. Удерживайте это положение в течение 10-20 секунд и затем смените сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,17 +1,18 @@
 {
-  "name": "Chain Handle Extension",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Разгибание рук с цепями через верхний блок",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "You will need two cable handle attachments and a flat bench, as well as chains, for this exercise. Clip the middle of the chains to the handles, and position yourself on the flat bench. Your elbows should be pointing straight up.",
-    "Begin by extending through the elbow, keeping your upper arm still, with your wrists pronated.",
-    "Pause at the lockout, and reverse the motion to return to the starting position."
+    "Для выполнения этого упражнения вам понадобятся два крепления для ручек, скамья и цепи. Закрепите середину цепей на рукоятках и расположитесь на скамейке. Ваши локти должны быть направлены прямо вверх.",
+    "Начните движение, разгибая руки в локтевом суставе, при этом верхняя часть плеча должна оставаться неподвижной; кисти рук повернуты внутрь ладонями вниз.",
+    "Задержите положение максимального сгибания и плавно вернитесь в исходное состояние."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

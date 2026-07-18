@@ -1,21 +1,22 @@
 {
-  "name": "Kneeling Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседание на коленях",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "hamstrings",
-    "lower back"
+    "пресс",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Set the bar to the proper height in a power rack. Kneel behind the bar; it may be beneficial to put a mat down to pad your knees. Slide under the bar, racking it across the back of your shoulders. Your shoulder blades should be retracted and the bar tight across your back. Unrack the weight.",
-    "With your head looking forward, sit back with your butt until you touch your calves.",
-    "Reverse the motion, returning the torso to an upright position."
+    "Установите штангу на нужную высоту в стойке. Встаньте на колени позади штанги; может быть полезно положить под колени мат для амортизации. Поддвиньтесь под перекладину, зацепив ее на задней части плеч. Лопатки должны быть сведены вместе, и штанга плотно прилегать к спине. Снимите вес со стоек.",
+    "С выпрямленной головой опуститесь назад тазом до касания коленей с голенищами.",
+    "Вернитесь в исходное положение, поднимая корпус."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

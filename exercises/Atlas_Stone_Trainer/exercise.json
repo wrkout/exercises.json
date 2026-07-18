@@ -1,22 +1,25 @@
 {
-  "name": "Atlas Stone Trainer",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["lower back"],
+  "name": "Симулятор подъема атласного камня",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "поясница"
+  ],
   "secondaryMuscles": [
-    "biceps",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "бицепс",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "This trainer is effective for developing Atlas Stone strength for those who don't have access to stones, and are typically made from bar ends or heavy pipe.",
-    "Begin by loading the desired weight onto the bar. Straddle the weight, wrapping your arms around the implement, bending at the hips.",
-    "Begin by pulling the weight up past the knees, extending through the hips. As the weight clears the knees, it can be lapped by resting it on your thighs and sitting back, hugging it tightly to your chest.",
-    "Finish the movement by extending through your hips and knees to raise the weight as high as possible. The weight can be returned to the lap or to the ground for successive repetitions."
+    "Этот тренажер эффективен для развития силы, необходимой при работе с атласными камнями, особенно полезен тем, у кого нет доступа к настоящим камням. Обычно он изготавливается из концов штанги или тяжелых труб.",
+    "Начните с загрузки желаемого веса на снаряд. Встаньте напротив груза так, чтобы ноги были расположены по обе стороны от него (вседёржки), обхватите его руками и согнитесь в талии.",
+    "Поднимите вес выше коленей, выпрямляясь за счет работы бедрами. Когда вес окажется над коленами, можно перевести его на переднюю поверхность бёдер, слегка присев вниз и плотно прижав груз к себе.",
+    "Завершите движение полным разгибанием в тазобедренных суставах и коленях для подъема веса как можно выше. Вес может быть возвращен обратно на бедра или опущен на землю для повторения упражнения."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

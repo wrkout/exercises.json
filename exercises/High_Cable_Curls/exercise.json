@@ -1,18 +1,19 @@
 {
-  "name": "High Cable Curls",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Подъем на бицепс с верхним блоком стоя",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand between a couple of high pulleys and grab a handle in each arm. Position your upper arms in a way that they are parallel to the floor with the palms of your hands facing you. This will be your starting position.",
-    "Curl the handles towards you until they are next to your ears. Make sure that as you do so you flex your biceps and exhale. The upper arms should remain stationary and only the forearms should move. Hold for a second in the contracted position as you squeeze the biceps.",
-    "Slowly bring back the arms to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Встаньте между двумя высокими блокальными станциями и возьмитесь за рукоятку каждой рукой. Расположите свои предплечья так, чтобы они были параллельны полу, а ладони обращены к себе. Это будет ваше исходное положение.",
+    "Поднимите рукоятки вверх в направлении себя до тех пор, пока они не окажутся рядом с ушами. При этом согните бицепсы и выдохните. Верхняя часть рук должна оставаться неподвижной, а двигаться должны только предплечья. Задержитесь на секунду в максимально сокращенном положении, напрягая бицепс.",
+    "Медленно верните руки обратно в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

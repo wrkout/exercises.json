@@ -1,19 +1,20 @@
 {
-  "name": "Shoulder Press - With Bands",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
+  "name": "Жим штанги стоя с резинками",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "To begin, stand on an exercise band so that tension begins at arm's length. Grasp the handles and lift them so that the hands are at shoulder height at each side.",
-    "Rotate the wrists so that the palms of your hands are facing forward. Your elbows should be bent, with the upper arms and forearms in line to the torso. This is your starting position.",
-    "As you exhale, lift the handles up until your arms are fully extended overhead."
+    "Начните упражнение, встаньте на эластичную ленту так, чтобы она была слегка натянута. Возьмитесь за рукоятки и поднимите их вверх до уровня плечей по обе стороны от тела.",
+    "Поверните запястья таким образом, чтобы ладони были обращены вперед. Ваши локти должны быть согнуты, а верхняя часть рук и предплечья расположены в одной плоскости с торсом. Это ваше исходное положение.",
+    "На выдохе поднимите рукоятки вверх до полного разгибания рук."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

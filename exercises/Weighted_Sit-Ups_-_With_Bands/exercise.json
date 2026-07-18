@@ -1,18 +1,19 @@
 {
-  "name": "Weighted Sit-Ups - With Bands",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Скручивания с отягощением и резинками",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by strapping the bands around the base of the decline bench. Place the handles towards the inside of the decline bench so that when lying down, you can reach for both of them.",
-    "Position your legs through the decline machine until they are secured. Now reach for the exercise bands with both hands. Use a pronated (palms forward) grip to grasp the handles. Position them near your collar bone and rotate your wrist to a neutral grip (palms facing the torso). Note: Your arms should remain stationary throughout the exercise. This is the starting position.",
-    "Move your torso upward until your upper body is perpendicular to the floor while exhaling. Hold the contraction for a second and lower your upper body back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, закрепив резинки у основания скамьи для наклона. Разместите ручки ближе к внутренней части скамьи так, чтобы лежа на ней вы могли дотянуться до обеих.",
+    "Поставьте ноги в тренажер со спинкой и убедитесь, что они надежно закреплены. Затем возьмитесь за эластичные ленты обоими руками. Сначала используйте прямой хват (ладони вперед), расположите ручки возле основания шеи и поверните запястья так, чтобы ладони смотрели на корпус. Обратите внимание: ваши руки должны оставаться неподвижными во время выполнения упражнения. Это исходное положение.",
+    "Поднимите верхнюю часть тела вверх до тех пор, пока она не станет перпендикулярной полу, выдыхая при этом. Задержитесь в верхней точке секунду и медленно опустите корпус обратно в начальное положение, втягивая воздух.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

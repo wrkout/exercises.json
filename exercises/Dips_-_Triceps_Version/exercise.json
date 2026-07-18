@@ -1,21 +1,22 @@
 {
-  "name": "Dips - Triceps Version",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания на брусьях (акцент на трицепс)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "To get into the starting position, hold your body at arm's length with your arms nearly locked above the bars.",
-    "Now, inhale and slowly lower yourself downward. Your torso should remain upright and your elbows should stay close to your body. This helps to better focus on tricep involvement. Lower yourself until there is a 90 degree angle formed between the upper arm and forearm.",
-    "Then, exhale and push your torso back up using your triceps to bring your body back to the starting position.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Чтобы занять исходное положение, удерживайте свое тело вытянутыми руками над перекладинами, слегка согнув локти.",
+    "Теперь сделайте глубокий вдох и медленно опуститесь вниз. Ваше туловище должно оставаться прямым, а локоть должен быть максимально близким к телу. Это помогает лучше задействовать трицепс. Опускайтесь до тех пор, пока между верхней частью руки и предплечьем не образуется угол 90 градусов.",
+    "Затем выдохните и используйте свои трицепсы для подъема туловища обратно в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

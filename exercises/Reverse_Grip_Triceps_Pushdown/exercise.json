@@ -1,17 +1,20 @@
 {
-  "name": "Reverse Grip Triceps Pushdown",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["triceps"],
+  "name": "Разводка тросом на трицепс обратным хватом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "трицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start by setting a bar attachment (straight or e-z) on a high pulley machine.",
-    "Facing the bar attachment, grab it with the palms facing up (supinated grip) at shoulder width. Lower the bar by using your lats until your arms are fully extended by your sides. Tip: Elbows should be in by your sides and your feet should be shoulder width apart from each other. This is the starting position.",
-    "Slowly elevate the bar attachment up as you inhale so it is aligned with your chest. Only the forearms should move and the elbows/upper arms should be stationary by your side at all times.",
-    "Then begin to lower the cable bar back down to the original staring position while exhaling and contracting the triceps hard.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните с установки грузика (прямого или EZ-образного) на верхний блок тренажера.",
+    "Стоя лицом к грузику, возьмитесь за него ладонями вверх (обратный хват), ширина хвата — примерно равна ширине плеч. Опустите грузик вниз, используя мышцы спины, пока руки не будут полностью выпрямлены по бокам. Совет: локти должны быть прижаты к телу, а ноги расположены на расстоянии равном ширине ваших плеч.",
+    "Медленно поднимите грузик вверх во время вдоха так, чтобы он оказался примерно на уровне вашей груди. Только предплечье должно двигаться; локоть и верхняя часть руки должны оставаться неподвижными у вашего тела.",
+    "Затем медленно опустите тросовый шток обратно в исходное положение, выдыхая при этом и сильно напрягая мышцы трицепса.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

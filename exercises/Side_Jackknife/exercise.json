@@ -1,11 +1,16 @@
 {
-  "name": "Side Jackknife",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
+  "name": "Боковой «складной нож» (упражнение)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [],
-  "category": "strength"
+  "category": "сила",
+  "aliases": [
+    "боковая складка"
+  ]
 }

@@ -1,23 +1,27 @@
 {
-  "name": "Alternating Renegade Row",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Чередующаяся тяга в упоре лежа с гирями",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "biceps",
-    "chest",
-    "lats",
-    "triceps"
+    "пресс",
+    "бицепс",
+    "грудь",
+    "широчайшие мышцы спины",
+    "трицепс"
   ],
   "instructions": [
-    "Place two kettlebells on the floor about shoulder width apart. Position yourself on your toes and your hands as though you were doing a pushup, with the body straight and extended. Use the handles of the kettlebells to support your upper body. You may need to position your feet wide for support.",
-    "Push one kettlebell into the floor and row the other kettlebell, retracting the shoulder blade of the working side as you flex the elbow, pulling it to your side.",
-    "Then lower the kettlebell to the floor and begin the kettlebell in the opposite hand. Repeat for several reps."
+    "Поставьте две гири на пол примерно на ширине плеч друг от друга. Примите положение планки: встаньте в упор лежа, опираясь руками/рукоятками гирь; тело должно быть прямым и вытянутым по линии. Для лучшей устойчивости может потребоваться поставить стопы шире.",
+    "Упритесь одной рукой (гирей) в пол для стабилизации, а вторую руку с гирей тяните к поясу: при этом максимально сводите лопатку рабочей стороны, одновременно сгибая локоть и подтягивая вес к боку.",
+    "Затем опустите гирю на пол и повторите то же самое другой рукой. Выполняйте упражнение в течение нескольких повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": [
+    "Тяга гирь в планке",
+    "Ренегатская тяга с гирями"
+  ]
 }

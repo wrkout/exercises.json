@@ -1,19 +1,20 @@
 {
-  "name": "Inchworm",
+  "name": "Упражнение \"Червячок\"",
   "force": null,
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand with your feet close together. Keeping your legs straight, stretch down and put your hands on the floor directly in front of you. This will be your starting position.",
-    "Begin by walking your hands forward slowly, alternating your left and your right. As you do so, bend only at the hip, keeping your legs straight.",
-    "Keep going until your body is parallel to the ground in a pushup position.",
-    "Now, keep your hands in place and slowly take short steps with your feet, moving only a few inches at a time.",
-    "Continue walking until your feet are by hour hands, keeping your legs straight as you do so."
+    "Встаньте прямо, ноги вместе. Держите прямые ноги и наклонитесь вперед, поставив руки на пол непосредственно перед собой. Это будет ваша исходная позиция.",
+    "Начните медленно продвигать руками вперед, поочередно перемещая левую и правую руку. При этом сгибайтесь только в тазобедренном суставе, сохраняя прямые ноги.",
+    "Продолжайте движение до тех пор, пока ваше тело не окажется параллельно полу, принимая положение для отжимания.",
+    "Теперь зафиксируйте руки на месте и медленно делайте небольшие шаги ногами вперед, перемещаясь всего несколько сантиметров каждый раз.",
+    "Продолжайте передвижение ногами, пока они не подойдут к вашим рукам. При этом старайтесь держать ноги прямыми."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

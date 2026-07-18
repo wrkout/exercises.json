@@ -1,21 +1,22 @@
 {
-  "name": "Russian Twist",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Русский поворот",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "instructions": [
-    "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
-    "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
-    "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
-    "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте на пол, поставив ноги либо под что-то устойчивое, чтобы они не двигались, или попросите партнера их удержать. Ваши колени должны быть согнуты.",
+    "Поднимите верхнюю часть тела так, чтобы оно образовало воображаемую букву «V» с вашими бедрами. Ваша спина должна оставаться прямой. Руки полностью вытянуты вперед перпендикулярно туловищу и сложены вместе. Это исходное положение.",
+    "Поверните корпус вправо до тех пор, пока ваши руки не окажутся параллельны полу, при этом делайте вдох.",
+    "Задержитесь на секунду в этой позиции и вернитесь обратно в исходную позицию, делая выдох. Затем повернитесь влево, выполняя те же движения, что использовали для поворота вправо.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,24 +1,25 @@
 {
-  "name": "Carioca Quick Step",
+  "name": "Быстрый шаг «Кариока»",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "abductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "пресс",
+    "отводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Begin with your feet a few inches apart and your left arm up in a relaxed, athletic position.",
-    "With your right foot, quick step behind and pull the knee up.",
-    "Fire your arms back up when you pull the right knee, being sure that your knee goes straight up and down. Avoid turning your feet as you move and continue to look forward as you move to the side."
+    "Начните с небольшого расстояния между ногами, левая рука опущена в расслабленной спортивной позиции.",
+    "Делайте быстрые шаги правой ногой назад и поднимайте колено вверх.",
+    "Одновременно поднимите руки вперед при подъеме правого колена. Следите за тем, чтобы ваше колено двигалось строго вертикально вверх-вниз. Избегайте поворотов стоп во время движения и продолжайте смотреть прямо перед собой."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

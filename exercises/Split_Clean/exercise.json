@@ -1,28 +1,29 @@
 {
-  "name": "Split Clean",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Разрывной подъем штанги",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "shoulders",
-    "traps"
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "With a barbell on the floor close to the shins, take an overhand grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
-    "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. Move the weight with control as you continue to above the knees.",
-    "Next comes the second pull, the main source of acceleration for the clean. As the bar approaches the mid-thigh position, begin extending through the hips. In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward. There should be no need to actively pull through the arms to accelerate the weight; at the end of the second pull, the body should be fully extended, leaning slightly back, with the arms still extended.",
-    "As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out. At peak extension, aggressively pull yourself down, rotating your elbows under the bar as you do so.",
-    "Receive the bar with the feet split, aggressively moving one foot forward and one foot back. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom position, which will help in the recovery.",
-    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Bring the feet together as you stand up."
+    "Положите гриф на пол рядом с голенями и возьмитесь за него хватом сверху, чуть шире ног. Опуститесь бедрами вниз, перенося вес на пятки. Держите спину прямой, смотрите вперед, грудь расправлена, плечи находятся непосредственно над штангой. Это ваша исходная позиция.",
+    "Начните первый этап движения, отталкиваясь ногами и выпрямляя колени. Угол наклона корпуса должен оставаться неизменным, а руки прямыми. Поднимайте вес плавно до уровня коленей.",
+    "Следующий этап – основной рывок (второй подъем). Когда штанга достигнет середины бедра, начните разгибать таз. Одновременным движением выпрямите колени и голеностоп, используя импульс для ускорения движения вверх. Не нужно активно тянуть руками; в конце второго этапа тело должно быть полностью разогнуто, слегка откинувшись назад, а руки все еще прямые.",
+    "Достигнув максимального разгибания, переходите к третьему этапу: интенсивно поднимайте плечи и сгибайте руки в локтях. В верхней точке движения резко опуститесь вниз, подтягивая штангу руками вверх и вперед (под себя).",
+    "Примите вес на вытянутые руки, одновременно расставив ноги – одна нога делает шаг вперед, другая назад. Штанга должна оказаться у плеч, слегка касаясь горла ладонями в расслабленном положении. Продолжите движение вниз для перехода к следующему этапу.",
+    "Сразу же восстановите исходное положение: оттолкнитесь пятками, удерживая корпус вертикально и локти поднятыми вверх. Одновременно сводите ноги вместе, выпрямляясь."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

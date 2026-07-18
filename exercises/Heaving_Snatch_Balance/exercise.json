@@ -1,24 +1,25 @@
 {
-  "name": "Heaving Snatch Balance",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Баланс при толчке (имитация)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "This drill helps you learn the snatch. Begin by holding a light weight across the back of the shoulders. Your feet should be slightly wider than hip width apart with the feet turned out, the same position that you would perform a squat with.",
-    "Begin by dipping with the knees slightly, and popping back up to briefly unload the bar. Drive yourself underneath the bar, elevating it overhead as you descend into a full squat.",
-    "Return to a standing position."
+    "Это упражнение поможет вам освоить технику выполнения рывка. Начните с легкого веса, который вы держите на задней поверхности плечей. Ваши ноги должны быть немного шире бедер и слегка развернуты наружу - в той же позиции, что и при выполнении приседа.",
+    "Начинайте движение небольшим наклоном коленей, затем быстро поднимитесь обратно, чтобы сбросить вес со штанги на мгновение. Пройдите под перекладиной, поднимая ее над головой одновременно опускаясь в полный присед.",
+    "Вернитесь в исходное положение стоя."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

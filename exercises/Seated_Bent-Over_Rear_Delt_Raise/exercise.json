@@ -1,20 +1,21 @@
 {
-  "name": "Seated Bent-Over Rear Delt Raise",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей в наклоне сидя для задних дельт",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Place a couple of dumbbells looking forward in front of a flat bench.",
-    "Sit on the end of the bench with your legs together and the dumbbells behind your calves.",
-    "Bend at the waist while keeping the back straight in order to pick up the dumbbells. The palms of your hands should be facing each other as you pick them. This will be your starting position.",
-    "Keeping your torso forward and stationary, and the arms slightly bent at the elbows, lift the dumbbells straight to the side until both arms are parallel to the floor. Exhale as you lift the weights. (Note: avoid swinging the torso or bringing the arms back as opposed to the side.)",
-    "After a one second contraction at the top, slowly lower the dumbbells back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Положите пару гантелей перед плоской скамьей, ориентируя их вперед.",
+    "Сядьте на край скамьи, соединив ноги и поместив гантели за свои голени.",
+    "Наклонитесь в талии, сохраняя прямую спину, чтобы поднять гантели. Ваши ладони должны быть обращены друг к другу во время подъема. Это будет ваше исходное положение.",
+    "Сохраняйте корпус наклоненным и неподвижным, а руки слегка согнутыми в локтях, поднимайте гантели прямо по бокам до тех пор, пока обе руки не станут параллельны полу. Выдыхайте при поднятии весов (Важно: избегайте раскачивания корпусом или отведения рук назад вместо движения к сторонам).",
+    "После односекундного напряжения в верхней точке медленно опустите гантели обратно в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

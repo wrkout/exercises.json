@@ -1,18 +1,19 @@
 {
-  "name": "Seated Triceps Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Жим штанги сидя на трицепс",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit down on a bench with back support and grasp a dumbbell with both hands and hold it overhead at arm's length. Tip: a better way is to have somebody hand it to you especially if it is very heavy. The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hand should be facing inward. This will be your starting position.",
-    "Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semi-circular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
-    "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на скамью со спинкой и возьмитесь за гриф штанги двумя руками, выпрямив руки над головой. Совет: если вес слишком большой, попросите кого-нибудь передать вам штангу. Гриф должен находиться в ладонях с большим пальцем сверху. Ладони направлены внутрь. Это будет ваше исходное положение.",
+    "Сохраняя верхние части рук близко к голове (локти прижаты) и перпендикулярно полу, опускайте гриф по дуге за голову до тех пор, пока предплечья не коснутся бицепсов. Совет: Верхние руки должны оставаться неподвижными, а двигаться только предплечья. Вдохните во время этого движения.",
+    "Вернитесь в исходное положение, используя мышцы трицепса для подъема штанги. Выдыхайте при этом движении.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

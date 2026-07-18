@@ -1,18 +1,19 @@
 {
-  "name": "Dynamic Chest Stretch",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Динамическая растяжка грудных мышц",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "instructions": [
-    "Stand with your hands together, arms extended directly in front of you. This will be your starting position.",
-    "Keeping your arms straight, quickly move your arms back as far as possible and back in again, similar to an exaggerated clapping motion. Repeat 5-10 times, increasing speed as you do so."
+    "Встаньте прямо, соединив руки перед собой и вытянув их вперед. Это будет ваша исходная позиция.",
+    "Сохраняя прямые руки, быстро отводите плечи назад настолько сильно, насколько это возможно, а затем возвращайте обратно в исходное положение, имитируя преувеличенную хлопающую движения. Повторите 5-10 раз, постепенно увеличивая скорость."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

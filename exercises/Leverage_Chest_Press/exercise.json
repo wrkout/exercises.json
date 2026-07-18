@@ -1,21 +1,22 @@
 {
-  "name": "Leverage Chest Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Жим груди с противовесом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom or middle of the pectorals at the beginning of the motion.",
-    "Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
-    "Press the handles forward by extending through the elbow.",
-    "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+    "Установите подходящий вес на фиксаторы и отрегулируйте положение сиденья под свой рост. Ручки должны находиться примерно в нижней или средней части вашей грудной клетки в начале движения.",
+    "Ваша спина должна быть прямой, а лопатки сведённые вместе – это будет ваше исходное положение.",
+    "Выполните толчок ручек вперёд, полностью выпрямляя руки в локтях.",
+    "После короткой паузы в верхней точке плавно верните вес обратно чуть выше начальной позиции, сохраняя напряжение мышц и не опуская его до упора на фиксаторы до конца подхода."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

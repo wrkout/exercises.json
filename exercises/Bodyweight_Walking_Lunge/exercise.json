@@ -1,22 +1,23 @@
 {
-  "name": "Bodyweight Walking Lunge",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
+  "name": "Выпады с отягощением собственного веса",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Begin standing with your feet shoulder width apart and your hands on your hips.",
-    "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
-    "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
-    "Step forward with your rear foot, repeating the lunge on the opposite leg."
+    "Начните в исходном положении: встаньте прямо, ноги на ширине плеч, руки свободно опущены вдоль тела.",
+    "Сделайте шаг вперед одной ногой, согнув оба колена и опуская бедра. Опуститесь вниз настолько, чтобы заднее колено почти касалось пола. Сохраняйте прямую спину, а переднее колено должно быть расположено над серединой стопы.",
+    "Оттолкнитесь пяткой опорной ноги и выпрямите обе ноги, возвращаясь в исходное положение.",
+    "Сделайте шаг вперед задней ногой, повторяя выпады на противоположной ноге."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

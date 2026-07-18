@@ -1,14 +1,17 @@
 {
-  "name": "Quad Stretch",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Растяжка квадрицепса",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
-  "primaryMuscles": ["quadriceps"],
+  "equipment": "другое",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lay on your side. Loop a belt, rope, or band around your top foot. Flex the knee and extend your hip, attempting to touch your glutes with your foot, and holding the belt with your hands. This will be your starting position.",
-    "With the belt being held over the shoulder or overhead, gently pull to increase the stretch in the quadriceps. Hold for 10-20 seconds, and then switch sides."
+    "Лягте на бок. Проденьте ремень, веревку или эластичную ленту вокруг стопы верхней ноги. Согните колено и выпрямите бедро, стараясь прижать пятку к ягодицам, удерживая ремешок руками. Это будет ваше исходное положение.",
+    "Держа ремешек над плечом или высоко в воздухе, плавно тяните его, чтобы усилить растяжку квадрицепса. Задержитесь на 10-20 секунд, затем перейдите на другую сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

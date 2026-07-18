@@ -1,28 +1,29 @@
 {
-  "name": "Barbell Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Становая тяга со штангой",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "calves",
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lats",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "широчайшие мышцы спины",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "Stand in front of a loaded barbell.",
-    "While keeping the back as straight as possible, bend your knees, bend forward and grasp the bar using a medium (shoulder width) overhand grip. This will be the starting position of the exercise. Tip: If it is difficult to hold on to the bar with this grip, alternate your grip or use wrist straps.",
-    "While holding the bar, start the lift by pushing with your legs while simultaneously getting your torso to the upright position as you breathe out. In the upright position, stick your chest out and contract the back by bringing the shoulder blades back. Think of how the soldiers in the military look when they are in standing in attention.",
-    "Go back to the starting position by bending at the knees while simultaneously leaning the torso forward at the waist while keeping the back straight. When the weights on the bar touch the floor you are back at the starting position and ready to perform another repetition.",
-    "Perform the amount of repetitions prescribed in the program."
+    "Встаньте перед штангой, установленной на помосте. ",
+    "Сохраняя спину максимально прямой, слегка присядьте и наклонитесь вперед, взявшись за гриф хватом сверху (ширина плеч). Это будет исходное положение упражнения. Совет: если вам трудно удерживать штангу таким хватом, попробуйте чередовать его или используйте напульсники.",
+    "Удерживая штангу, начните подъем, отталкиваясь ногами и одновременно поднимая корпус вверх при выдохе. В вертикальном положении расправьте грудь вперед и напрягите мышцы спины, сводя лопатки вместе. Представьте себе осанку солдат на плацу.",
+    "Вернитесь в исходное положение, слегка согнув колени и наклоняясь корпусом вперед (сохраняйте прямую линию спины). Когда блины штанги касаются пола, вы снова находитесь в начальной позиции и готовы к следующему повторению.",
+    "Выполните количество подходов/повторений, указанное в программе."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

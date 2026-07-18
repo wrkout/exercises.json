@@ -1,20 +1,21 @@
 {
-  "name": "EZ-Bar Skullcrusher",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "e-z curl bar",
+  "name": "Французский жим EZ-грифом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "EZ-гриф для сгибаний рук",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Using a close grip, lift the EZ bar and hold it with your elbows in as you lie on the bench. Your arms should be perpendicular to the floor. This will be your starting position.",
-    "Keeping the upper arms stationary, lower the bar by allowing the elbows to flex. Inhale as you perform this portion of the movement. Pause once the bar is directly above the forehead.",
-    "Lift the bar back to the starting position by extending the elbow and exhaling.",
-    "Repeat."
+    "Возьмите штангу с узким хватом, поднимите ее и лягьте на скамью так, чтобы локти были максимально согнуты. Ваши руки должны быть перпендикулярны полу. Это будет ваше исходное положение.",
+    "Сохраняя верхнюю часть рук неподвижной, опускайте штангу вниз, сгибая в локтях. Вдохните во время этого движения. Остановитесь, когда штанга окажется прямо над лбом.",
+    "Поднимите штангу обратно в исходную позицию, выпрямляя руку и выдыхая.",
+    "Повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

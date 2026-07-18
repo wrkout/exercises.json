@@ -1,20 +1,21 @@
 {
-  "name": "Leverage Incline Chest Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Жим штанги на наклонной скамье",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the top of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
-    "Press the handles forward by extending through the elbow.",
-    "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+    "Загрузите подходящий вес и отрегулируйте положение сиденья под свой рост. Ручки должны находиться в верхней части грудных мышц в начале движения. Ваша спина и голова должны быть прижаты к опоре, а лопатки сведёны вместе. Это будет ваша исходная позиция.",
+    "Выполните толчок ручек вперед за счет разгибания рук в локтях.",
+    "После короткой паузы в верхней точке верните вес чуть выше начальной позиции, сохраняя напряжение мышц и не опуская его до упора на протяжении всего подхода."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

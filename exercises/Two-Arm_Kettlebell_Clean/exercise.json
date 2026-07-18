@@ -1,23 +1,24 @@
 {
-  "name": "Two-Arm Kettlebell Clean",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Подъем гири двумя руками",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "traps"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
-    "Clean the kettlebells to your shoulders by extending through the legs and hips as you raise the kettlebells towards your shoulders. Rotate your wrists as you do so.",
-    "Lower the kettlebells back to the starting position and repeat."
+    "Поставьте две гири между ногами. Чтобы занять исходное положение, отведите таз назад и смотрите прямо перед собой.",
+    "Выполните подтягивание гирь к плечам, используя силу ног и бедер, поднимая их вверх в направлении плеч. Одновременно поверните кисти рук.",
+    "Опустите гири обратно в исходную позицию и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,24 +1,25 @@
 {
-  "name": "Hurdle Hops",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Прыжки через препятствия",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Set up a row of hurdles or other small barriers, placing them a few feet apart.",
-    "Stand in front of the first hurdle with your feet shoulder width apart. This will be your starting position.",
-    "Begin by jumping with both feet over the first hurdle, swinging both arms as you jump.",
-    "Absorb the impact of landing by bending the knees, rebounding out of the first leap by jumping over the next hurdle. Continue until you have jumped over all of the hurdles."
+    "Установите ряд небольших барьеров или других невысоких конструкций на расстоянии нескольких футов друг от друга.",
+    "Встаньте перед первым барьером, ноги расставлены примерно на ширине плеч. Это будет ваша исходная позиция.",
+    "Начинайте с прыжка обеими ногами через первый барьер, одновременно двигая руками вперед для создания импульса.",
+    "Смягчите приземление, слегка согнув колени и отталкиваясь от земли, чтобы перепрыгнуть следующий барьер. Продолжайте до тех пор, пока не перепрыгнешь все препятствия."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

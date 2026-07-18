@@ -1,18 +1,19 @@
 {
-  "name": "Sled Overhead Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Разгибание рук над головой с тренажером-санями",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach dual handles to a sled using a chain or rope. Load the sled to an appropriate load.",
-    "Facing away from the sled, step away until there is tension in the line. Raise your hands above your head, keeping them together, palms facing each other. Your elbows should be pointed upward with the elbows flexed. This will be your starting position.",
-    "Extend through the elbow to straighten the arm. Ensure that your upper arm stays in position to isolate the triceps.",
-    "Upon full extension, step forward to take the slack out of the line. You may keep your feet staggered for more stability."
+    "Закрепите два рукоятки на тренировочном снаряде (тренажере-санках) при помощи цепи или троса. Загрузите санки подходящим весом.",
+    "Встаньте спиной к санному комплексу и отойдите назад, пока не появится напряжение в линии крепления. Поднимите руки над головой, держа их вместе ладонями друг ко друга. Ваши локти должны быть направлены вверх, а предплечья согнуты. Это будет ваше исходное положение.",
+    "Разгибайте руку в локтевом суставе до полного выпрямления. Следите за тем, чтобы верхняя часть руки оставалась неподвижной для максимальной проработки трицепса.",
+    "В момент полного разгибания сделайте шаг вперед, чтобы убрать натяжение из линии крепления."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

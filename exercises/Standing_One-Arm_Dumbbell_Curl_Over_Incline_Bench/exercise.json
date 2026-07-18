@@ -1,20 +1,21 @@
 {
-  "name": "Standing One-Arm Dumbbell Curl Over Incline Bench",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантели на бицепс одной рукой стоя, опираясь обнаклонной скамье",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand on the back side of an incline bench as if you were going to be a spotter for someone. Have a dumbbell in one hand and rest it across the incline bench with a supinated (palms up) grip.",
-    "Position your non lifting hand at the corner or side of the incline bench. The chest should be pressed against the top part of the incline and your feet should be pressed against the floor at a wide stance. This is the starting position.",
-    "While holding the upper arm stationary, curl the dumbbell upward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a second.",
-    "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch arms while performing this exercise."
+    "Встаньте сзади от наклонной скамьи так, как будто вы собираетесь страховать кого-то. Возьмите в одну руку гантель и положите ее концом на край наклоненной скамьи ладонями вверх.",
+    "Поставьте опорную руку в угол или рядом со скосом скамьи. Грудь должна быть прижата к верхней части скамьи, а ноги расставлены широко для устойчивости. Это исходное положение.",
+    "Держа верхнюю часть руки неподвижной, поднимите гантель вверх, напрягая бицепс на выдохе. В движении должны участвовать только предплечья. Продолжайте движение до полного сокращения бицепса и пока гантель не достигнет уровня плеча. Задержитесь в этом положении на секунду.",
+    "Медленно опустите гантель обратно в исходное положение, делая вдох.",
+    "Повторите упражнение необходимое количество раз.",
+    "При необходимости поменяйте руку для выполнения."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

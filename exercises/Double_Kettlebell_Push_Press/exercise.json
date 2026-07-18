@@ -1,21 +1,22 @@
 {
-  "name": "Double Kettlebell Push Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Двойной жим гирями над головой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "calves",
-    "quadriceps",
-    "triceps"
+    "икры",
+    "квадрицепс",
+    "трицепс"
   ],
   "instructions": [
-    "Clean two kettlebells to your shoulders.",
-    "Squat down a few inches and reverse the motion rapidly. Use the momentum from the legs to drive the kettlebells overhead.",
-    "Once the kettlebells are locked out, lower the kettlebells to your shoulders and repeat."
+    "Поднимите две гири в положение у плеч (взятие к груди).",
+    "Слегка присядьте и резко выпрямите ноги, используя импульс для подъема гирь вверх.",
+    "Когда гири окажутся зафиксированными над головой, опустите их обратно на уровень плечей и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,20 +1,23 @@
 {
-  "name": "Skating",
+  "name": "Скейтбординг / Катание на роликах",
   "force": null,
-  "level": "intermediate",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
-  "primaryMuscles": ["quadriceps"],
+  "equipment": "другое",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Roller skating is a fun activity which can be effective in improving cardiorespiratory fitness and muscular endurance. It requires relatively good balance and coordination. It is necessary to learn the basics of skating including turning and stopping and to wear protective gear to avoid possible injury.",
-    "You can skate at a comfortable pace for 30 minutes straight. If you want a cardio challenge, do interval skating — speed skate two minutes of every five minutes, using the remaining three minutes to recover. A 150 lb person will typically burn about 175 calories in 30 minutes skating at a comfortable pace, similar to brisk walking."
+    "Катание на роликовых коньках — это увлекательное занятие, которое может эффективно улучшить сердечно-сосудистую систему и выносливость мышц. Оно требует относительно хорошего чувства равновесия и координации. Необходимо изучить основы катания, включая повороты и торможение, а также использовать защитную экипировку для предотвращения возможных травм.",
+    "Вы можете заниматься катанием в комфортном темпе на протяжении 30 минут без перерыва. Если вы хотите получить кардионагрузку, попробуйте интервальное катание: два минуты катайтесь быстро, используя оставшиеся три минуты для восстановления. Человек весом примерно 68 килограмм (150 фунтов) обычно сжигает около 175 калорий за 30 минут при умеренном темпе катания, что сопоставимо с быстрой ходьбой."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

@@ -1,21 +1,22 @@
 {
-  "name": "Leverage Shrug",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "machine",
+  "name": "Шраги с тягой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Load the pins to an appropriate weight. Position yourself directly between the handles.",
-    "Grasp the top handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up.",
-    "Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position.",
-    "Raise the weight by shrugging the shoulders towards your ears, moving straight up and down.",
-    "Pause at the top of the motion, and then return the weight to the starting position."
+    "Загрузите диски на штангу до подходящего веса. Встаньте прямо между рукоятками.",
+    "Удобно обхватите верхние ручки, затем опуститесь вниз и сделайте вдох. Смотрите вперед и держите грудь расправленной.",
+    "Оттолкнитесь пятками от пола, выпрямляя бедра и колени, поднимаясь в стоячее положение. Держите руки прямыми на протяжении всего движения, завершая его с развернутыми плечами. Это будет ваше исходное положение.",
+    "Поднимите вес, совершив шраги – подъем плеч к ушам, движение должно быть вертикальным.",
+    "Задержитесь в верхней точке и затем плавно опустите вес обратно в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

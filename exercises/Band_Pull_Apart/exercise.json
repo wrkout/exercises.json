@@ -1,21 +1,22 @@
 {
-  "name": "Band Pull Apart",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "bands",
+  "name": "Разведение рук с резиной (Band Pull Apart)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "middle back",
-    "traps"
+    "средняя часть спины",
+    "трапеции"
   ],
   "instructions": [
-    "Begin with your arms extended straight out in front of you, holding the band with both hands.",
-    "Initiate the movement by performing a reverse fly motion, moving your hands out laterally to your sides.",
-    "Keep your elbows extended as you perform the movement, bringing the band to your chest. Ensure that you keep your shoulders back during the exercise.",
-    "Pause as you complete the movement, returning to the starting position under control."
+    "Вытяните руки прямо перед собой и возьмитесь за ленту/резину обеими руками.",
+    "Начните движение, выполняя разведения в стороны (как обратные разводки), ведя руки по дуге к бокам. ",
+    "Держите локти прямыми во время движения; подтяните резину к груди. Следите за тем, чтобы плечи были сведены и опущены.",
+    "Сделайте паузу в верхней точке упражнения и плавно вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

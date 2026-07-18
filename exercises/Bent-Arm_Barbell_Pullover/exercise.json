@@ -1,24 +1,25 @@
 {
-  "name": "Bent-Arm Barbell Pullover",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Штанговый жим с отведением рук назад",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "chest",
-    "lats",
-    "shoulders",
-    "triceps"
+    "грудь",
+    "широчайшие мышцы спины",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie on a flat bench with a barbell using a shoulder grip width.",
-    "Hold the bar straight over your chest with a bend in your arms. This will be your starting position.",
-    "While keeping your arms in the bent arm position, lower the weight slowly in an arc behind your head while breathing in until you feel a stretch on the chest.",
-    "At that point, bring the barbell back to the starting position using the arc through which the weight was lowered and exhale as you perform this movement.",
-    "Hold the weight on the initial position for a second and repeat the motion for the prescribed number of repetitions."
+    "Лягте на скамейку, удерживая штангу хватом немного шире плеч.",
+    "Находясь в положении лежа, поднимите штангу прямо над грудью, слегка согнув руки. Это исходное положение.",
+    "Сохраняя небольшой изгиб рук, медленно опускайте вес дугой позади головы на выдохе до ощущения растяжения в области грудной клетки.",
+    "Верните штангу обратно в исходное положение по той же арке, используя мышцы спины и бицепс. Сделайте вдох при этом движении.",
+    "Задержитесь в начальном положении на секунду и повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

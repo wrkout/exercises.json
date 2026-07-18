@@ -1,22 +1,23 @@
 {
-  "name": "Barbell Bench Press - Medium Grip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги лежа со средним хватом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie back on a flat bench. Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
-    "From the starting position, breathe in and begin coming down slowly until the bar touches your middle chest.",
-    "After a brief pause, push the bar back to the starting position as you breathe out. Focus on pushing the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position at the top of the motion, hold for a second and then start coming down slowly again. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "When you are done, place the bar back in the rack."
+    "Лягте на скамью спиной вниз. Возьмитесь за штагу средней ширины (хват, при котором в середине движения между предплечьями и верхней частью рук образуется угол 90 градусов), снимите штангу со стоек и удерживайте ее прямо над собой, выпрямнив руки. Это будет ваше исходное положение.",
+    "Из стартовой позиции сделайте вдох и медленно опустите штангу вниз до касания середины груди.",
+    "Сделайте небольшую паузу, затем выдохните и плавно поднимите штангу обратно в начальное положение. Сосредоточьтесь на работе мышц груди при подъеме веса. Выпрямите руки и максимально напрягите мышцы груди в верхней точке движения, задержитесь на секунду, а затем медленно начните опускать вес снова.",
+    "Повторите упражнение необходимое количество раз.",
+    "После завершения подхода аккуратно поместите штангу обратно на стойки."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

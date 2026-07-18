@@ -1,16 +1,17 @@
 {
-  "name": "Neck-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Самомассаж шеи",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "neck"
+    "шея"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Using a muscle roller or a rolling pin, place the roller behind your head and against your neck. Make sure that you do not place the roller directly against the spine, but turned slightly so that the roller is pressed against the muscles to either side of the spine. This will be your starting position.",
-    "Starting at the top of your neck, slowly roll down the muscles of your neck, pausing at points of tension for 10-30 seconds."
+    "Используя массажный ролик или скалку для теста, поместите его позади головы и на область шеи. Убедитесь, что вы не размещаете ролик непосредственно вдоль позвоночника, а поворачиваете его немного в стороны так, чтобы он оказывал давление на мышцы по обеим сторонам от позвоночного столба. Это будет ваша исходная позиция.",
+    "Начиная с верхней части шеи, медленно перемещайте ролик вниз по мышцам шеи, делая паузы в точках напряжения на 10-30 секунд."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

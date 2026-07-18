@@ -1,15 +1,20 @@
 {
-  "name": "Kettlebell Arnold Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["triceps"],
-  "instructions": [
-    "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you raise the kettlebell towards your shoulder. The palm should be facing inward.",
-    "Looking straight ahead, press the kettlebell out and overhead, rotating your wrist so that your palm faces forward at the top of the motion.",
-    "Return the kettlebell to the starting position, with the palm facing in."
+  "name": "Кеттельбелл Арнольд-пресс",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "трицепс"
+  ],
+  "instructions": [
+    "Поднимите гирю на плечо. Для этого выпрямите ноги и корпус, используя силу ног и бедер для подъема гири к плечу. Ладонь должна быть обращена внутрь.",
+    "Смотрите прямо перед собой и плавно поднимите гирю вверх над головой, одновременно поворачивая запястье так, чтобы ладонь была направлена вперед в верхней точке движения.",
+    "Верните гирю обратно в исходное положение, с ладонью, смотрящей внутрь."
+  ],
+  "category": "сила",
+  "aliases": []
 }

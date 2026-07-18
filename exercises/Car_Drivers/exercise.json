@@ -1,16 +1,21 @@
 {
-  "name": "Car Drivers",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["forearms"],
-  "instructions": [
-    "While standing upright, hold a barbell plate in both hands at the 3 and 9 o'clock positions. Your palms should be facing each other and your arms should be extended straight out in front of you. This will be your starting position.",
-    "Initiate the movement by rotating the plate as far to one side as possible. Use the same type of movement you would use to turn a steering wheel to one side.",
-    "Reverse the motion, turning it all the way to the opposite side.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "«Водитель» (с блином)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "предплечья"
+  ],
+  "instructions": [
+    "Встаньте прямо и возьмите штангу с одним диском в обе руки. Расположите диск так, чтобы он находился на уровне трех часов и девяти часов относительно вашего тела. Ваши ладони должны быть обращены друг к другу, а руки выпрямлены перед вами. Это будет ваше исходное положение.",
+    "Начните движение, поворачивая диск настолько далеко в одну сторону, насколько это возможно. Используйте то же самое вращательное движение, которое бы использовали для поворота руля автомобиля влево или вправо.",
+    "Вернитесь обратно и поверните диск до противоположной стороны.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

@@ -1,21 +1,22 @@
 {
-  "name": "Good Morning",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Упражнение «Доброе утро»",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "glutes",
-    "lower back"
+    "пресс",
+    "ягодицы",
+    "поясница"
   ],
   "instructions": [
-    "Begin with a bar on a rack at shoulder height. Rack the bar across the rear of your shoulders as you would a power squat, not on top of your shoulders. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Step back from the rack.",
-    "Begin by bending at the hips, moving them back as you bend over to near parallel. Keep your back arched and your cervical spine in proper alignment.",
-    "Reverse the motion by extending through the hips with your glutes and hamstrings. Continue until you have returned to the starting position."
+    "Начните с грифовой штанги, расположенной на стойках на уровне плечей. Поместите перекладину на заднюю часть плечевого пояса так же, как при выполнении становую тягу (не сверху плеч). Держите спину прямой, лопатки сведенными вместе и слегка согнутые колени. Отодвиньтесь назад от стоек.",
+    "Начинайте движение сгибанием в тазобедренных суставах, опуская корпус вперед до положения близкого к параллельному. Сохраняйте естественный прогин спины и правильное положение шеи.",
+    "Вернитесь в исходное положение, выпрямляясь за счет работы ягодичных мышц и задней поверхности бедра."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

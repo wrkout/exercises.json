@@ -1,21 +1,22 @@
 {
-  "name": "Supine One-Arm Overhead Throw",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Бросок мяча одной рукой над головой в положении лежа",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "lats",
-    "shoulders"
+    "грудь",
+    "широчайшие мышцы спины",
+    "плечи"
   ],
   "instructions": [
-    "Lay on the ground on your back with your knees bent. Hold the ball with one hand, extending the arm fully behind your head. This will be your starting position.",
-    "Initiate the movement at the shoulder, throwing the ball directly forward of you as you sit up, attempting to go for maximum distance.",
-    "The ball can be thrown to a partner or bounced off of a wall."
+    "Лягте на спину, согнув колени. Возьмите мяч в одну руку и вытяните ее полностью назад за голову – это ваша исходная позиция.",
+    "Начинайте движение от плечевого сустава, бросая мяч прямо вперед во время подъема корпуса, стараясь достичь максимальной дальности.",
+    "Мяч можно передавать партнеру или использовать стену для отражения."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

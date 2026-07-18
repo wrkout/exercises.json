@@ -1,16 +1,17 @@
 {
-  "name": "Calves-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Массаж икроножных мышц с помощью ролика",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "foam roll",
+  "equipment": "валик для МФР",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Begin seated on the floor. Place a foam roller underneath your lower leg. Your other leg can either be crossed over the opposite or be placed on the floor, supporting some of your weight. This will be your starting position.",
-    "Place your hands to your side or just behind you, and press down to raise your hips off of the floor, placing much of your weight against your calf muscle. Roll from below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat for the other leg."
+    "Начните в положении сидя на полу. Поместите пеномассирующий валик под нижнюю часть ноги. Другую ногу можно либо положить сверху другой, чтобы обеспечить дополнительную устойчивость, либо поставить на пол для поддержки веса. Это будет ваша исходная позиция.",
+    "Поставьте руки по бокам или немного позади себя и опуститесь вниз, поднимая бедра от пола, перенося вес тела на мышцу икры. Проводите роликом от области под коленной чашечкой до верхней части голеностопа, делая паузы в точках напряжения 10-30 секунд. Повторите для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

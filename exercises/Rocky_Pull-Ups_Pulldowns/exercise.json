@@ -1,18 +1,25 @@
 {
-  "name": "Rocky Pull-Ups/Pulldowns",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["lats"],
-  "secondaryMuscles": ["biceps", "middle back", "shoulders"],
-  "instructions": [
-    "Grab the pull-up bar with the palms facing forward using a wide grip.",
-    "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
-    "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
-    "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
-    "Now repeat the same movements as described above except this time your torso will remain straight as you go up and the bar will touch the back of the neck instead of the upper chest. Tip: Use the head to lean forward slightly as it will help you properly execute this portion of the exercise.",
-    "Once you have lowered yourself back down to the starting position, repeat the exercise for the prescribed amount of repetitions in your program."
+  "name": "Подтягивания/тяга верхнего блока «Рокки»",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "широчайшие мышцы спины"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "бицепс",
+    "средняя часть спины",
+    "плечи"
+  ],
+  "instructions": [
+    "Возьмитесь за перекладину для подтягиваний обеими руками, ладони обращены вперед, используя широкий хват.",
+    "В исходном положении выпрямьте руки перед собой и удерживайте перекладину на выбранной ширине хвата. Слегка отклоните корпус назад (примерно на 30 градусов), создавая небольшой прогиб в пояснице и выдвигая грудь вперед.",
+    "Подтягивайтесь, пока перекладина не коснется верхней части вашей грудной клетки, сводя лопатки вместе и опуская руки вниз. Выдохните во время этого движения. Совет: Сосредоточьтесь на напряжении мышц спины в максимально сокращенном положении. Верхняя часть корпуса должна оставаться неподвижной, а двигаться должны только руки. Предплечья выполняют лишь функцию удержания перекладины.",
+    "Задержите это положение на секунду, затем медленно вдохните и опуститесь обратно в исходное положение, полностью выпрямляя руки и растягивая широчайшие мышцы спины.",
+    "Теперь повторите те же движения, но при этом держите корпус прямым во время подъема. Перекладина должна касаться задней части шеи вместо верхней груди. Совет: Слегка наклоните голову вперед – это поможет правильно выполнить этот этап упражнения.",
+    "После того как вы опуститесь обратно в исходное положение, повторите упражнение необходимое количество раз согласно вашей программе."
+  ],
+  "category": "сила",
+  "aliases": []
 }

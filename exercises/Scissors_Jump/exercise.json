@@ -1,21 +1,22 @@
 {
-  "name": "Scissors Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Прыжок «ножницы»",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
-    "Ensure that the front knee is over the midline of the foot. Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
-    "As you jump as high as you can, switch the position of your legs, moving your front leg to the back and the rear leg to the front.",
-    "As you land, absorb the impact through the legs by adopting the lunge position, and repeat."
+    "Примите позицию выпада: одна нога выставлена вперед с согнутым коленом, а заднее колено почти касается пола.",
+    "Убедитесь, что переднее колено находится над средней частью стопы. Одновременно отталкиваясь обеими ногами, подпрыгните как можно выше, используя маховые движения руками для увеличения высоты прыжка.",
+    "В момент наибольшей высоты прыжка поменяйте положение ног: перенесите опорную функцию с передней ноги на заднюю и наоборот.",
+    "При приземлении смягчите удар за счет согнутых коленей в позиции выпада, затем повторите упражнение."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

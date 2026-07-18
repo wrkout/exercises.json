@@ -1,18 +1,19 @@
 {
-  "name": "Kneeling Hip Flexor",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Разгибание бедра в коленях",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "instructions": [
-    "Kneel on a mat and bring your right knee up so the bottom of your foot is on the floor and extend your left leg out behind you so the top of your foot is on the floor.",
-    "Shift your weight forward until you feel a stretch in your hip. Hold for 15 seconds, then repeat for your other side."
+    "Встаньте на колени на мате и поднимите правое колено вверх так, чтобы подошва стопы касалась пола. Вытяните левую ногу назад, поместив верхнюю часть ступни на пол.",
+    "Перенесите вес вперед до ощущения растяжения в области бедра. Задержитесь в этом положении на 15 секунд, затем повторите упражнение для другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

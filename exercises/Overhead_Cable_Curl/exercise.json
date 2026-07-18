@@ -1,20 +1,21 @@
 {
-  "name": "Overhead Cable Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Подъем на бицепс с верхним блоком",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, set a weight that is comfortable on each side of the pulley machine. Note: Make sure that the amount of weight selected is the same on each side.",
-    "Now adjust the height of the pulleys on each side and make sure that they are positioned at a height higher than that of your shoulders.",
-    "Stand in the middle of both sides and use an underhand grip (palms facing towards the ceiling) to grab each handle. Your arms should be fully extended and parallel to the floor with your feet positioned shoulder width apart from each other. Your body should be evenly aligned the handles. This is the starting position.",
-    "While exhaling, slowly squeeze the biceps on each side until your forearms and biceps touch.",
-    "While inhaling, move your forearms back to the starting position. Note: Your entire body is stationary during this exercise except for the forearms.",
-    "Repeat for the recommended amount of repetitions prescribed in your program."
+    "Для начала выберите вес, который вам комфортно поднимать на каждой стороне тренажера. Обратите внимание: убедитесь, что выбранный вес одинаков для обеих сторон.",
+    "Теперь отрегулируйте высоту блоков в каждом направлении так, чтобы они находились выше уровня ваших плеч.",
+    "Встаньте посередине между блоками и возьмитесь за каждую рукоятку обратным хватом (ладони направлены вверх). Ваши руки должны быть полностью выпрямленными и параллельными полу, а ноги расположены на ширину плеч. Ваше тело должно быть ровно расположено относительно рукояток. Это исходное положение.",
+    "Находясь в этом положении, медленно сжимайте бицепсы на каждой стороне до тех пор, пока ваши предплечье и бицепс не соприкоснутся.",
+    "Затем плавно верните руки обратно в начальное положение, выполняя вдох. Обратите внимание: во время этого упражнения ваше тело должно оставаться неподвижным, за исключением движений только в области рук.",
+    "Повторите необходимое количество раз согласно вашей программе."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

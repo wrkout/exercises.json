@@ -1,22 +1,23 @@
 {
-  "name": "Incline Dumbbell Flyes - With A Twist",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Разводка с гантелями на скамье под углом - со смещением",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "Hold a dumbbell in each hand and lie on an incline bench that is set to an incline angle of no more than 30 degrees.",
-    "Extend your arms above you with a slight bend at the elbows.",
-    "Now rotate the wrists so that the palms of your hands are facing you. Tip: The pinky fingers should be next to each other. This will be your starting position.",
-    "As you breathe in, start to slowly lower the arms to the side while keeping the arms extended and while rotating the wrists until the palms of the hand are facing each other. Tip: At the end of the movement the arms will be by your side with the palms facing the ceiling.",
-    "As you exhale start to bring the dumbbells back up to the starting position by reversing the motion and rotating the hands so that the pinky fingers are next to each other again. Tip: Keep in mind that the movement will only happen at the shoulder joint and at the wrist. There is no motion that happens at the elbow joint.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите по однойгантели в каждую руку и лягте на скамью, установленную под наклоном не более 30 градусов.",
+    "Выпрямив руки над собой, слегка согните локти.",
+    "Теперь поверните запястья так, чтобы ладони были обращены к вам. Совет: Мизинцы должны быть рядом друг с другом. Это будет ваше исходное положение.",
+    "На вдохе медленно опускайте гантели по сторонам, удерживая руки прямыми и поворачивая запястья до тех пор, пока ладони не будут направлены друг на друга. Совет: В конце движения руки окажутся вдоль тела, а ладони - вверх.",
+    "Выдыхая, поднимите гантели обратно в исходное положение, повторяя движение и вращая кисти так, чтобы мизинцы снова оказались рядом друг с другом. Совет: Помните, что основная работа должна выполняться только за счет движения плечевого сустава и запястья. Не должно быть никаких движений локтями.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,20 +1,21 @@
 {
-  "name": "Bodyweight Squat",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Приседания с собственным весом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
-    "Begin the movement by flexing your knees and hips, sitting back with your hips.",
-    "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+    "Встаньте прямо, ноги на ширине плеч. Руки можно положить за голову – это будет ваша исходная позиция.",
+    "Начинайте движение, согнув колени и таз, как будто садитесь на стул.",
+    "Продолжайте опускаться до максимально возможной глубины, а затем быстро вернитесь в исходное положение. Во время приседания держите голову прямо, грудь вперед и отводите колени наружу."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

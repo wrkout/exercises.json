@@ -1,24 +1,25 @@
 {
-  "name": "Box Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Присед на ящик",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "The box squat allows you to squat to desired depth and develop explosive strength in the squat movement. Begin in a power rack with a box at the appropriate height behind you. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
-    "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
-    "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
-    "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe."
+    "Приседание с использованием ящика позволяет приседать до желаемой глубины и развивать взрывную силу в движении.\nНачните упражнение, используя силовую стойку (пауэр-рейк) с установленным за вами ящиком на подходящей высоте. Обычно рекомендуется использовать высоту ящика, которая позволит вам выполнить полный присед (параллельный), но вы можете тренироваться и с большей или меньшей высотой по желанию.",
+    "Начните упражнение, пройдя под грифом штанги и расположив его на задней части плечей. Сведите лопатки вместе и поверните предплечья вперед, стараясь зафиксировать гриф на плечах.\nСнимите штангу со стоек (силовых упоров), создавая небольшой прогин в пояснице, и отойдите назад к исходной позиции. Расставьте ноги шире для большей нагрузки на заднюю поверхность бедра, ягодицы, приводящие мышцы и подколенные сухожилия или поставьте их ближе друг к другу для большего развития квадрицепсов.\nДержите голову прямо.",
+    "Сохраняя напряжение в спине, плечах и корпусе, вытолкните колени вперед и начните опускаться. Отводите бедра назад до тех пор, пока не сядете на ящик. Идеально, чтобы ваши голени были перпендикулярны полу.\nПаузайте в нижней точке, когда коснетесь ящика, расслабляя мышцы передней поверхности бедра (квадрицепсы). Не отталкивайтесь резко от ящика.",
+    "Сохраняя вес на пятках и вытолкнув стопы вперед, поднимитесь с ящика вверх. Продолжайте движение вверх, сохраняя напряжение во всем теле."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

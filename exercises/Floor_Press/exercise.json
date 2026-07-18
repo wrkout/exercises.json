@@ -1,20 +1,21 @@
 {
-  "name": "Floor Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги лежа на полу",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Adjust the j-hooks so they are at the appropriate height to rack the bar. Begin lying on the floor with your head near the end of a power rack. Keeping your shoulder blades pulled together; pull the bar off of the hooks.",
-    "Lower the bar towards the bottom of your chest or upper stomach, squeezing the bar and attempting to pull it apart as you do so. Ensure that you tuck your elbows throughout the movement. Lower the bar until your upper arm contacts the ground and pause, preventing any slamming or bouncing of the weight.",
-    "Press the bar back up as fast as you can, keeping the bar, your wrists, and elbows in line as you do so."
+    "Отрегулируйте крюки таким образом, чтобы они находились на нужной высоте для установки штанги. Лягте на пол головой вблизи задней стенки стойки (пауэр-рейка), при этом старайтесь свести лопатки вместе и сорвите штангу с крюков.",
+    "Опустите штангу к нижней части груди или верхней области живота, при этом сильно сжимая ее и стараясь развести в стороны во время движения. Следите за тем, чтобы ваши локти были согнуты на протяжении всего выполнения упражнения. Опускайте штангу до тех пор, пока верхняя часть руки не коснется пола, затем сделайте паузу, предотвращая резкое падение или отскок веса.",
+    "Быстро поднимите штангу вверх, стараясь держать ее на одной линии с вашими запястьями и локтями во время движения."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

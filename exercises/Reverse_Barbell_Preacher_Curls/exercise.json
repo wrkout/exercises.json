@@ -1,21 +1,22 @@
 {
-  "name": "Reverse Barbell Preacher Curls",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "e-z curl bar",
+  "name": "Обратные подъемы штанги на скамье \"проповедник\"",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "EZ-гриф для сгибаний рук",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Grab an EZ-bar using a shoulder width and palms down (pronated) grip.",
-    "Now place the upper part of both arms on top of the preacher bench and have your arms extended. This will be your starting position.",
-    "As you exhale, use the biceps to curl the weight up until your biceps are fully contracted and the barbell is at shoulder height. Squeeze the biceps hard for a second at the contracted position.",
-    "As you breathe in, slowly lower the barbell until your upper arms are extended and the biceps is fully stretched.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите EZ-гриб с нейтральным хватом (ладони вниз).",
+    "Положите верхнюю часть рук на скамью для упражнений, удерживая руки выпряленными. Это будет ваше исходное положение.",
+    "Находясь в этом положении, сделайте вдох и поднимите штангу за счет работы бицепсов до тех пор, пока они не будут полностью сокращены, а штанга достигнет уровня плеча. На секунду максимально напрягите мышцы бицепса.",
+    "Медленно опустите штангу вниз на выдохе, возвращаясь в исходное положение с полностью растянутыми бицепсами и прямыми руками.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

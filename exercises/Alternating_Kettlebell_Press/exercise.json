@@ -1,15 +1,20 @@
 {
-  "name": "Alternating Kettlebell Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["triceps"],
-  "instructions": [
-    "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so.",
-    "Press one directly overhead by extending through the elbow, turning it so the palm faces forward while holding the other kettlebell stationary .",
-    "Lower the pressed kettlebell to the starting position and immediately press with your other arm."
+  "name": "Чередующиеся жимы гирей над головой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "трицепс"
+  ],
+  "instructions": [
+    "Поднимите две гири к плечам. Подъем выполняется за счет разгибания ног и таза, одновременно подтягивая гири к плечам.\nПри этом поверните кисти.",
+    "Выпрямите одну руку в локтевом суставе вверх, поворачивая ладонь вперед, удерживайте вторую гирю неподвижно на уровне плеча.",
+    "Опустите выпрямленную гирю обратно в исходное положение и сразу же выполните жим второй рукой."
+  ],
+  "category": "сила",
+  "aliases": []
 }

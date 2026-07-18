@@ -1,17 +1,24 @@
 {
-  "name": "Chin-Up",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["lats"],
-  "secondaryMuscles": ["biceps", "forearms", "middle back"],
-  "instructions": [
-    "Grab the pull-up bar with the palms facing your torso and a grip closer than the shoulder width.",
-    "As you have both arms extended in front of you holding the bar at the chosen grip width, keep your torso as straight as possible while creating a curvature on your lower back and sticking your chest out. This is your starting position. Tip: Keeping the torso as straight as possible maximizes biceps stimulation while minimizing back involvement.",
-    "As you breathe out, pull your torso up until your head is around the level of the pull-up bar. Concentrate on using the biceps muscles in order to perform the movement. Keep the elbows close to your body. Tip: The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
-    "After a second of squeezing the biceps in the contracted position, slowly lower your torso back to the starting position; when your arms are fully extended. Breathe in as you perform this portion of the movement.",
-    "Repeat this motion for the prescribed amount of repetitions."
+  "name": "Подтягивания обратным хватом",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "широчайшие мышцы спины"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "бицепс",
+    "предплечья",
+    "средняя часть спины"
+  ],
+  "instructions": [
+    "Возьмитесь за перекладину для подтягиваний, ладони должны быть направлены к вам (к грудной клетке), а ширина хвата - меньше ширины плеч.",
+    "В начале движения выпрямьте руки и удерживайте тело максимально прямо. Слегка прогните спину в пояснице и выдвиньте вперед грудь. Это ваша исходная позиция.\nСовет: Старайтесь держать корпус как можно более прямым, чтобы максимизировать нагрузку на бицепсы и минимизировать участие мышц спины.",
+    "На выдохе подтянитесь вверх так, чтобы ваш подбородок оказался над перекладиной. Сосредоточьтесь на работе бицепсов.\nСовет: Верхняя часть тела должна оставаться неподвижной в пространстве, а двигаться должны только руки. Предплечья выполняют лишь функцию удержания.",
+    "На секунду задержите напряжение в верхней точке движения (когда бицепсы максимально сокращены), затем медленно опуститесь обратно в исходное положение, полностью выпрямляя руки.\nВдохните во время этого этапа упражнения.",
+    "Повторите это движение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

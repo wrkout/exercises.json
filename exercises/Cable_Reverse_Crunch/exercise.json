@@ -1,20 +1,21 @@
 {
-  "name": "Cable Reverse Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Тяга тросом в обратном скручивании",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect an ankle strap attachment to a low pulley cable and position a mat on the floor in front of it.",
-    "Sit down with your feet toward the pulley and attach the cable to your ankles.",
-    "Lie down, elevate your legs and bend your knees at a 90-degree angle. Your legs and the cable should be aligned. If not, adjust the pulley up or down until they are.",
-    "With your hands behind your head, bring your knees inward to your torso and elevate your hips off the floor.",
-    "Pause for a moment and in a slow and controlled manner drop your hips and bring your legs back to the starting 90-degree angle. You should still have tension on your abs in the resting position.",
-    "Repeat the same movement to failure."
+    "Подсоедините манжету к нижнему блоку тренажера со свободным весом и положите коврик на пол перед ним.",
+    "Сядьте, вытянув ноги вперед по направлению к блоку. Подключите трос к щиколоткам.",
+    "Лягте спиной на коврик, поднимите прямые ноги вверх и согните колени в углу 90 градусов. Ваши бедра и кабель должны быть расположены вдоль одной линии. Если это не так, отрегулируйте положение блока вверх или вниз до достижения правильного положения.",
+    "Положите руки за голову, приведите колени к груди и оторвите таз от пола.",
+    "Задержитесь на мгновение, затем медленно и контролированно опустите бедра обратно в исходное положение под углом 90 градусов. В нижней точке мышцы пресса должны оставаться напряженными.",
+    "Повторите это движение до тех пор, пока не почувствуете усталость."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

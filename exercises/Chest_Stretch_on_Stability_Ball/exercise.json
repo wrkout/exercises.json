@@ -1,17 +1,18 @@
 {
-  "name": "Chest Stretch on Stability Ball",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "exercise ball",
+  "name": "Растяжка грудных мышц на фитболе",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "фитнес-мяч",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Get on your hands and knees next to an exercise ball.",
-    "Place your elbows on top of the ball, keeping your arm out to your side. This will be your starting position.",
-    "Lower your torso towards the floor, keeping your elbow on top of the ball. Hold the stretch for 20-30 seconds, and repeat with the other arm."
+    "Встаньте на четвереньки рядом с фитбол.",
+    "Положите локти на верхнюю часть мяча, вытянув руку в сторону. Это будет ваша исходная позиция.",
+    "Опуститесь корпусом к полу, удерживая локоть на поверхности мяча. Задержитесь в этом положении 20-30 секунд и повторите упражнение с другой рукой."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,22 +1,25 @@
 {
-  "name": "Conan's Wheel",
+  "name": "Колесный тренажер «Коннан»",
   "force": null,
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["quadriceps"],
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "квадрицепс"
+  ],
   "secondaryMuscles": [
-    "abdominals",
-    "biceps",
-    "calves",
-    "forearms",
-    "lower back",
-    "shoulders",
-    "traps"
+    "пресс",
+    "бицепс",
+    "икры",
+    "предплечья",
+    "поясница",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "With the weight loaded, take a zurcher hold on the end of the implement. Place the bar in the crook of the elbow and hold onto your wrist. Try to keep the weight off of the forearms.",
-    "Begin by lifting the weight from the ground. Keep a tight, upright posture as you being to walk, taking short, fast steps. Look up and away as you turn in a circle. Do not hold your breath during the event. Continue walking until you complete one or more complete turns."
+    "Загрузите вес на снаряд и возьмитесь за его конец хватом, напоминающим швейцарский. Поместите перекладину в локтевой сгиб и удерживайте запястье рукой. Старайтесь не класть вес на предплечья.",
+    "Начинайте движение, поднимая груз от земли. Сохраняйте прямую осанку во время движения вперед, делайте короткие, быстрые шаги. Смотрите прямо перед собой или немного вверх по мере того как поворачиваете в круге. Не задерживайте дыхание во время выполнения упражнения. Продолжайте движение до тех пор, пока не завершите один полный круг."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

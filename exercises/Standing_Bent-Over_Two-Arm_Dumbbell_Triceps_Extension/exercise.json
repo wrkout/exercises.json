@@ -1,18 +1,19 @@
 {
-  "name": "Standing Bent-Over Two-Arm Dumbbell Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Выпрямление рук с двумя гантелями в положении наклона",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "With a dumbbell in each hand and the palms facing your torso, bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up. The upper arms should be close to the torso and parallel to the floor while the forearms are pointing towards the floor as the hands hold the weights. Tip: There should be a 90-degree angle between the forearms and the upper arm. This is your starting position.",
-    "Keeping the upper arms stationary, use the triceps to lift the weights as you exhale until the forearms are parallel to the floor and the whole arms are extended. Like many other arm exercises, only the forearm moves.",
-    "After a second contraction at the top, slowly lower the dumbbells back to their starting position as you inhale.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Возьмите по одной гантели в каждую руку, ладони обращены к корпусу. Слегка согните колени и наклонитесь вперед, прогибаясь в талии, сохраняя прямую спину до тех пор, пока ваше тело не станет почти параллельным полу. Следите за тем, чтобы голова оставалась поднятой. Верхние части рук должны быть прижаты к корпусу и находиться на одном уровне с полом, а предплечья направлены вниз.",
+    "Сохранив неподвижными верхнюю часть руки, используйте трицепс для подъема гантелей вверх во время выдоха до тех пор, пока предплечья не станут параллельны полу, а все тело - полностью прямым. Как и в большинстве упражнений на мышцы рук, двигается только передняя поверхность плеча.",
+    "После кратковременного напряжения в верхней точке медленно опустите гантели обратно в исходное положение во время вдоха.",
+    "Повторите движение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

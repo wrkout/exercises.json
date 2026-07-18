@@ -1,18 +1,19 @@
 {
-  "name": "Janda Sit-Up",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Скручивания по Жане",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Position your body on the floor in the basic sit-up position; knees to a ninety degree angle with feet flat on the floor and arms either crossed over your chest or to the sides. This will be your starting position.",
-    "As you strongly tighten your glutes and hamstrings, fill your lungs with air and in a slow (three to six second count) ascent, slowly exhale. Tip: It is important to tighten the glutes and hamstrings as this will cause the hip flexors to be inactivated in a process called reciprocal inhibition, which basically means that opposite muscles to the contracted ones will relax.",
-    "As you inhale, slowly go back in a controlled manner to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Примите исходное положение для скручиваний: лягте на пол, согнув колени под углом девяносто градусов и поставив стопы плоско на пол. Руки можно положить за голову или вытянуть в стороны.",
+    "Напрягите ягодичные мышцы и заднюю поверхность бедра, сделайте глубокий вдох и медленно (за 3-6 секунд) поднимайтесь вверх, одновременно плавно выдыхая. Важно напрячь ягодицы и заднюю поверхность бедра: это приведет к расслаблению сгибателей тазобедренного сустава благодаря принципу взаимного торможения – когда одни мышцы сокращаются, противоположные им должны расслабиться.",
+    "На вдохе медленно опускайтесь обратно в исходное положение под контролем.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

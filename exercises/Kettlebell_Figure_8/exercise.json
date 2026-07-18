@@ -1,14 +1,20 @@
 {
-  "name": "Kettlebell Figure 8",
-  "force": "pull",
-  "level": "intermediate",
+  "name": "Фигура восемь с гирей",
+  "force": "тяга",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "kettlebells",
-  "primaryMuscles": ["abdominals"],
-  "secondaryMuscles": ["hamstrings", "shoulders"],
-  "instructions": [
-    "Place one kettlebell between your legs and take a wider than shoulder width stance. Bend over by pushing your butt out and keeping your back flat.",
-    "Pick up a kettlebell and pass it to your other hand between your legs. The receiving hand should reach from behind the legs. Go back and forth for several repetitions."
+  "equipment": "гири",
+  "primaryMuscles": [
+    "пресс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "мышцы задней поверхности бедра",
+    "плечи"
+  ],
+  "instructions": [
+    "Поставьте одну гирю между ног и расставьте ноги шире, чем на ширину плеч. Наклонитесь вперед, отводя таз назад и сохраняя прямую спину.",
+    "Поднимите гирю одной рукой и передайте ее другой руке через пространство между ногами. Рука, принимающая гирю, должна дотягиваться из-за ног. Повторите это движение несколько раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

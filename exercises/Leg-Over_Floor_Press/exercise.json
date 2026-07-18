@@ -1,20 +1,21 @@
 {
-  "name": "Leg-Over Floor Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Жим гири от груди на полу (с поднятой ногой)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie on the floor with one kettlebell in place on your chest, holding it by the handle. Extend leg on working side over leg on non-working side.Your free arm can be extended out to your side for support.",
-    "Press the kettlebll into a locked out position.",
-    "Lower the weight until the elbow touches the ground, keeping the kettlebell above the elbow. Repeat for the desired number of repetitions."
+    "Лягте на пол с одной гирей у себя на груди, удерживая ее за ручку. Поднимите ногу со стороны рабочей руки над неподвижной ногой. Свободную руку можно вытянуть в сторону для поддержки.",
+    "Выжмите гирю вверх до полного разгибания рук.",
+    "Опустите вес вниз, пока локоть не коснется пола, при этом удерживайте положение с гирей прямо над локтем. Повторите необходимое количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

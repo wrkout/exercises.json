@@ -1,21 +1,22 @@
 {
-  "name": "Decline Push-Up",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
+  "name": "Отжимания на скамье (наклон)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length. Move your feet up to a box or bench. This will be your starting position.",
-    "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
-    "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
-    "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+    "Лягте животом на пол и расположите руки примерно в 90 сантиметрах друг от друга, удерживая верхнюю часть тела прямо. Поставьте ноги на ящик или лавку. Это будет ваша исходная позиция.",
+    "Затем медленно опуститесь вниз до тех пор, пока грудь почти не коснется пола, при этом делайте вдох.",
+    "Выдохните и поднимите верхнюю часть тела обратно в начальное положение, напрягая мышцы груди.",
+    "После короткой паузы в верхней точке вы можете начать снова опускаться вниз для выполнения необходимого количества повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

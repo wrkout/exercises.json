@@ -1,17 +1,22 @@
 {
-  "name": "Wrist Roller",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
-  "primaryMuscles": ["forearms"],
-  "secondaryMuscles": ["shoulders"],
-  "instructions": [
-    "To begin, stand straight up grabbing a wrist roller using a pronated grip (palms facing down). Your feet should be shoulder width apart.",
-    "Slowly lift both arms until they are fully extended and parallel to the floor in front of you. Note: Make sure the rope is not wrapped around the roller. Your entire body should be stationary except for the forearms. This is the starting position.",
-    "Rotate one wrist at a time in an upward motion to bring the weight up to the bar by rolling the rope around the roller.",
-    "Once the weight has reached the bar, slowly begin to lower the weight back down by rotating the wrist in a downward motion until the weight reaches the starting position.",
-    "Repeat for the prescribed amount of repetitions in your program."
+  "name": "Тренажер для запястий (ролик)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "предплечья"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи"
+  ],
+  "instructions": [
+    "Начните, стоя прямо и держа тренажер роллом обратным хватом (ладони вниз). Ваши ноги должны быть на ширине плеч.",
+    "Медленно поднимите обе руки вверх до тех пор, пока они не станут полностью выпрямленными и параллельными полу перед вами. Обратите внимание: убедитесь, что веревка не обернута вокруг ролика. Все ваше тело должно оставаться неподвижным, за исключением предплечий. Это исходное положение.",
+    "Поочередно вращайте запястья вверх, поднимая вес до уровня перекладины путем наматывания веревки на ролик.",
+    "Когда груз достигнет перекладины, медленно опускайте его вниз, поворачивая запястье в противоположную сторону (вниз), пока он не вернется в исходное положение.",
+    "Повторите упражнение необходимое количество раз согласно вашей программе."
+  ],
+  "category": "сила",
+  "aliases": []
 }

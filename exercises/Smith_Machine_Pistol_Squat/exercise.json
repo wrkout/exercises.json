@@ -1,23 +1,24 @@
 {
-  "name": "Smith Machine Pistol Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Приседания на одной ноге у тренажера Смита",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, first set the bar to a position that best matches your height. Step under it and position the bar across the back of your shoulders.",
-    "Take the bar with your hands facing forward, unlock it and lift it off the rack by extending your legs. 3",
-    "Move one foot forward about 12 inches in front of the bar. Extend the other leg out in front of you, holding it off the ground. Look forward at all times and maintain a neutral or slightly arched spine. This will be your starting position.",
-    "Maintaining good posture, lower yourself by flexing the knee and hip, going down as far as flexibility allows.",
-    "Pause briefly at the bottom and then return to the starting position by driving through the heel of your foot, extending the knee and hip."
+    "Для начала установите перекладину в положение, наиболее подходящее для вашего роста. Подставьтесь под нее и расположите ее на задней части плеч.",
+    "Возьмитесь за перекладину ладонями вперед, разблокируйте ее и снимите со стоек, выпрямляя ноги.",
+    "Отодвиньте одну ногу примерно на 30 сантиметров от перекладины. Вытяните другую ногу перед собой, удерживая её в воздухе. Смотрите прямо перед собой и сохраняйте нейтральную или слегка прогнутую спину. Это будет ваша исходная позиция.",
+    "Сохраняя правильную осанку, опускайтесь вниз, сгибая колено и бедро, опускаясь настолько глубоко, насколько позволяет гибкость.",
+    "Кратковременно задержитесь в нижней точке, а затем вернитесь в исходное положение, отталкиваясь пяткой опорной ноги и выпрямляя ногу."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

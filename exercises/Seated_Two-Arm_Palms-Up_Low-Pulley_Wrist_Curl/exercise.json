@@ -1,23 +1,24 @@
 {
-  "name": "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Сядьте на скамью для выполнения скручивания запястий двумя руками ладонями вверх у нижнего блока",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Put a bench in front of a low pulley machine that has a barbell or EZ Curl attachment on it.",
-    "Move the bench far enough away so that when you bring the handle to the top of your thighs tension is created on the cable due to the weight stack being moved up.",
-    "Now hold the handle with both hands, palms up, using a shoulder-width grip.",
-    "Step back and sit on the bench with your feet about shoulder width apart, firmly on the floor.",
-    "Lean forward and place the forearms on your thighs with the back of your wrists over your knees. This will be your starting position.",
-    "Lower the bar as far as possible, while inhaling and keeping a tight grip.",
-    "Now curl the bar up as high as possible while contracting the forearms. Tip: Only the wrist should move; not the forearms.",
-    "After a second contraction at the top go back to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Установите скамью перед тренажером со штангой или рукояткой EZ Curl, расположенным в нижней части.",
+    "Отодвиньте скамью достаточно далеко так, чтобы при подъеме ручки к верхней части бедер создавалось натяжение троса за счет перемещения весов вверх.",
+    "Теперь возьмитесь за ручку обеими руками ладонями вверх, используя хват шириной плеч.",
+    "Отступите назад и сядьте на скамью так, чтобы ноги были примерно на расстоянии равном ширине плеч и устойчиво стояли на полу.",
+    "Наклоните корпус вперед и положите предплечья на бедра таким образом, чтобы задняя часть запястий находилась над коленями. Это будет ваше исходное положение.",
+    "Медленно опустите штангу как можно ниже, делая вдох и крепко удерживая ее.",
+    "Теперь поднимите штангу максимально вверх, напрягая мышцы предплечий. Важно: двигаться должно только запястье; не должны сгибаться сами предплечья.",
+    "После кратковременного напряжения в верхней точке медленно вернитесь в исходное положение, делая вдох.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

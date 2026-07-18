@@ -1,14 +1,21 @@
 {
-  "name": "Middle Back Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка средней части спины",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["middle back"],
-  "secondaryMuscles": ["abdominals", "lats", "lower back"],
-  "instructions": [
-    "Stand so your feet are shoulder width apart and your hands are on your hips.",
-    "Twist at your waist until you feel a stretch. Hold for 10 to 15 seconds, then twist to the other side."
+  "primaryMuscles": [
+    "средняя часть спины"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "пресс",
+    "широчайшие мышцы спины",
+    "поясница"
+  ],
+  "instructions": [
+    "Встаньте так, чтобы ноги были на ширине плеч, а руки находились на бедрах.",
+    "Повернитесь в талии до ощущения растяжения. Задержитесь в этом положении 10-15 секунд, затем повернитесь на другую сторону."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

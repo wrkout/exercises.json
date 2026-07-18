@@ -1,19 +1,20 @@
 {
-  "name": "One-Arm Kettlebell Para Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Гиря Пара-пресс одной рукой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces forward. This will be your starting position.",
-    "Hold the kettlebell with the elbow out to the side, and press it up and out until it is locked out overhead.",
-    "Lower the kettlebell back to your shoulder under control and repeat. Make sure to contract your lat, butt, and stomach forcefully for added stability and strength."
+    "Поднимите гирю к плечу в движении «клин». Выполните движение подъема, используя ноги и бедра для разгона, одновременно подтягивая гирю вверх. Поверните кисть во время движения так, чтобы ладонь была обращена вперед. Это будет ваша исходная позиция.",
+    "Удерживайте гирю с локтём отведённым в сторону и выжмите её над головой до полного распрямления руки.",
+    "Опустите гирю обратно к плечу под контролем и повторите упражнение. Не забывайте сильно напрягать мышцы спины, ягодиц и живота для дополнительной стабильности и силы."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

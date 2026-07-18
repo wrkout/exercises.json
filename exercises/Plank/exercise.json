@@ -1,16 +1,17 @@
 {
-  "name": "Plank",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Планка",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
-    "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+    "Встаньте в положение упора лежа на полу, опираясь ногами и предплечьями. Ваши руки согнуты и находятся прямо под плечами.",
+    "Сохраняйте тело прямой линией на протяжении всего упражнения и удерживайте это положение как можно дольше. Для увеличения сложности можно приподнять одну руку или ногу."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

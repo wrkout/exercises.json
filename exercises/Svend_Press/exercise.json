@@ -1,16 +1,23 @@
 {
-  "name": "Svend Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["forearms", "shoulders", "triceps"],
-  "instructions": [
-    "Begin in a standing position.",
-    "Press two lightweight plates together with your hands. Hold the plates together close to your chest to create an isometric contraction in your chest muscles. Your fingers should be pointed forward. This is your starting position.",
-    "Squeeze the plates between your palms and extend your arms directly out in front of you in a controlled motion.",
-    "Pause at the top of the motion, and then slowly return to the starting position."
+  "name": "Свенд-пресс",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "предплечья",
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Начните в стоячем положении.",
+    "Соедините две легкие штанги руками. Прижмите их друг к другу и держите близко к груди, чтобы создать статическое напряжение мышц грудной клетки. Ваши пальцы должны быть направлены вперед. Это ваша исходная позиция.",
+    "Сжимайте штангу между ладонями и медленно выпрямите руки прямо перед собой.",
+    "Задержитесь в верхней точке движения, а затем плавно вернитесь в исходное положение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

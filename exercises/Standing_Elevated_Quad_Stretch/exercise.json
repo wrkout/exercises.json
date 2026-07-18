@@ -1,17 +1,18 @@
 {
-  "name": "Standing Elevated Quad Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка квадрицепса стоя с опорой",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start by standing with your back about two to three feet away from a bench or step.",
-    "Lift one leg behind you and rest your foot on the step,either on your instep or the ball of your foot, whichever you find most comfortable.",
-    "Keep your supporting knee slightly bent and avoid letting that knee extend out beyond your toes. Switch sides."
+    "Начните в положении стоя на расстоянии примерно полутора-полуторы метров от скамьи или ступеньки.",
+    "Поднимите одну ногу назад и поставьте стопу на ступеньку, либо на внутреннюю часть стопы (вдоль пальцев), либо на подушечку под большим пальцем – выберите наиболее удобный вариант.",
+    "Слегка согните опорное колено и следите за тем, чтобы оно не выступало вперед дальше носка. Повторите упражнение с другой ногой."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

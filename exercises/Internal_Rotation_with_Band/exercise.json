@@ -1,19 +1,20 @@
 {
-  "name": "Internal Rotation with Band",
+  "name": "Внутренняя ротация с эластичной лентой",
   "force": null,
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "bands",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Choke the band around a post. The band should be at the same height as your elbow. Stand with your right side to the band a couple of feet away.",
-    "Grasp the end of the band with your right hand, and keep your elbow pressed firmly to your side. We recommend you hold a pad or foam roll in place with your elbow to keep it firmly in position.",
-    "With your upper arm in position, your elbow should be flexed to 90 degrees with your hand reaching away from your torso. This will be your starting position.",
-    "Execute the movement by rotating your arm in a forehand motion, keeping your elbow in place.",
-    "Continue as far as you are able, pause, and then return to the starting position."
+    "Оберните резиновую петлю вокруг опоры. Петля должна находиться на уровне вашего локтя.\nВыполняйте упражнение, стоя боком к точке крепления резиновой петли на расстоянии нескольких шагов.",
+    "Возьмите один конец эластичной ленты правой рукой и плотно прижмите ваш правый локоть к телу. Рекомендуется использовать подушечку или ролик под локтем для фиксации.\n",
+    "В исходном положении ваша верхняя часть руки должна быть зафиксирована, а угол в локте – 90 градусов, рука вытянута от туловища.",
+    "Выполняйте движение внутренней ротации плеча вперед, удерживая ваш локоть неподвижным.",
+    "Продолжайте вращение до максимально возможной амплитуды, затем остановитесь и вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

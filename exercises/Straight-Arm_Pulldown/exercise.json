@@ -1,19 +1,20 @@
 {
-  "name": "Straight-Arm Pulldown",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Тяга верхнего блока прямыми руками",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "You will start by grabbing the wide bar from the top pulley of a pulldown machine and using a wider than shoulder-width pronated (palms down) grip. Step backwards two feet or so.",
-    "Bend your torso forward at the waist by around 30-degrees with your arms fully extended in front of you and a slight bend at the elbows. If your arms are not fully extended then you need to step a bit more backwards until they are. Once your arms are fully extended and your torso is slightly bent at the waist, tighten the lats and then you are ready to begin.",
-    "While keeping the arms straight, pull the bar down by contracting the lats until your hands are next to the side of the thighs. Breathe out as you perform this step.",
-    "While keeping the arms straight, go back to the starting position while breathing in.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните с захвата широкого грифа на верхней части тренажера для тяги и используйте хват, шире плечевой ширины, ладони вниз. Отойдите назад примерно на 30-45 сантиметров.",
+    "Наклонитесь вперед в талии под углом около 30 градусов, выпрямив руки перед собой с небольшим изгибом локтей. Если ваши руки не полностью прямые, отойдите еще немного назад до тех пор, пока они не станут прямолинейными. Когда ваши руки будут полностью вытянуты и ваше тело будет слегка наклонено вперед в талии, напрягите мышцы широчайших (латы), чтобы подготовиться к движению.",
+    "Сохраняя прямые руки, опустите гриф вниз за счет сокращения лат до тех пор, пока ваши кисти не окажутся рядом с бедрами. Выдохните при выполнении этого движения.",
+    "Медленно вернитесь в исходное положение, сохраняя прямой наклон тела и выпрямленные руки, вдохнув.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,14 +1,20 @@
 {
-  "name": "Brachialis-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Мягкая опора (SMR) для плечевой мышцы",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "foam roll",
-  "primaryMuscles": ["biceps"],
+  "equipment": "валик для МФР",
+  "primaryMuscles": [
+    "бицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your side, with your upper arm against the foam roller. The upper arm should be more or less aligned with your body, with the outside of the bicep pressed against the foam roller.",
-    "Raise your hips off of the floor, supporting your weight on your arm and on your feet. Hold for 10-30 seconds, and then switch sides."
+    "Лягте на бок так, чтобы верхняя часть руки была прижата к пенному валику. Рука должна быть расположена более или менее параллельно телу; внешняя сторона бицепса должна плотно приткнуться к валику.",
+    "Приподнимите таз над полом, опираясь на руку и стопы. Удерживайте это положение 10–30 секунд, а затем смените сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": [
+    "SMR для плечевой мышцы",
+    "Прокатка бицепса валиком"
+  ]
 }

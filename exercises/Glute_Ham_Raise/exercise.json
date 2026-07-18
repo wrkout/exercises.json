@@ -1,15 +1,21 @@
 {
-  "name": "Glute Ham Raise",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "machine",
-  "primaryMuscles": ["hamstrings"],
-  "secondaryMuscles": ["calves", "glutes"],
-  "instructions": [
-    "Begin by adjusting the equipment to fit your body. Place your feet against the footplate in between the rollers as you lie facedown. Your knees should be just behind the pad.",
-    "Start from the bottom of the movement. Keep your back arched as you begin the movement by flexing the knees. Drive your toes into the foot plate as you do so. Keep your upper body straight, and continue until your body is upright.",
-    "Return to the starting position, keeping your descent under control."
+  "name": "Подъем корпуса на груше",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
   ],
-  "category": "powerlifting"
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы"
+  ],
+  "instructions": [
+    "Начните с регулировки оборудования под ваш рост и телосложение. Поместите стопы на упор между роликами, лежа лицом вниз. Ваши колени должны находиться чуть позади подушки.",
+    "Выполняйте упражнение от нижней точки движения. Сохраняйте прогиб в спине при начале подъема, сгибая ноги в коленях. Надавливайте носками на опору для ног во время выполнения. Держите верхнюю часть тела прямой и продолжайте движение до тех пор, пока ваше тело не окажется вертикально.",
+    "Медленно вернитесь в исходное положение, контролируя опускание."
+  ],
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

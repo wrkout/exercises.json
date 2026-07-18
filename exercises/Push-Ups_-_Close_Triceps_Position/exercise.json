@@ -1,16 +1,22 @@
 {
-  "name": "Push-Ups - Close Triceps Position",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["chest", "shoulders"],
-  "instructions": [
-    "Lie on the floor face down and place your hands closer than shoulder width for a close hand position. Make sure that you are holding your torso up at arms' length.",
-    "Lower yourself until your chest almost touches the floor as you inhale.",
-    "Using your triceps and some of your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
-    "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+  "name": "Отжимания с узкой постановкой рук (для трицепса)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "грудь",
+    "плечи"
+  ],
+  "instructions": [
+    "Лягте на пол лицом вниз и поставьте руки ближе друг к другу, чем ширина плеч. Убедитесь, что ваше тело находится в выпрямленном положении.",
+    "Медленно опуститесь до тех пор, пока ваша грудь почти не коснется пола, при этом делайте вдох.",
+    "Используя трицепсы и часть мышц груди, поднимите верхнюю часть тела обратно в исходное положение, напрягая мышцы. Выдыхайте во время этого движения.",
+    "После короткой паузы в максимально сокращенном положении повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

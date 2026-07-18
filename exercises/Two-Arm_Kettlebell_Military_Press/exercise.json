@@ -1,14 +1,19 @@
 {
-  "name": "Two-Arm Kettlebell Military Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["triceps"],
-  "instructions": [
-    "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you swing the kettlebells towards your shoulders. Rotate your wrists as you do so, so that the palms face forward.",
-    "Press the kettlebells up and out. As the kettlebells pass your head, lean into the weights so that the kettlebells are racked behind your head. Make sure to contract your lats, butt, and stomach for added stability."
+  "name": "Жим гири двумя руками над головой (военный жим)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "трицепс"
+  ],
+  "instructions": [
+    "Поднимите две гири к плечам одним движением. Для этого выпрямите ноги и корпус, используя импульс для подъема гирь в направлении плеч. При этом поверните кисти так, чтобы ладони были обращены вперед.",
+    "Выжмите гири вверх над головой. Когда гири пройдут через голову, немного наклонитесь вперёд, позволяя им оказаться позади головы. Напрягите мышцы широчайших (латы), ягодиц и пресса для большей устойчивости."
+  ],
+  "category": "сила",
+  "aliases": []
 }

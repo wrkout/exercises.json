@@ -1,27 +1,28 @@
 {
-  "name": "Sumo Deadlift with Bands",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Становая тяга сумо с резинками",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "adductors",
-    "forearms",
-    "glutes",
-    "lower back",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "приводящие мышцы",
+    "предплечья",
+    "ягодицы",
+    "поясница",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "To deadlift with short bands, simply loop them over the bar before you start, and step into them to set up. Ensure that they under the back half of your foot, directly where you are driving into the floor.",
-    "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip.",
-    "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
-    "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
-    "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+    "Чтобы выполнить становую тягу с использованием коротких эластичных лент, просто наденьте их через перекладину перед началом упражнения и встаньте в них для установки начального положения. Убедитесь, что резинки находятся под задней частью стопы, непосредственно там, где вы отталкиваетесь от пола.",
+    "Начните с штанги, положенной на пол. Подойдите к перекладине так, чтобы она проходила через середину ваших ног. Ноги должны быть расставлены очень широко, почти у ограничительных дисков. Наклоняйтесь в талии, чтобы обхватить перекладину руками. Руки должны находиться прямо под плечами, внутри ног, и вы можете использовать прямой хват (прямой), смешанный хват или «крючковый» хват.",
+    "Сделайте глубокий вдох, затем опустите бедра вниз, смотрите вперед, приподнимите грудь. Отталкивайтесь от пола всей стопой, раздвигая ноги в стороны и перенося вес на заднюю часть ступней. Прямо вытягивайте корпус за счет работы мышц спины и ног.",
+    "Когда штанга проходит через колени, немного отклонитесь назад и подтяните бедра к перекладине, сводя лопатки вместе.",
+    "Опустите груз на пол, сгибаясь в талии и контролируя вес во время опускания."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

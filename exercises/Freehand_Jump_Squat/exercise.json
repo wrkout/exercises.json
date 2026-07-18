@@ -1,24 +1,25 @@
 {
-  "name": "Freehand Jump Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Выпрыгивание приседания без веса",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Cross your arms over your chest.",
-    "With your head up and your back straight, position your feet at shoulder width.",
-    "Keeping your back straight and chest up, squat down as you inhale until your upper thighs are parallel, or lower, to the floor.",
-    "Now pressing mainly with the ball of your feet, jump straight up in the air as high as possible, using the thighs like springs. Exhale during this portion of the movement.",
-    "When you touch the floor again, immediately squat down and jump again.",
-    "Repeat for the recommended amount of repetitions."
+    "Скрестите руки на груди.",
+    "Сохраняя прямую спину и поднятую голову, поставьте ноги на ширине плеч.",
+    "Держа спину прямой и выпрямляя корпус, медленно опускайтесь в положение полуприседа (или глубже), делая вдох. Верхняя часть бедер должна быть параллельна или ниже пола.",
+    "Теперь отталкивайтесь преимущественно носками стоп вверх как можно выше, используя мышцы ног для прыжка. Выдыхайте во время этого движения.",
+    "При касании земли сразу же приседайте и выполняйте следующий прыжок.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

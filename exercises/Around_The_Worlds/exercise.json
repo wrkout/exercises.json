@@ -1,19 +1,20 @@
 {
-  "name": "Around The Worlds",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Круговые движения с гантелями над головой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "Lay down on a flat bench holding a dumbbell in each hand with the palms of the hands facing towards the ceiling. Tip: Your arms should be parallel to the floor and next to your thighs. To avoid injury, make sure that you keep your elbows slightly bent. This will be your starting position.",
-    "Now move the dumbbells by creating a semi-circle as you displace them from the initial position to over the head. All of the movement should happen with the arms parallel to the floor at all times. Breathe in as you perform this portion of the movement.",
-    "Reverse the movement to return the weight to the starting position as you exhale."
+    "Лягте на скамью, держа в каждой руке по одной гантели ладонями вверх. Важно: ваши руки должны быть параллельны полу и находиться рядом с бедрами. Чтобы избежать травмы, слегка согните локти. Это ваша исходная позиция.",
+    "Теперь перемещайте гантели дугообразно над головой от начальной позиции до верхней точки движения. В течение всего упражнения держите руки максимально близко к параллели полу. На этом этапе сделайте вдох.",
+    "Верните вес в исходное положение, выдыхая."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

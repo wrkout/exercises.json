@@ -1,21 +1,22 @@
 {
-  "name": "Kettlebell Thruster",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Жим гири ТХРУСТЕР",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "quadriceps",
-    "triceps"
+    "квадрицепс",
+    "трицепс"
   ],
   "instructions": [
-    "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so. This will be your starting position.",
-    "Begin to squat by flexing your hips and knees, lowering your hips between your legs. Maintain an upright, straight back as you descend as low as you can.",
-    "At the bottom, reverse direction and squat by extending your knees and hips, driving through your heels. As you do so, press both kettlebells overhead by extending your arms straight up, using the momentum from the squat to help drive the weights upward.",
-    "As you begin the next repetition, return the weights to the shoulders."
+    "Возьмите две гири. Выполните становую тягу с разгибанием ног и тазом, поднимая гири до уровня плеч (в передней позиции). При этом поверните кисти таким образом, чтобы хваты оказались сверху.",
+    "Начиная движение вниз, присядьте, согнув бедра и колени. Держите спину прямой на протяжении всего движения, опускаясь как можно ниже.",
+    "В нижней точке развернитесь в исходное положение: выпрямите ноги и таз, отталкиваясь пятками. Одновременно поднимите гири вверх над головой прямыми руками, используя импульс приседания для облегчения подъема веса.",
+    "Вернувшись в позицию с гирями на плечах, приготовьтесь к следующему повторению."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

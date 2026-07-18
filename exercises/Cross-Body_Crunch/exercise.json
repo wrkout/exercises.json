@@ -1,19 +1,20 @@
 {
-  "name": "Cross-Body Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Скручивания с касанием локтя колена",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie flat on your back and bend your knees about 60 degrees.",
-    "Keep your feet flat on the floor and place your hands loosely behind your head. This will be your starting position.",
-    "Now curl up and bring your right elbow and shoulder across your body while bring your left knee in toward your left shoulder at the same time. Reach with your elbow and try to touch your knee. Exhale as you perform this movement. Tip: Try to bring your shoulder up towards your knee rather than just your elbow and remember that the key is to contract the abs as you perform the movement; not just to move the elbow.",
-    "Now go back down to the starting position as you inhale and repeat with the left elbow and the right knee.",
-    "Continue alternating in this manner until all prescribed repetitions are done."
+    "Лягте на спину, согнув колени примерно под углом 60 градусов.",
+    "Держите стопы плотно прижатыми к полу и свободно положите руки за голову. Это будет ваше исходное положение.",
+    "Теперь выполните скручивание, приводя правый локоть и плечо к груди одновременно приближая левое колено к левому плечу. Постарайтесь соединить локотем и коленом. Выдыхайте во время этого движения. Совет: Старайтесь поднимать именно плечевую зону вверх в направлении вашего колена, а не только сам локоть, помните, что главное – это напряжение мышц пресса при выполнении упражнения.",
+    "Вернитесь обратно в исходное положение на вдох и повторите движение левым локтем и правым коленом.",
+    "Продолжайте чередовать стороны до выполнения заданного количества повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

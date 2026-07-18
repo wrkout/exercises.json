@@ -1,21 +1,22 @@
 {
-  "name": "One Knee To Chest",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "compound",
+  "name": "Одно колено к груди",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "hamstrings",
-    "lower back"
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Start off by lying on the floor.",
-    "Extend one leg straight and pull the other knee to your chest. Hold under the knee joint to protect the kneecap.",
-    "Gently tug that knee toward your nose.",
-    "Switch sides. This stretches the buttocks and lower back of the bent leg and the hip flexor of the straight leg."
+    "Начните, лежа на полу.",
+    "Выпрямите одну ногу и подтяните другое колено к себе. Держитесь за область ниже колена, чтобы защитить надколенник.",
+    "Аккуратно притягивайте это колено ближе к животу.",
+    "Поменяйте стороны. Это упражнение растягивает ягодичные мышцы и нижнюю часть спины согнутой ноги, а также приводящие мышцы прямой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Crossover Reverse Lunge",
-  "force": "pull",
-  "level": "intermediate",
+  "name": "Обратный выпад с перекрутом",
+  "force": "тяга",
+  "level": "средний уровень",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "abductors",
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "пресс",
+    "отводящие мышцы",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Stand with your feet shoulder width apart. This will be your starting position.",
-    "Perform a rear lunge by stepping back with one foot and flexing the hips and front knee. As you do so, rotate your torso across the front leg.",
-    "After a brief pause, return to the starting position and repeat on the other side, continuing in an alternating fashion."
+    "Встаньте прямо, ноги на ширине плеч. Это ваша исходная позиция.",
+    "Выполните обратный шаг одной ногой назад, одновременно согнув бедро и колено передней ноги. Одновременно поверните корпус в сторону передней ноги.",
+    "После короткой паузы вернитесь в исходное положение и повторите упражнение на другую ногу, чередуя стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,19 +1,23 @@
 {
-  "name": "Calf Raises - With Bands",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "bands",
+  "name": "Подъемы на носки с эспандером",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Grab an exercise band and stand on it with your toes making sure that the length of the band between the foot and the arms is the same for both sides.",
-    "While holding the handles of the band, raise the arms to the side of your head as if you were getting ready to perform a shoulder press. The palms should be facing forward with the elbows bent and to the sides. This movement will create tension on the band. This will be your starting position.",
-    "Keeping the hands by your shoulder, stand up on your toes as you exhale and contract the calves hard at the top of the movement.",
-    "After a one second contraction, slowly go back down to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите фитнес-резинку (эспандер) и встаньте на нее подушечками пальцев ног, убедившись, что длина резинки между стопой и руками одинакова для обеих сторон.",
+    "Держась за рукоятки эспандера, поднимите руки к уровня головы по бокам от лица — так, будто вы собираетесь делать жим штанги стоя. Так создается натяжение в лентах/рукоятках; это ваше исходное положение.",
+    "Удерживая руки у плеч, встаньте на носки (поднимитесь вверх) на выдохе и максимально напрягите икроножные мышцы в верхней точке движения.",
+    "После секундной паузы для сокращения мышц медленно вернитесь в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": [
+    "Подъемы на носки с резиной",
+    "подъем икр"
+  ]
 }

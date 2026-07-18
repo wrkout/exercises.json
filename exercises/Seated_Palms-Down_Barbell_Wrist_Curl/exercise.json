@@ -1,17 +1,20 @@
 {
-  "name": "Seated Palms-Down Barbell Wrist Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
-  "primaryMuscles": ["forearms"],
+  "name": "Сгибание запястий с прямым грифом, сидя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "предплечья"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Hold a barbell with both hands and your palms facing down; hands spaced about shoulder width.",
-    "Place your feet flat on the floor, at a distance that is slightly wider than shoulder width apart.",
-    "Lean forward and place your forearms on top of your upper thighs with your palms down. Tip: Make sure that the back of the wrists lay on top of your knees. This will be your starting position.",
-    "Lower the bar as far as possible while inhaling and keeping a tight grip.",
-    "Now curl bar up as high as possible while flexing the forearms and exhaling. Hold the contraction at the top for a second and Tip: Only the wrist should move."
+    "Возьмите штангу обеими руками ладонями вниз; руки на ширине плеч.",
+    "Поставьте ноги плоско на пол, немного шире плеч.",
+    "Наклонитесь вперед и положите предплечья поверх верхней части бедер с ладонями вниз. Совет: Убедитесь, что задняя часть запястий лежит на коленях. Это будет ваша исходная позиция.",
+    "Опустите штангу как можно ниже, делая вдох, сохраняйте крепкий хват.",
+    "Теперь поднимите штангу максимально вверх, напрягая мышцы предплечий и выдыхая. Задержитесь в верхней точке на секунду. Совет: Движение должно осуществляться только запястьями."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

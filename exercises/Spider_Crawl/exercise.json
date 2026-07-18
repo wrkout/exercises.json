@@ -1,21 +1,22 @@
 {
-  "name": "Spider Crawl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Ползание «пауком»",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders",
-    "triceps"
+    "грудь",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Begin in a prone position on the floor. Support your weight on your hands and toes, with your feet together and your body straight. Your arms should be bent to 90 degrees. This will be your starting position.",
-    "Initiate the movement by raising one foot off of the ground. Externally rotate the leg and bring the knee toward your elbow, as far forward as possible.",
-    "Return this leg to the starting position and repeat on the opposite side."
+    "Начните в положении лежа на полу лицом вниз. Опирайтесь руками и ногами, при этом стопы вместе, а тело вытянуто прямо. Ваши руки должны быть согнуты под углом 90 градусов. Это будет ваша исходная позиция.",
+    "Чтобы начать движение, оторвите одну ногу от пола. Сведите бедро наружу и приблизьте колено к локтю настолько близко, насколько это возможно вперед.",
+    "Верните эту ногу в начальное положение и повторите то же самое с другой стороны."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,22 +1,23 @@
 {
-  "name": "Side Hop-Sprint",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Боковой прыжок-спринт",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Stand to the side of a cone or hurdle.",
-    "Begin this drill by hopping sideways over the obstacle, rebounding out of your landing to hop back to where you started.",
-    "Hop for a prescribed number or repetitions as quickly as possible, and finish this drill by sprinting a short distance upon landing the last hop."
+    "Встаньте рядом с конусом или перекладиной.",
+    "Начните упражнение боковым прыжком через препятствие, отталкиваясь ногами при каждом касании земли для возвращения в исходную точку.",
+    "Выполняйте заданное количество повторений как можно быстрее и завершите упражнение коротким спринтом после последнего прыжка."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

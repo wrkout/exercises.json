@@ -1,22 +1,23 @@
 {
-  "name": "One-Legged Cable Kickback",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Разведение ноги с тросом стоя на одной ноге",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Hook a leather ankle cuff to a low cable pulley and then attach the cuff to your ankle.",
-    "Face the weight stack from a distance of about two feet, grasping the steel frame for support.",
-    "While keeping your knees and hips bent slightly and your abs tight, contract your glutes to slowly \"kick\" the working leg back in a semicircular arc as high as it will comfortably go as you breathe out. Tip: At full extension, squeeze your glutes for a second in order to achieve a peak contraction.",
-    "Now slowly bring your working leg forward, resisting the pull of the cable until you reach the starting position.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch legs and repeat the movement for the other side."
+    "Закрепите кожаный манжет для стопы на нижнем блоке кабельной тренажерной установки, а затем закрепите его на своей лодыжке.",
+    "Встаньте лицом к весовой платформе на расстоянии примерно 60 сантиметров и ухватитесь рукой за металлическую раму для поддержки.",
+    "Сохраняя небольшое сгибание в коленях и бедрах, напрягите мышцы живота. Затем медленно «отбейте» рабочей ногой назад по полукруглой траектории настолько высоко, насколько это будет комфортно, выдыхая при этом. Совет: В момент максимального отведения сожмите ягодичные мышцы на секунду для достижения пикового сокращения.",
+    "Медленно верните рабочую ногу в исходное положение, сопротивляясь тяге троса.",
+    "Повторите упражнение необходимое количество раз.",
+    "Смените опорную ногу и повторите движение с другой стороны."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

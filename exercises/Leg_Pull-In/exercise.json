@@ -1,18 +1,19 @@
 {
-  "name": "Leg Pull-In",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Подтягивание ног к груди",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on an exercise mat with your legs extended and your hands either palms facing down next to you or under your glutes. Tip: My preference is with the hands next to me. This will be your starting position.",
-    "Bend your knees and pull your upper thighs into your midsection as you breathe out. Continue the motion until your knees are around chest level. Contract your abs as you execute this movement and hold for a second at the top. Tip: As you perform the motion, the lower legs (calves) should always remain parallel to the floor.",
-    "Return to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте на коврик для упражнений, вытянув ноги и расположив руки ладонями вниз по бокам или под ягодицами. Совет: Я предпочитаю держать руки рядом с собой.\nЭто будет ваша исходная позиция.",
+    "Согните колени и приведите верхнюю часть бедер к животу на время выдоха. Продолжайте движение, пока ваши коленки не окажутся примерно на уровне груди. Напрягите мышцы пресса во время выполнения этого движения и задержитесь в верхней точке на секунду.\nСовет: Во время выполнения упражнения нижняя часть ног (икры) всегда должна оставаться параллельной полу.",
+    "Вернитесь в исходное положение, делая вдох.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Prowler Sprint",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Спринт с груженой тележкой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves",
-    "chest",
-    "glutes",
-    "quadriceps",
-    "shoulders"
+    "икры",
+    "грудь",
+    "ягодицы",
+    "квадрицепс",
+    "плечи"
   ],
   "instructions": [
-    "Place your sled on an appropriate surface, loaded to a suitable weight. The sled should provide enough resistance to require effort, but not so heavy that you are significantly slowed down.",
-    "You may use the upright or the low handles for this exercise. Place your hands on the handles with your arms extended, leaning into the implement.",
-    "With good posture, drive through the ground with alternating, short steps. Move as fast as you can for a short distance."
+    "Поставьте тележку на подходящую поверхность и загрузите ее весом, который обеспечит достаточную нагрузку. Вес должен быть таким, чтобы требовать усилий, но не настолько большим, чтобы значительно замедлить вас.",
+    "Для выполнения этого упражнения можно использовать как верхние, так и нижние ручки. Возьмитесь за рукоятки вытянутыми руками, слегка наклонившись вперед.",
+    "Сохраняя правильную осанку, отталкивайтесь каждой ногой поочередно короткими шагами. Двигайтесь максимально быстро на короткую дистанцию."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

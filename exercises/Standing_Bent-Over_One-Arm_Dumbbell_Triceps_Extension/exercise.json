@@ -1,18 +1,23 @@
 {
-  "name": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["shoulders"],
-  "instructions": [
-    "With a dumbbell in one hand and the palm facing your torso, bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
-    "The upper arm should be close to the torso and parallel to the floor while the forearm is pointing towards the floor as the hand holds the weight. Tip: There should be a 90-degree angle between the forearm and the upper arm. This is your starting position.",
-    "Keeping the upper arms stationary, use the triceps to lift the weights as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
-    "After a second contraction at the top, slowly lower the dumbbell back to the starting position as you inhale.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "Switch arms and repeat the exercise."
+  "name": "Разгибание одной рукой в наклоне с гантелью (трицепс)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи"
+  ],
+  "instructions": [
+    "Возьмите гантелю в одну руку, ладонь обращена к корпусу. Слегка согните колени и наклонитесь вперед, прогнувшись в талии, сохраняя прямую спину до тех пор, пока корпус не станет почти параллельным полу. Следите за тем, чтобы голова оставалась поднятой.",
+    "Верхняя часть руки должна быть близко к корпусу и находиться на одном уровне с полом, а предплечье направлено вниз, удерживая вес в руке. Совет: между предплечьями и верхней частью руки должен образовываться угол 90 градусов. Это ваше исходное положение.",
+    "Сохраняя неподвижность верхних частей рук, используйте мышцы трицепса для подъема гантели на выдохе до тех пор, пока предплечье не станет параллельным полу, а вся рука полностью разогнута. Как и во многих других упражнениях для рук, в движении участвует только предплечья.",
+    "После кратковременного напряжения мышц в верхней точке медленно опустите гантель обратно в исходное положение на вдохе.",
+    "Повторите движение необходимое количество раз.",
+    "Смените руку и повторите упражнение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

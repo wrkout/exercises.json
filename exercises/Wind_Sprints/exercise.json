@@ -1,18 +1,19 @@
 {
-  "name": "Wind Sprints",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Спринты с подъемом коленей на перекладине",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Hang from a pull-up bar using a pronated grip. Your arms and legs should be extended. This will be your starting position.",
-    "Begin by quickly raising one knee as high as you can. Do not swing your body or your legs. 3",
-    "Immediately reverse the motion, returning that leg to the starting position. Simultaneously raise the opposite knee as high as possible.",
-    "Continue alternating between legs until the set is complete."
+    "Возьмитесь за турник прямым хватом. Ваши руки и ноги должны быть выпрямлены. Это будет ваша исходная позиция.",
+    "Быстро поднимите одно колено как можно выше, не раскачивая тело или ногу. 3...",
+    "Немедленно верните эту же ногу в начальное положение одновременно с подъемом противоположного колена максимально высоко.",
+    "Продолжайте чередовать ноги до завершения подхода."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

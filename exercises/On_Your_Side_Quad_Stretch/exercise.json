@@ -1,16 +1,17 @@
 {
-  "name": "On Your Side Quad Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка квадрицепса из положения на боку",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start off by lying on your right side, with your right knee bent at a 90-degree angle resting on the floor in front of you (this stabilizes the torso).",
-    "Bend your left knee behind you and hold your left foot with your left hand. To stretch your hip flexor, press your left hip forward as you push your left foot back into your hand. Switch sides."
+    "Начните с того, что лягте на правый бок, согнув колено правой ноги под углом в 90 градусов и поставив его на пол перед собой (это стабилизирует корпус).",
+    "Согните левое колено позади себя и обхватите стопу левой рукой. Чтобы растянуть мышцы сгибатели бедра, слегка продвиньтесь вперед тазом влево, одновременно оттягивая носок назад в сторону руки. Перейдите на другую сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

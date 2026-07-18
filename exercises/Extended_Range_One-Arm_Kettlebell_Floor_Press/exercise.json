@@ -1,14 +1,20 @@
 {
-  "name": "Extended Range One-Arm Kettlebell Floor Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Lie on the floor and position a kettlebell for one arm to press. The kettlebell should be held by the handle. The leg on the same side that you are pressing should be bent, with the knee crossing over the midline of the body.",
-    "Press the kettlebell by extending the elbow and adducting the arm, pressing it above your body. Return to the starting position."
+  "name": "Жим гири одной рукой на полу с увеличенной амплитудой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Лягте на пол и расположите гирю так, чтобы ею можно было выполнить жим одной рукой. Держитесь за ручку гири. Ногу со стороны руки, которой вы выполняете упражнение, слегка согните в колене, перекрестив ее над средней линией тела.",
+    "Выполняйте отжимание, разгибая руку в локте и приводя плечо к телу, поднимая вес над собой. Вернитесь в исходное положение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

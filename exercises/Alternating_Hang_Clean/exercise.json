@@ -1,22 +1,25 @@
 {
-  "name": "Alternating Hang Clean",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["hamstrings"],
+  "name": "Альтернативный маятниковый жим стоя",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
+  ],
   "secondaryMuscles": [
-    "biceps",
-    "calves",
-    "forearms",
-    "glutes",
-    "lower back",
-    "traps"
+    "бицепс",
+    "икры",
+    "предплечья",
+    "ягодицы",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "Place two kettlebells between your feet. To get in the starting position, push your butt back and look straight ahead.",
-    "Clean one kettlebell to your shoulder and hold on to the other kettlebell in a hanging position. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so.",
-    "Lower the cleaned kettlebell to a hanging position and clean the alternate kettlebell. Repeat."
+    "Поставьте два гири между ногами. Чтобы принять исходное положение, отводите таз назад и смотрите прямо перед собой.",
+    "Поднимите одну гирю к плечу и удерживайте ее там, а другую держите в положении маятника (опущенной). Поднимайте гирю вверх за счет разгибания ног и бедер, одновременно подтягивая ее к плечам. Одновременно поворачивайте кисть.",
+    "Опустите поднятую гирю обратно вниз до положения маятника и выполните подъём другой гирей."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Rack Pull with Bands",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга со стоек с резинками",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "quadriceps",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Attach bands to the base of the rack, or secure them with dumbbells. Attach the other end to the bar. You may need to choke the bands to provide tension.",
-    "Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
-    "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement. Return the weight to the pins and repeat."
+    "Установите штангу в стойку так, чтобы она находилась на нужной высоте: чуть ниже коленей, чуть выше или посередине бедра. Закрепите резинки к основанию стеллажа или утяжелите их гантелями. Прикрепите другой конец резинок к грифе штанги. Возможно, потребуется немного сместить хват на рейке для создания необходимого напряжения.",
+    "Примите правильную позицию для тяги: ноги под бедрами, ширина хвата - примерно равна ширине плеч, спина слегка прогнута, таз отведен назад для включения работы задней поверхности бедра. Из-за того что вес обычно значительный, можно использовать смешанный хват, «крючковый» хват или специальные лямки.",
+    "Сохраняя взгляд направленным вперед, выпрямитесь в области бёдер и коленей, поднимая штангу вверх и немного назад до полного разгибания. Убедитесь, что во время движения отводите плечи назад. Верните вес обратно на стойку и повторите упражнение."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

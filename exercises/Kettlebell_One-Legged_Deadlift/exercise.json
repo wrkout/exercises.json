@@ -1,15 +1,21 @@
 {
-  "name": "Kettlebell One-Legged Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["hamstrings"],
-  "secondaryMuscles": ["glutes", "lower back"],
-  "instructions": [
-    "Hold a kettlebell by the handle in one hand. Stand on one leg, on the same side that you hold the kettlebell.",
-    "Keeping that knee slightly bent, perform a stiff legged deadlift by bending at the hip, extending your free leg behind you for balance.",
-    "Continue lowering the kettlebell until you are parallel to the ground, and then return to the upright position."
+  "name": "Выпады с гирей одной ногой",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "ягодицы",
+    "поясница"
+  ],
+  "instructions": [
+    "Возьмите гирю за ручку в одну руку. Встаньте на одну ногу (с той же стороны, что и рука, держащая гирю).",
+    "Слегка согнув колено опорной ноги, выполняйте статический выпад, сгибаясь только в тазобедренном суставе. Выпрямите свободную ногу позади себя для удержания равновесия.",
+    "Опускайтесь вниз до тех пор, пока не окажетесь параллельно полу, затем вернитесь в исходное положение."
+  ],
+  "category": "сила",
+  "aliases": []
 }

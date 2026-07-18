@@ -1,17 +1,18 @@
 {
-  "name": "Adductor",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "foam roll",
+  "name": "Приводящая мышца",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "валик для МФР",
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie face down with one leg on a foam roll.",
-    "Rotate the leg so that the foam roll contacts against your inner thigh. Shift as much weight onto the foam roll as can be tolerated.",
-    "While trying to relax the muscles if the inner thigh, roll over the foam between your hip and knee, holding points of tension for 10-30 seconds. Repeat with the other leg."
+    "Лягте на живот, положив одну ногу на ролл (МФР-рол)",
+    "Поверните ногу так, чтобы ролл находился под внутренней стороной бедра. Перенесите на него максимально возможный вес (насколько это тернет), насколько позволяет комфорт.",
+    "Стараясь расслабить мышцы внутренней стороны бедра, прокатывайтесь по роллу в области между тазобедренным суставом и коленом; задержитесь в точках напряжения на 10–30 секунд. Повторите для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,16 +1,17 @@
 {
-  "name": "Torso Rotation",
-  "force": "pull",
-  "level": "beginner",
+  "name": "Поворот корпуса",
+  "force": "тяга",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "exercise ball",
+  "equipment": "фитнес-мяч",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand upright holding an exercise ball with both hands. Extend your arms so the ball is straight out in front of you. This will be your starting position.",
-    "Rotate your torso to one side, keeping your eyes on the ball as you move. Now, rotate back to the opposite direction. Repeat for 10-20 repetitions."
+    "Встаньте прямо, держа мяч для упражнений обеими руками. Вытяните руки вперед так, чтобы мяч находился на одной линии с вашим телом. Это будет ваша исходная позиция.",
+    "Выполняйте поворачивающие движения корпусом в одну сторону, при этом следите за тем, как двигается мяч. Затем вернитесь обратно и повторите движение в другую сторону. Повторяйте упражнение 10-20 раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

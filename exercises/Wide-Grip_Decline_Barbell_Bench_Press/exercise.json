@@ -1,21 +1,22 @@
 {
-  "name": "Wide-Grip Decline Barbell Bench Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги на скамье с наклоном широким хватом",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie back on a decline bench with the feet securely locked at the front of the bench. Using a wide, pronated (palms forward) grip that is around 3 inches away from shoulder width (for each hand), lift the bar from the rack and hold it straight over you with your arms locked. The bar will be perpendicular to the torso and the floor. This will be your starting position.",
-    "As you breathe in, come down slowly until you feel the bar on your lower chest.",
-    "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Лягте спиной на скамью, установленную под углом. Ноги должны быть надежно зафиксированы в передней части скамьи. Возьмитесь за гриф со стороны, ладони обращены вперед (широкий прямой хват), расстояние между руками должно составлять примерно 7-8 сантиметров больше ширины плеч для каждой руки. Поднимите штангу из стойки и удерживайте ее прямо над собой с выпрямленными руками. Штанга должна быть расположена перпендикулярно туловищу и полу. Это будет ваше исходное положение.",
+    "На вдохе медленно опустите штангу вниз, пока она не коснется нижней части груди.",
+    "Сделайте небольшую паузу, затем на выдохе верните штангу обратно в стартовое положение, используя мышцы груди. Выпрямите руки и максимально сожмите грудные мышцы в конечной точке движения, задержитесь в этом положении на секунду, а затем медленно начните опускать штангу вниз снова.",
+    "Повторите это движение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

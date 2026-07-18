@@ -1,15 +1,22 @@
 {
-  "name": "Push Press - Behind the Neck",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["calves", "quadriceps", "triceps"],
-  "instructions": [
-    "Standing with the weight racked on the back of the shoulders, begin with the dip. With your feet directly under your hips, flex the knees without moving the hips backward. Go down only slightly, and reverse direction as powerfully as possible. Drive through the heels create as much speed and force as possible, moving the bar in a vertical path.",
-    "Using the momentum generated, finish pressing the weight overhead be extending through the arms.",
-    "Return to the starting position, using your legs to absorb the impact."
+  "name": "Жим штанги над головой с разведениям рук за шеей",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "olympic weightlifting"
+  "secondaryMuscles": [
+    "икры",
+    "квадрицепс",
+    "трицепс"
+  ],
+  "instructions": [
+    "Встаньте прямо, удерживая штангу на задних дельтах (на плечах). Начните движение вниз. Ноги должны быть расположены под бедрами; слегка согните колени, не отводя таз назад. Опуститесь лишь немного и сразу же резко измените направление движения.",
+    "Используйте импульс для завершения жима штанги над головой, полностью выпрямляясь в руках.",
+    "Вернитесь в исходное положение, используя ноги для смягчения удара."
+  ],
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

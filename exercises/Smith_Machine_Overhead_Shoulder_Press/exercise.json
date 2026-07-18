@@ -1,21 +1,22 @@
 {
-  "name": "Smith Machine Overhead Shoulder Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Жим штанги над головой в тренажере Смита",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "To begin, place a flat bench (or preferably one with back support) underneath a smith machine. Position the barbell at a height so that when seated on the flat bench, the arms must be almost fully extended to reach the barbell.",
-    "Once you have the correct height, sit slightly in behind the barbell so that there is an imaginary straight line from the tip of your nose to the barbell. Your feet should be stationary. Grab the barbell with the palms facing forward, unlock it and lift it up so that your arms are fully extended. This is the starting position.",
-    "Slowly begin to lower the barbell until it is level with your chin while inhaling.",
-    "Then lift the barbell back to the starting position using your shoulders while exhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Для начала установите горизонтальную скамью (или, предпочтительнее, с опорой для спины) под тренажер Смита. Отрегулируйте высоту грифа таким образом, чтобы сидя на скамейке вы могли почти полностью разогнуть руки при взятии штанги.",
+    "После того как отрегулировали правильную высоту, сядьте немного позади штанги так, чтобы между кончиком носа и грифом проходила прямая линия. Ваши ноги должны быть устойчивыми. Возьмитесь за гриф ладонями вперед, разблокируйте его и поднимите вверх до полного выпрямления рук. Это исходное положение.",
+    "Медленно опускайте штангу вниз к уровню подбородка на вдохе.",
+    "Затем поднимайте штангу обратно в исходное положение за счет работы плеч, делая вдох.",
+    "Повторяйте упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

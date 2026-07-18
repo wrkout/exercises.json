@@ -1,23 +1,24 @@
 {
-  "name": "Cross Over - With Bands",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
+  "name": "Кроссовер с использованием резиновых петель",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "shoulders"
+    "бицепс",
+    "плечи"
   ],
   "instructions": [
-    "Secure an exercise band around a stationary post.",
-    "While facing away from the post, grab the handles on both ends of the band and step forward enough to create tension on the band.",
-    "Raise your arms to the sides, parallel to the floor, perpendicular to your torso (your torso and the arms should resemble the letter \"T\") and with the palms facing forward. Have them extended with a slight bend at the elbows. This will be your starting position.",
-    "While keeping your arms straight, bring them across your chest in a semicircular motion to the front as you exhale and flex your pecs. Hold the contraction for a second.",
-    "Slowly return to the starting position as you inhale.",
-    "Perform for the recommended amount of repetitions."
+    "Закрепите эластичную петлю на неподвижном предмете.",
+    "Стоя спиной к предмету, возьмитесь за ручки по обеим сторонам резинки и сделайте шаг вперед, чтобы создать напряжение в ней.",
+    "Поднимите руки в стороны параллельно полу, перпендикулярно туловищу (ваше тело и руки должны напоминать букву \"Т\") с ладонями, обращенными вперед. Руки выпрямлены при небольшом изгибе локтей. Это будет ваше исходное положение.",
+    "Сохраняя прямые руки, плавно перекрестите их перед грудью полукруговым движением на вдохе и напрягите мышцы груди. Задержитесь в этом положении на секунду.",
+    "Медленно вернитесь в исходную позицию на выдохе.",
+    "Выполняйте упражнение рекомендованное количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

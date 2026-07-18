@@ -1,17 +1,18 @@
 {
-  "name": "Hamstring Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка задней поверхности бедра",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your back with one leg extended above you, with the hip at ninety degrees. Keep the other leg flat on the floor.",
-    "Loop a belt, band, or rope over the ball of your foot. This will be your starting position.",
-    "Pull on the belt to create tension in the calves and hamstrings. Hold this stretch for 10-30 seconds, and repeat with the other leg."
+    "Лягте на спину, вытянув одну ногу вверх под углом девяносто градусов в тазобедренном суставе. Другая нога остается лежать ровно на полу.",
+    "Наденьте ремень, эластичную ленту или веревку на пальцы стопы поднятой ноги. Это будет ваша исходная позиция.",
+    "Потяните за ремешок/ленту/вереровку, чтобы создать напряжение в икроножных мышцах и задней поверхности бедра. Задержитесь в этом положении от 10 до 30 секунд, затем повторите упражнение с другой ногой."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,22 +1,25 @@
 {
-  "name": "Deadlift with Bands",
-  "force": "pull",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["lower back"],
+  "name": "Становая тяга с резинками",
+  "force": "тяга",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "поясница"
+  ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "To deadlift with short bands, simply loop them over the bar before you start, and step into them to set up. For long bands, they will need to be anchored to a secure base, such as heavy dumbbells or a rack.",
-    "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
-    "Lower the bar by bending at the hips and guiding it to the floor."
+    "Чтобы выполнить становую тягу с короткими резинкам, просто наденьте их через штангу перед началом выполнения и встаньте в них для установки начального положения. Для длинных резинок необходимо закрепить их к надежной опоре, например, к тяжелым гантелям или стойке.",
+    "Установив ноги и захват, сделайте глубокий вдох, затем опуститесь бедрами и согните колени до касания голеней штангой. Смотрите вперед, держите грудь расправленной, а спину прямой, и начинайте отталкиваться пятками вверх, поднимая вес. После того как штанга пройдет мимо коленей, энергично подтяните ее к себе, сводя лопатки вместе, одновременно продвигая бедра вперед в направлении штанги.",
+    "Опустите штангу на пол, сгибаясь только в тазобедренном суставе."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

@@ -1,20 +1,24 @@
 {
-  "name": "Bodyweight Mid Row",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Тяга на весу с собственным весом",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Begin by taking a medium to wide grip on a pull-up apparatus with your palms facing away from you. From a hanging position, tuck your knees to your chest, leaning back and getting your legs over your side of the pull-up apparatus. This will be your starting position.",
-    "Beginning with your arms straight, flex the elbows and retract the shoulder blades to raise your body up until your legs contact the pull-up apparatus.",
-    "After a brief pause, return to the starting position."
+    "Возьмитесь за перекладину (или рукоятки) тренажера для подтягиваний средним или широким хватом, ладонями от себя. Из висящего положения притяните колени к груди и отклоните корпус назад так, чтобы ноги оказались по одну сторону оборудования; это ваше исходное положение.",
+    "Держите руки прямыми (в начале движения), согните локти и сведите лопатки, поднимая тело вверх до тех пор пока ваши ног не коснутся перекладины/рукоятки тренажера.",
+    "После короткой паузы вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": [
+    "Тяга на весу",
+    "Подтягивания с упором ногами"
+  ]
 }

@@ -1,16 +1,22 @@
 {
-  "name": "Parallel Bar Dip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["chest", "shoulders"],
-  "instructions": [
-    "Stand between a set of parallel bars. Place a hand on each bar, and then take a small jump to help you get into the starting position with your arms locked out.",
-    "Begin by flexing the elbow, lowering your body until your arms break 90 degrees. Avoid swinging, and maintain good posture throughout the descent.",
-    "Reverse the motion by extending the elbow, pushing yourself back up into the starting position.",
-    "Repeat for the desired number of repetitions."
+  "name": "Отжимания на брусьях",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "грудь",
+    "плечи"
+  ],
+  "instructions": [
+    "Встаньте между двумя параллельными перекладинами. Поставьте одну руку на каждую перекладину, затем сделайте небольшой прыжок, чтобы занять исходное положение с выпрямленными руками.",
+    "Начните движение, согнув руки в локтях и опуская тело до тех пор, пока угол наклона не станет 90 градусов. Избегайте раскачиваний и сохраняйте правильную осанку во время опускания.",
+    "Вернитесь обратно вверх, выпрямляя руки и отталкиваясь от перекладин в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

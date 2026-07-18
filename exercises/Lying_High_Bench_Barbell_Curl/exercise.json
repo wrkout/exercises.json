@@ -1,18 +1,19 @@
 {
-  "name": "Lying High Bench Barbell Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Подъем штанги на бицепс лежа",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie face forward on a tall flat bench while holding a barbell with a supinated grip (palms facing up). Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles. Your upper body should be positioned in a way that the upper chest is over the end of the bench and the barbell is hanging in front of you with the arms extended and perpendicular to the floor. This will be your starting position.",
-    "While keeping the elbows in and the upper arms stationary, curl the weight up in a semi-circular motion as you contract the biceps and exhale. Hold at the top of the movement for a second.",
-    "As you inhale, slowly go back to the starting position. Tip: Maintain full control of the weight at all times and avoid any swinging. Remember, only the forearms should move throughout the movement.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте лицом вниз на скамью с высокой спинкой, держа в руках грифельную рукоятку согнутыми ладонями вверх. Совет: Если используете обычную штангу, возьмитесь за нее хватом шириной плеч; если используете EZ-гриб, захватите внутренние ручки. Ваше верхнее тело должно быть расположено таким образом, чтобы область верхней части груди находилась над краем скамьи, а рукоятка висела перед вами с выпрямившимися руками и перпендикулярно полу. Это будет ваше исходное положение.",
+    "Сохраняя локти прижатыми к телу и верхние руки неподвижными, поднимите вес по дугообразной траектории, напрягая бицепс и делая вдох. Задержитесь в верхней точке на секунду.",
+    "На выдохе медленно вернитесь в исходное положение. Совет: Всегда контролируйте движение веса и избегайте раскачиваний. Помните, что во время выполнения упражнения должны двигаться только предплечья.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

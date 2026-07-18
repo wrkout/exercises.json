@@ -1,23 +1,24 @@
 {
-  "name": "Double Kettlebell Windmill",
-  "force": "pull",
-  "level": "intermediate",
+  "name": "Двойной гиревой мельничный поворот",
+  "force": "тяга",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "kettlebells",
+  "equipment": "гири",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "triceps"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Place a kettlebell in front of your front foot and clean and press a kettlebell overhead with your opposite arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so, so that the palm faces forward.",
-    "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Turn your feet out at a forty-five degree angle from the arm with the locked out kettlebell.",
-    "Bending at the hip to one side, sticking your butt out, slowly lean until you can retrieve the kettlebell from the floor. Keep your eyes on the kettlebell that you hold over your head at all times.",
-    "Pause for a second after retrieving the kettlebell from the ground and reverse the motion back to the starting position."
+    "Поставьте одну гирю перед своей опорной ногой и выполните жим второй гири над головой противоположной рукой. Поднимите гирю к плечу, выпрямив ноги и используя силу бедер при подъеме. Одновременно поверните запястье так, чтобы ладонь смотрела вперед.",
+    "В течение всего упражнения держите руку с гирей прямой вверху. Отведите таз назад в направлении руки с поднятой гирей.\nПоставьте стопы под углом сорок пять градусов от стороны руки, удерживающей гирю над головой.",
+    "Согните корпус вбок и отведите таз назад, медленно наклоняясь до тех пор, пока не сможете взять вторую гирю с пола. Все время держите взгляд на гире, поднятой над головой.",
+    "Задержитесь на секунду после того, как возьмете гирю с земли, а затем плавно вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

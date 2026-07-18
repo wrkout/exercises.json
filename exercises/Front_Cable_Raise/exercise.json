@@ -1,19 +1,20 @@
 {
-  "name": "Front Cable Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Подъем рук вперед на блоке",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Select the weight on a low pulley machine and grasp the single hand cable attachment that is attached to the low pulley with your left hand.",
-    "Face away from the pulley and put your arm straight down with the hand cable attachment in front of your thighs at arms' length with the palms of the hand facing your thighs. This will be your starting position.",
-    "While maintaining the torso stationary (no swinging), lift the left arm to the front with a slight bend on the elbow and the palms of the hand always faces down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top.",
-    "Now as you inhale lower the arm back down slowly to the starting position.",
-    "Once all of the recommended amount of repetitions have been performed for this arm, switch arms and perform the exercise with the right one."
+    "Выберите вес на тренажере с нижним блоков и возьмитесь за рукоятку для выполнения упражнения одной рукой, расположенную на этом же блоке. Возьмите ее левой рукой.",
+    "Встаньте спиной к блоку и выпрямите руку вниз так, чтобы рукоятка находилась перед вашими бедрами на расстоянии длины руки, при этом ладонь обращена в сторону ваших бедер. Это будет ваша исходная позиция.",
+    "Сохраняя корпус неподвижным (без рывков), поднимите левую руку вперед с небольшим изгибом локтя и постоянно направляйте ладонь вниз. Продолжайте поднимать, пока рука не окажется чуть выше уровня пола. Выдохните во время этого движения и задержитесь на секунду в верхней точке.",
+    "Теперь медленно опустите руку обратно в исходное положение, делая вдох.",
+    "После выполнения рекомендованного количества повторений для одной руки, поменяйте ее и выполните упражнение правой рукой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

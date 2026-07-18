@@ -1,17 +1,20 @@
 {
-  "name": "Calf Press On The Leg Press Machine",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "machine",
-  "primaryMuscles": ["calves"],
+  "name": "Подъем на носки в тренажере для жима ног",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance.",
-    "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you without locking your knees. (Note: In some leg press units you can leave the safety bars on for increased safety. If your leg press unit allows for this, then this is the preferred method of performing the exercise.) Your torso and the legs should make perfect 90-degree angle. Now carefully place your toes and balls of your feet on the lower portion of the platform with the heels extending off. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
-    "Press on the platform by raising your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
-    "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на тренажер для жима ног, расположив ноги прямо перед собой. Расстояние между стопами должно быть средним (примерно равным ширине плеч).",
+    "Опустите предохранительные стержни так, чтобы они удерживали платформу с весом. Поднимите платформу вверх до тех пор, пока ваши ноги не будут полностью выпрямлены перед вами, но при этом колени должны оставаться слегка согнутыми (без полного блокирования). Обратите внимание: в некоторых тренажерах можно оставить предохранительные стержни на месте для большей безопасности. Если ваш тренажер позволяет это сделать, то этот способ выполнения упражнения предпочтительнее. Ваше тело и ноги должны образовывать угол 90 градусов.",
+    "Аккуратно поставьте носки и переднюю часть стоп на нижнюю часть платформы так, чтобы пятки выступали за край. Носки могут быть направлены вперед, наружу или внутрь, как описано в начале раздела. Это будет ваша исходная позиция.",
+    "Выполните подъем: выдохнув, поднимайте пятки вверх, максимально напрягая икры (сгибая голеностоп). Следите за тем, чтобы колени оставались неподвижными на протяжении всего движения. Не должно быть сгибания в коленях ни в какой момент.",
+    "Задержитесь в верхней точке на одну секунду перед медленным возвращением в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

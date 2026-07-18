@@ -1,0 +1,58 @@
+{
+  "level": {
+    "beginner": "новичок",
+    "expert": "эксперт",
+    "intermediate": "средний уровень"
+  },
+  "force": {
+    "pull": "тяга",
+    "push": "сжатие",
+    "static": "статическая"
+  },
+  "mechanic": {
+    "compound": "сложный",
+    "isolation": "изоляция"
+  },
+  "equipment": {
+    "bands": "резинки",
+    "barbell": "штанга",
+    "body only": "только собственный вес",
+    "cable": "трос",
+    "dumbbell": "гантель",
+    "e-z curl bar": "EZ-гриф для сгибаний рук",
+    "exercise ball": "фитнес-мяч",
+    "foam roll": "валик для МФР",
+    "kettlebells": "гири",
+    "machine": "тренажер",
+    "medicine ball": "медбол",
+    "other": "другое"
+  },
+  "category": {
+    "cardio": "кардио",
+    "olympic weightlifting": "олимпийская тяжелая атлетика",
+    "plyometrics": "плиометрика",
+    "powerlifting": "пауэрлифтинг",
+    "strength": "сила",
+    "stretching": "растяжка",
+    "strongman": "стронгмен"
+  },
+  "muscle": {
+    "abdominals": "пресс",
+    "abductors": "отводящие мышцы",
+    "adductors": "приводящие мышцы",
+    "biceps": "бицепс",
+    "calves": "икры",
+    "chest": "грудь",
+    "forearms": "предплечья",
+    "glutes": "ягодицы",
+    "hamstrings": "мышцы задней поверхности бедра",
+    "lats": "широчайшие мышцы спины",
+    "lower back": "поясница",
+    "middle back": "средняя часть спины",
+    "neck": "шея",
+    "quadriceps": "квадрицепс",
+    "shoulders": "плечи",
+    "traps": "трапеции",
+    "triceps": "трицепс"
+  }
+}

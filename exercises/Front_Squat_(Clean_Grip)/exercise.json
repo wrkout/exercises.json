@@ -1,22 +1,23 @@
 {
-  "name": "Front Squat (Clean Grip)",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Фронтальный присед (с хватом для рывка)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "glutes",
-    "hamstrings"
+    "пресс",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, first set the bar in a rack slightly below shoulder level. Rest the bar on top of the deltoids, pushing into the clavicles, and lightly touching the throat. Your hands should be in a clean grip, touching the bar only with your fingers to help keep it in position.",
-    "Lift the bar off the rack by first pushing with your legs and at the same time straightening your torso. Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head and elbows up at all times. This will be your starting position.",
-    "Bend at the knees, sitting down between your legs. Continue down until your hamstrings are on your calves. Keep your knees aligned with your feet by consciously using your abductors to push your knees out as you squat.",
-    "Begin to raise the bar as you exhale by pushing the floor mainly with the heel or middle of your foot as you straighten the legs again and return to the starting position."
+    "Для начала установите штангу в стойку на высоте чуть ниже уровня плеч. Положите ее сверху дельтовидных мышц, надавливая лопатками и слегка касаясь ключицами шеи. Ваши руки должны быть расположены с захватом как при выполнении рывка, пальцы помогают удерживать штангу.",
+    "Снимите штанту со стоек, сначала оттолкнувшись ногами, одновременно выпрямляя корпус. Отодвиньтесь от стоек и расставьте ноги на ширине плеч средней постановки, слегка развернув носки наружу. Все время держите голову поднятой и локти вверх. Это будет ваша исходная позиция.",
+    "Согните колени, опускаясь между ног. Продолжайте опускаться до тех пор, пока ваши задние поверхности бедер не окажутся на голенях. Следите за тем, чтобы коленные чашечки были направлены в ту же сторону, что и стопы, сознательно используя отводящие мышцы для разведения коленок во время приседа.",
+    "Начните поднимать штангу с выдохом, толкаясь ногами преимущественно пяткой или серединой стопы. Выпрямите ноги и вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

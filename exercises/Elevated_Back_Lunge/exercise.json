@@ -1,21 +1,22 @@
 {
-  "name": "Elevated Back Lunge",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Выпады назад с поднятой платформой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Position a bar onto a rack at shoulder height loaded to an appropriate weight. Place a short, raised platform behind you.",
-    "Rack the bar onto your upper back, keeping your back arched and tight. Step onto your raised platform with both feet. This will be your starting position.",
-    "Begin by stepping backwards with one leg. Descend by flexing your hips and knees until your knee touches the floor.",
-    "Pause, and extend through the hips and knees to rise up, returning all the way to the starting position before alternating."
+    "Установите штангу на стойку так, чтобы она находилась на уровне плеч. Поставьте небольшую возвышенную платформу позади себя.",
+    "Поместите штангу на верхнюю часть спины, сохраняя естественную прогиб в спине и напряжение мышц корпуса. Встаньте обеими ногами на поднятую платформу – это будет ваша исходная позиция.",
+    "Начните движение, отводя одну ногу назад. Опускайтесь вниз за счет сгибания бедер и коленей до тех пор, пока ваше переднее колено не коснется пола.",
+    "Задержитесь в нижней точке, затем выпрямитесь, используя мышцы ягодиц и квадрицепсов, возвращаясь в исходное положение. После этого повторите движение другой ногой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,18 +1,24 @@
 {
-  "name": "Plyo Push-up",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Move into a prone position on the floor, supporting your weight on your hands and toes.",
-    "Your arms should be fully extended with the hands around shoulder width. Keep your body straight throughout the movement. This will be your starting position.",
-    "Descend by flexing at the elbow, lowering your chest towards the ground.",
-    "At the bottom, reverse the motion by pushing yourself up through elbow extension as quickly as possible. Attempt to push your upper body up until your hands leave the ground.",
-    "Return to the starting position and repeat the exercise.",
-    "For added difficulty, add claps into the movement while you are air borne."
+  "name": "Плиометрическое отжимание",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "plyometrics"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Примите положение упора лежа на полу, опираясь руками и ногами о пол. ",
+    "Руки должны быть полностью выпрямлены, ладони расположены примерно на ширине плеч. Держите тело прямо в течение всего упражнения. Это ваша исходная позиция.",
+    "Опуститесь вниз, сгибая руки в локтях, опуская грудь к полу.",
+    "В нижней точке резко разверните движение и оттолкнетесь руками вверх, максимально выпрямляя их. Постарайтесь поднять верхнюю часть тела так высоко, чтобы ваши ладони оторвались от пола.",
+    "Вернувшись в исходное положение, повторите упражнение.",
+    "Для увеличения сложности можно добавить хлопки между касанием груди и подъемом."
+  ],
+  "category": "плиометрика",
+  "aliases": []
 }

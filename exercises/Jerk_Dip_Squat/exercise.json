@@ -1,14 +1,20 @@
 {
-  "name": "Jerk Dip Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["quadriceps"],
-  "secondaryMuscles": ["abdominals", "calves"],
-  "instructions": [
-    "This movement strengthens the dip portion of the jerk. Begin with the bar racked in the jerk position, with the shoulders forward to create a shelf and the bar lightly contacting the throat. The feet should be directly under the hips, with the feet turned out as is comfortable.",
-    "Keeping the torso vertical, dip by flexing the knees, allowing them to travel forward and without moving the hips to the rear. The dip should not be excessive. Return the weight to the starting position by driving forcefully though the feet."
+  "name": "Жерк-присед с наклоном",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "квадрицепс"
   ],
-  "category": "olympic weightlifting"
+  "secondaryMuscles": [
+    "пресс",
+    "икры"
+  ],
+  "instructions": [
+    "Это упражнение укрепляет фазу опускания в жиме над головой (жерке). Начните, поместив штангу на стойки в положении для жерка: плечи должны быть выдвинуты вперед, создавая опору, а штанга слегка касается горла. Ноги должны находиться прямо под бедрами, с небольшим разворотом наружу по ощущениям.",
+    "Сохраняя корпус вертикальным, опуститесь вниз за счет согнутия коленей, позволяя им двигаться немного вперед, не отводя таз назад. Опускание должно быть умеренным. Верните вес в исходное положение, энергично выталкивая его ногами."
+  ],
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

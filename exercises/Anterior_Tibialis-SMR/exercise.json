@@ -1,16 +1,17 @@
 {
-  "name": "Anterior Tibialis-SMR",
-  "force": "static",
-  "level": "intermediate",
+  "name": "МФР передней большеберцовой мышцы",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Begin seated on the ground with your legs bent and your feet on the floor.",
-    "Using a Muscle Roller or a rolling pin, apply pressure to the muscles on the outside of your shins. Work from just below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
+    "Сядьте на пол, согнув ноги в ковых и поставив стопы на пол.",
+    "Используйте массажный ролл или МФР-ролик; оказывайте давление на внешнюю сторону голени. Прокатывайтесь от области чуть ниже колена до уровня выше щиколотки, задерживаясь в точках напряжения на 10–30 секунд. Повторите для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,17 +1,20 @@
 {
-  "name": "Stomach Vacuum",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
+  "name": "Вакуум для пресса",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, stand straight with your feet shoulder width apart from each other. Place your hands on your hips. This is the starting position.",
-    "Now slowly inhale as much air as possible and then start to exhale as much as possible while bringing your stomach in as much as possible and hold this position. Try to visualize your navel touching your backbone.",
-    "One isometric contraction is around 20 seconds. During the 20 second hold, try to breathe normally. Then inhale and bring your stomach back to the starting position.",
-    "Once you have practiced this exercise, try to perform this exercise for longer than 20 seconds. Tip: You can work your way up to 40-60 seconds.",
-    "Repeat for the recommended amount of sets."
+    "Начните с прямой стойки, ноги на ширине плеч. Поставьте руки на бедра. Это исходное положение.",
+    "Медленно вдохните как можно больше воздуха, а затем начните выдыхать максимально, одновременно втягивая живот настолько сильно, насколько это возможно, и удерживайте это положение. Представляйте себе, что ваш пупок касается позвоночника.",
+    "Одно статическое сокращение длится около 20 секунд. Во время удержания старайтесь дышать нормально. Затем вдохните и вернитесь животом в исходное положение.",
+    "После того как вы освоите это упражнение, попробуйте выполнять его дольше 20 секунд. Совет: постепенно увеличивайте продолжительность выполнения до 40-60 секунд.",
+    "Повторите необходимое количество подходов."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

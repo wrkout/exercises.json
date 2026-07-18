@@ -1,18 +1,19 @@
 {
-  "name": "Side Lateral Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей на боковую поверхность",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Pick a couple of dumbbells and stand with a straight torso and the dumbbells by your side at arms length with the palms of the hand facing you. This will be your starting position.",
-    "While maintaining the torso in a stationary position (no swinging), lift the dumbbells to your side with a slight bend on the elbow and the hands slightly tilted forward as if pouring water in a glass. Continue to go up until you arms are parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
-    "Lower the dumbbells back down slowly to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите пару гантелей и встаньте прямо, держа их по сторонам от тела. Руки должны быть вытянуты вдоль туловища, ладони обращены к вам. Это будет ваша исходная позиция.",
+    "Сохраняя корпус неподвижным (без рывков), поднимайте гантели в стороны с небольшим изгибом локтя и слегка наклоненными вперед кистями, как будто наливаете воду из стакана. Продолжайте подъем до тех пор, пока руки не окажутся параллельно полу. Выдыхайте во время выполнения движения и задержитесь на секунду в верхней точке.",
+    "Медленно опускайте гантели обратно в исходное положение, выполняя вдох.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

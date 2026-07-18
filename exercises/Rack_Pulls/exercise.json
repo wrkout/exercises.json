@@ -1,15 +1,23 @@
 {
-  "name": "Rack Pulls",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["lower back"],
-  "secondaryMuscles": ["forearms", "glutes", "hamstrings", "traps"],
-  "instructions": [
-    "Set up in a power rack with the bar on the pins. The pins should be set to the desired point; just below the knees, just above, or in the mid thigh position. Position yourself against the bar in proper deadlifting position. Your feet should be under your hips, your grip shoulder width, back arched, and hips back to engage the hamstrings. Since the weight is typically heavy, you may use a mixed grip, a hook grip, or use straps to aid in holding the weight.",
-    "With your head looking forward, extend through the hips and knees, pulling the weight up and back until lockout. Be sure to pull your shoulders back as you complete the movement.",
-    "Return the weight to the pins and repeat."
+  "name": "Тяга штанги с платформы",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "поясница"
   ],
-  "category": "powerlifting"
+  "secondaryMuscles": [
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "трапеции"
+  ],
+  "instructions": [
+    "Установите стойку для жима со штангой на клиньях. Высота установки клинов должна соответствовать желаемой точке: чуть ниже коленей, чуть выше или в средней части бедра. Примите правильную позицию для становой тяги перед грифом. Ваши ноги должны быть под бёдрами, хват — немного шире плеч, спина прогнутая, а ягодицы отведены назад для включения работы мышц задней поверхности бедра. Из-за большого веса можно использовать смешанный хват, «крючковый» хват или ремни поддержки.",
+    "Смотрите прямо перед собой и выпрямляйте таз и колени одновременно, поднимая штангу вверх и немного назад до полного разгибания рук. Важно отвести плечи назад в конце движения.",
+    "Опустите штангу обратно на клинья и повторите упражнение."
+  ],
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

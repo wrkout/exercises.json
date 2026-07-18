@@ -1,15 +1,21 @@
 {
-  "name": "Seated Biceps",
-  "force": "static",
-  "level": "expert",
-  "mechanic": "isolation",
-  "equipment": "body only",
-  "primaryMuscles": ["biceps"],
-  "secondaryMuscles": ["chest", "shoulders"],
-  "instructions": [
-    "Sit on the floor with your knees bent and your partner standing behind you. Extend your arms straight behind you with your palms facing each other. Your partner will hold your wrists for you. This will be the starting position.",
-    "Attempt to flex your elbows, while your partner prevents any actual movement.",
-    "After 10-20 seconds, relax your arms while your partner gently pulls your wrists up to stretch your biceps. Be sure to let your partner know when the stretch is appropriate to prevent injury or overstretching."
+  "name": "Сгибание рук на бицепс сидя",
+  "force": "статическая",
+  "level": "эксперт",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "бицепс"
   ],
-  "category": "stretching"
+  "secondaryMuscles": [
+    "грудь",
+    "плечи"
+  ],
+  "instructions": [
+    "Сидя на полу, согните колени и попросите партнера встать позади вас. Вытяните руки прямо назад, ладони должны быть обращены друг к другу. Партнер должен удерживать ваши запястья.",
+    "Попытайтесь сгибать локти, при этом партнер препятствует движению в суставах.",
+    "Через 10-20 секунд расслабьтесь и позвольте партнеру аккуратно подтягивать ваши руки вверх для растяжки бицепса. Сообщите партнеру о моменте оптимальной степени натяжения, чтобы избежать травм или чрезмерной нагрузки."
+  ],
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,19 +1,20 @@
 {
-  "name": "Overhead Triceps",
-  "force": "static",
-  "level": "expert",
+  "name": "Трицепс над головой (партнерское упражнение)",
+  "force": "статическая",
+  "level": "эксперт",
   "mechanic": null,
-  "equipment": "body only",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your elbow and wrist. This will be your starting position.",
-    "Attempt to extend the arm straight into the air as your partner prevents you from doing actually doing so.",
-    "After 10-20 seconds, relax the arm and allow your partner to further stretch the tricep by applying gentle pressure to the wrist. Hold for 10-20 seconds, and then switch sides."
+    "Сядьте прямо на пол лицом к партнеру. Поднимите одну руку вверх и согните локоть, стараясь коснуться рукой спины. Партнёр должен удерживать ваш локоть и запястье. Это будет ваша исходная позиция.",
+    "Попытайтесь выпрямить руку в направлении потолка, при этом партнер не позволяет вам полностью это сделать.",
+    "Через 10-20 секунд расслабьте руку и позвольте партнеру дополнительно растянуть трицепс, оказывая легкое давление на запястье. Удерживайте позицию в течение 10-20 секунд, затем поменяйтесь сторонами."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,14 +1,21 @@
 {
-  "name": "Step Mill",
+  "name": "Тренажёр Step Mill",
   "force": null,
-  "level": "intermediate",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "machine",
-  "primaryMuscles": ["quadriceps"],
-  "secondaryMuscles": ["calves", "glutes", "hamstrings"],
-  "instructions": [
-    "To begin, step onto the stepmill and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Use caution so that you don't trip as you climb the stairs. It is recommended that you maintain your grip on the handles so that you don't fall.",
-    "Stepmills offer convenience, cardiovascular benefits, and usually have less impact than running outside while offering a similar rate of calories burned. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "квадрицепс"
   ],
-  "category": "cardio"
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
+  ],
+  "instructions": [
+    "Для начала поднимитесь на тренажер step mill и выберите нужный режим из меню. Вы можете выбрать ручной режим или запустить программу тренировки. Обычно можно ввести свой возраст и вес, чтобы оценить количество сожженных калорий во время упражнения. Будьте осторожны, чтобы не споткнуться при подъеме по ступенькам. Рекомендуется держаться за поручни тренажера, чтобы избежать падения.",
+    "Тренажер step mill удобен в использовании, оказывает положительное влияние на сердечно-сосудистую систему и обычно имеет меньшую нагрузку на суставы, чем бег на улице, при этом сжигает примерно такое же количество калорий. Обычно этот тренажёр намного сложнее других кардиоустройств. Человек весом 150 фунтов (примерно 68 кг) может сожечь более 300 килокалорий за 30 минут, в то время как при ходьбе сжигается около 175 килокалорий."
+  ],
+  "category": "кардио",
+  "aliases": []
 }

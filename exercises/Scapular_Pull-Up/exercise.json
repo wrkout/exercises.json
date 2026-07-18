@@ -1,15 +1,21 @@
 {
-  "name": "Scapular Pull-Up",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Подтягивание со сведением лопаток",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["traps"],
-  "secondaryMuscles": ["lats", "middle back"],
-  "instructions": [
-    "Take a pronated grip on a pull-up bar.",
-    "From a hanging position, raise yourself a few inches without using your arms. Do this by depressing your shoulder girdle in a reverse shrugging motion.",
-    "Pause at the completion of the movement, and then slowly return to the starting position before performing more repetitions."
+  "primaryMuscles": [
+    "трапеции"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "широчайшие мышцы спины",
+    "средняя часть спины"
+  ],
+  "instructions": [
+    "Возьмитесь за перекладину прямым хватом.",
+    "Находясь в висячем положении, поднимитесь на несколько сантиметров вверх, не используя руки. Это достигается путем опускания плечевого пояса (обратное сокращение).",
+    "Задержите положение в верхней точке и медленно вернитесь в исходное состояние перед выполнением повторений."
+  ],
+  "category": "сила",
+  "aliases": []
 }

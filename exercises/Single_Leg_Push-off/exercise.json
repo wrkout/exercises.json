@@ -1,15 +1,21 @@
 {
-  "name": "Single Leg Push-off",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["quadriceps"],
-  "secondaryMuscles": ["calves", "hamstrings"],
-  "instructions": [
-    "Stand on the ground with one foot resting on the box, heel close to the edge.",
-    "Push off with your foot on top of the box, trying to gain as much height as possible by extending through the hip and knee.",
-    "Land with the same foot on top of the box, returning your other foot back to the start position."
+  "name": "Отрывание от пола одной ноги",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "квадрицепс"
   ],
-  "category": "plyometrics"
+  "secondaryMuscles": [
+    "икры",
+    "мышцы задней поверхности бедра"
+  ],
+  "instructions": [
+    "Встаньте на пол, поставив одну ногу на ящик так, чтобы пятка была близко к краю.",
+    "Отводитесь от ящика за счет силы опорной ноги, стараясь максимально высоко подпрыгнуть благодаря разгибанию бедра и колена.",
+    "Приземлитесь той же ногой обратно на верхнюю поверхность ящика. Верните вторую ногу в исходное положение."
+  ],
+  "category": "плиометрика",
+  "aliases": []
 }

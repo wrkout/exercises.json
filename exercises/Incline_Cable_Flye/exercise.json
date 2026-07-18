@@ -1,22 +1,23 @@
 {
-  "name": "Incline Cable Flye",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Тяга верхнего блока к наклонной скамье",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "To get yourself into the starting position, set the pulleys at the floor level (lowest level possible on the machine that is below your torso).",
-    "Place an incline bench (set at 45 degrees) in between the pulleys, select a weight on each one and grab a pulley on each hand.",
-    "With a handle on each hand, lie on the incline bench and bring your hands together at arms length in front of your face. This will be your starting position.",
-    "With a slight bend of your elbows (in order to prevent stress at the biceps tendon), lower your arms out at both sides in a wide arc until you feel a stretch on your chest. Breathe in as you perform this portion of the movement. Tip: Keep in mind that throughout the movement, the arms should remain stationary. The movement should only occur at the shoulder joint.",
-    "Return your arms back to the starting position as you squeeze your chest muscles and exhale. Hold the contracted position for a second. Tip: Make sure to use the same arc of motion used to lower the weights.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Чтобы занять исходное положение, установите блоки тросов в нижнее (самое низкое) возможное положение под вашей грудной клеткой.",
+    "Поместите наклонную скамью (под углом 45 градусов) между блоками. Выберите вес для каждого блока и возьмитесь за ручки каждой рукой.",
+    "Лягте на наклонную скамью, держа по одной рукоятке в каждой руке, и вытяните руки вперед перед собой. Это будет ваше исходное положение.",
+    "Слегка согнув локти (чтобы избежать перенапряжения сухожилия бицепса), опустите руки в стороны широкой дугой до тех пор, пока не почувствуете растяжение в груди. Вдохните во время этого движения. Совет: Помните, что на протяжении всего упражнения ваши руки должны оставаться неподвижными; движение должно происходить только в плечевом суставе.",
+    "Вернитесь к исходному положению, напрягая мышцы груди и выдыхая. Задержитесь в этом положении на секунду. Совет: Убедитесь, что используете ту же траекторию движения, которую использовали для опускания весов.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

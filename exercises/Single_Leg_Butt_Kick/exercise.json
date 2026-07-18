@@ -1,21 +1,22 @@
 {
-  "name": "Single Leg Butt Kick",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Подъем колена к ягодицам (на одной ноге)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "hamstrings"
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Begin by standing on one leg, with the bent knee raised. This will be your start position.",
-    "Using a countermovement jump, take off upward by extending the hip, knee, and ankle of the grounded leg.",
-    "Immediately flex the knee and attempt to touch your butt with the heel of your jumping leg.",
-    "Return the leg to a partially bent position underneath the hips and land. Your opposite leg should stay in relatively the same position throughout the drill."
+    "Начните, стоя на одной ноге с согнутым коленом.",
+    "Выполните прыжок вверх за счет разгибания бедра, коленного и голеностопного сустава опорной ноги.",
+    "Сразу же согните колено в воздухе и попытайтесь касаться пяткой этой же ноги своей ягодицы.",
+    "Верните ногу в частично согнутое положение под тазом и приземлитесь. Ваша другая нога должна оставаться относительно неподвижной на протяжении всего упражнения."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

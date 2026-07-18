@@ -1,16 +1,17 @@
 {
-  "name": "Standing Soleus And Achilles Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка икроножных мышц стоя",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand with your feet hip-distance apart, one foot slightly in front of the other.",
-    "Bend both knees, keeping your back heel on the floor. Switch sides."
+    "Встаньте прямо, ноги на ширине плеч, одна нога немного впереди другой.",
+    "Согните оба колена, при этом пятка задней ноги должна оставаться касаться пола. Повторите упражнение с перемене местами ног."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

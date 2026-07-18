@@ -1,25 +1,28 @@
 {
-  "name": "Log Lift",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["shoulders"],
+  "name": "Подъем бревна (Log Lift)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "плечи"
+  ],
   "secondaryMuscles": [
-    "abdominals",
-    "chest",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "middle back",
-    "quadriceps",
-    "traps",
-    "triceps"
+    "пресс",
+    "грудь",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции",
+    "трицепс"
   ],
   "instructions": [
-    "Begin standing with the log in front of you. Grasp the handles, and begin to clean the log. As you are bent over to start the clean, attempt to get the log as high as possible, pulling it into your chest. Extend through the hips and knees to bring it up to complete the clean.",
-    "Push your head back and look up, creating a shelf on your chest to rest the log. Begin the press by dipping, flexing slightly through the knees and reversing the motion. This push press will generate momentum to start the log moving vertically. Continue by extending through the elbows to press the log above your head. There are no strict rules on form, so use whatever techniques you are most efficient with. As the log is pressed, ensure that you push your head through on each repetition, looking forward.",
-    "Repeat as many times as possible. Attempt to control the descent of the log as it is returned to the ground."
+    "Начните упражнение стоя перед бревном. Возьмитесь за ручки и выполните толчок, поднимая бревно вверх. В начале движения вы наклоняетесь вперед, стараясь поднять бревно как можно выше к груди.",
+    "Отведите голову назад и смотрите прямо, создавая опору на грудной клетке для бревна. Начните жим с небольшого приседания, слегка согнув колени и затем разгибая их. Этот толчковый элемент поможет создать импульс для начала движения вверх. Продолжайте движение, полностью выпрямляя руки в локтях, чтобы поднять бревно над головой. Не существует строгих правил техники выполнения, поэтому используйте те методы, которые наиболее эффективны именно вам. Во время подъема бревна старайтесь каждый раз прогибаться назад и смотреть вперед.",
+    "Повторяйте упражнение как можно большее количество раз. Старайтесь контролировать опускание бревна во время возвращения в исходное положение."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

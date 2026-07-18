@@ -1,23 +1,24 @@
 {
-  "name": "Muscle Snatch",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Рывок с груза (вариация)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "lower back",
-    "quadriceps",
-    "shoulders",
-    "triceps"
+    "ягодицы",
+    "поясница",
+    "квадрицепс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Begin with a loaded barbell held at the mid thigh position with a wide grip. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
-    "Begin the pull by driving through the front of the heels, raising the bar. Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body.",
-    "Continue raising the bar to the overhead position, without rebending the knees."
+    "Начните упражнение со штанги, расположенной на середине бедра. Ширина хвата должна быть широкой. Ноги должны находиться прямо под бёдрами; при необходимости поверните стопы наружу. Опустите таз вниз, сохраняя прямую спину и взгляд направленным вперед. Лопатки должны располагаться чуть впереди от штанги. Это будет ваша исходная позиция.",
+    "Начните движение, активно толкая пол ногами через переднюю часть пятки, поднимая штангу вверх. Перейдите ко второму этапу движения, выпрямляя таз, колени и голеностоп одновременно, максимально быстро перемещая штангу вперед. Штанга должна находиться близко к телу.",
+    "Продолжайте подъем штанги в верхнюю позицию над головой, не сгибая при этом колени повторно."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

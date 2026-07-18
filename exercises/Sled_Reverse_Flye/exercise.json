@@ -1,18 +1,19 @@
 {
-  "name": "Sled Reverse Flye",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Разводка рук с тренажером-санями (обратная)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach dual handles to a sled connected by a rope or chain. Load the sled to a light weight.",
-    "Face the sled, backing up until there is some tension in the line. Take both handles at arms length at about waist level. Bend the knees slightly and keep your chest and head up. This will be your starting position.",
-    "Without flexing the elbow, pull the handles upward and apart, performing a reverse fly with some external rotation. Your palms should be facing forward as you do this.",
-    "Return to the starting position, taking a couple steps back to take the slack out of the line."
+    "Прикрепите две ручки к саням, соединенным веревкой или цепью. Загрузите сани небольшим весом.",
+    "Встаньте лицом к саням и отходите назад до тех пор, пока не появится натяжение в тросе/цепи. Возьмите обе ручки на ширине плеч примерно на уровне талии. Слегка согните колени и держите спину прямой, голову поднятой. Это будет ваше исходное положение.",
+    "Не сгибая локоть, поднимите ручки вверх и в стороны одновременно, выполняя обратную разводку рук с небольшим наружным вращением плеч. Ваши ладони должны быть направлены вперед во время движения.",
+    "Вернитесь в исходную позицию, сделав несколько шагов назад, чтобы убрать натяжение из троса/цепи."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

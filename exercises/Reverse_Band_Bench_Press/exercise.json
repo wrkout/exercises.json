@@ -1,24 +1,25 @@
 {
-  "name": "Reverse Band Bench Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги узким хватом с резинками на скамье",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "forearms",
-    "lats",
-    "middle back",
-    "shoulders"
+    "грудь",
+    "предплечья",
+    "широчайшие мышцы спины",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Position a bench inside a power rack, with the bar set to the correct height. Begin by anchoring bands either to band pegs or to the top of the rack. Ensure that you will be position properly under the bands. Attach the other end to the barbell.",
-    "Lie on the bench, tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.",
-    "Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
-    "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+    "Установите скамью внутри силового тренажера, а перекладину – на нужную высоту. Закрепите резинки либо к специальным креплениям для лент, либо сверху рамы. Убедитесь, что вы правильно расположены под резинками. Прикрепите другой конец резинки к штанге.",
+    "Лягте на скамью, поставьте ноги вниз и слегка прогните спину. Оторвите плечи от скамьи (не полностью) и сведите лопатки вместе. Используйте стопы для того чтобы плотнее прижать трапеции к скамейке. Сохраняйте это напряженное положение тела на протяжении всего упражнения. Независимо от ширины хвата, он должен захватывать кольцо штанги.",
+    "Выньте штангу из стойки, не разводя плечи. Сжимайте перекладину и старайтесь «разорвать» ее руками. Опустите штангу на нижнюю часть грудной клетки или верх живота. В течение всего движения линия между запястьем, локтем и штангой должна оставаться прямой.",
+    "Сделайте паузу в момент касания штанги торсом, а затем резко выжмите перекладину вверх с максимальной силой. Локти должны быть прижаты к телу до полного разведения рук."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

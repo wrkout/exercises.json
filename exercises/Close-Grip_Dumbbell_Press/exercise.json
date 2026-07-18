@@ -1,22 +1,23 @@
 {
-  "name": "Close-Grip Dumbbell Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим штанты узким хватом лежа на скамье",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Place a dumbbell standing up on a flat bench.",
-    "Ensuring that the dumbbell stays securely placed at the top of the bench, lie perpendicular to the bench with only your shoulders lying on the surface. Hips should be below the bench and your legs bent with your feet firmly on the floor.",
-    "Grasp the dumbbell with both hands and hold it straight over your chest at arm's length. Both palms should be pressing against the underside of the sides of the dumbbell. This will be your starting position.",
-    "Initiate the movement by lowering the dumbbell to your chest.",
-    "Return to the starting position by extending the elbows."
+    "Поставьте одну гантель вертикально на плоскую скамью.",
+    "Убедитесь, что гантель надежно стоит наверху скамейки. Лягте перпендикулярно к скамье так, чтобы только плечи касались поверхности. Бедра должны быть ниже уровня скамьи, а ноги согнуты в коленях и твердо стоят на полу.",
+    "Возьмитесь за гантель обеими руками и поднимите ее прямо над грудью, выпрямив руки. Ладони при этом должны плотно касаться боковых сторон гантели. Это будет ваше исходное положение.",
+    "Начните движение, опуская гантель к области груди.",
+    "Вернитесь в исходное положение, полностью разогнув локти."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

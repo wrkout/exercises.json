@@ -1,23 +1,24 @@
 {
-  "name": "Dumbbell Incline Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Тяга гантелей в наклоне",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "forearms",
-    "lats",
-    "shoulders"
+    "бицепс",
+    "предплечья",
+    "широчайшие мышцы спины",
+    "плечи"
   ],
   "instructions": [
-    "Using a neutral grip, lean into an incline bench.",
-    "Take a dumbbell in each hand with a neutral grip, beginning with the arms straight. This will be your starting position.",
-    "Retract the shoulder blades and flex the elbows to row the dumbbells to your side.",
-    "Pause at the top of the motion, and then return to the starting position."
+    "Наклонитесь вперед и обопритесь на скамью с регулируемым углом.",
+    "Возьмите по однойгантели в каждую руку, держа их нейтральным хватом (ладони обращены друг к другу), выпрямив руки. Это будет ваше исходное положение.",
+    "Сожмите лопатки и согните локти, подтягивая гантели к боку.",
+    "Задержитесь на верхней точке движения, а затем медленно вернитесь в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

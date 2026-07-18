@@ -1,17 +1,18 @@
 {
-  "name": "Upper Back Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка верхней части спины",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "instructions": [
-    "Clasp fingers together with your thumbs pointing down, round your shoulders as you reach your hands forward."
+    "Соедините пальцы рук вместе большим пальцами вниз. Сведите плечи и вытяните руки вперед."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

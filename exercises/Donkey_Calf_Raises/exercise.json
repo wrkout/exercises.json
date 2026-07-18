@@ -1,17 +1,20 @@
 {
-  "name": "Donkey Calf Raises",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "other",
-  "primaryMuscles": ["calves"],
+  "name": "Подъемы на носки «Ослиная поза»",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "For this exercise you will need access to a donkey calf raise machine. Start by positioning your lower back and hips under the padded lever provided. The tailbone area should be the one making contact with the pad.",
-    "Place both of your arms on the side handles and place the balls of your feet on the calf block with the heels extending off. Align the toes forward, inward or outward, depending on the area you wish to target, and straighten the knees without locking them. This will be your starting position.",
-    "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending at any time. Hold the contracted position by a second before you start to go back down.",
-    "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
-    "Repeat for the recommended amount of repetitions."
+    "Для выполнения этого упражнения вам потребуется тренажер для подъемов на носки в ослиной позе. Начните с того, что расположите поясницу и бедра под мягким рычагом. Область копчика должна соприкасаться с подушкой.",
+    "Поставьте обе руки на боковые ручки, а переднюю часть стоп – на платформу для подъема голеней так, чтобы пятки выступали за ее край. Расположите пальцы вперед, внутрь или наружу в зависимости от того, какую область мышц вы хотите проработать, и разогните колени, не блокируя их. Это будет ваша исходная позиция.",
+    "Поднимитесь на носки во время выдоха, максимально напрягая голени и сгибая стопы. Убедитесь, что колено остается неподвижным в течение всего упражнения; избегайте любого изгибания ноги. Задержите это положение на секунду перед тем как начать опускаться.",
+    "Медленно вернитесь в исходное положение во время вдоха, опуская пятки и сгибая стопы до растяжения мышц голени.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

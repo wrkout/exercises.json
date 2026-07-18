@@ -1,25 +1,26 @@
 {
-  "name": "Lateral Bound",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Боковой прыжок",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "quadriceps"
+    "отводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс"
   ],
   "instructions": [
-    "Assume a half squat position facing 90 degrees from your direction of travel. This will be your starting position.",
-    "Allow your lead leg to do a countermovement inward as you shift your weight to the outside leg.",
-    "Immediately push off and extend, attempting to bound to the side as far as possible.",
-    "Upon landing, immediately push off in the opposite direction, returning to your original start position.",
-    "Continue back and forth for several repetitions."
+    "Примите положение полуприседа лицом в направлении, перпендикулярном вашему маршруту. Это будет ваша исходная позиция.",
+    "Позвольте вашей опорной ноге совершить обратное движение внутрь по мере переноса веса на внешнюю ногу.",
+    "Немедленно оттолкнитесь и выпрямите ноги, стараясь максимально далеко прыгнуть в сторону.",
+    "При приземлении немедленно оттолкнитесь в противоположном направлении, возвращаясь к исходной позиции.",
+    "Продолжайте чередовать движения на протяжении нескольких повторений."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

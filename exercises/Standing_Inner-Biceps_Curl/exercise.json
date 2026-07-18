@@ -1,21 +1,22 @@
 {
-  "name": "Standing Inner-Biceps Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем на бицепс стоя, ладони внутрь",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand up with a dumbbell in each hand being held at arms length. The elbows should be close to the torso. Your legs should be at about shoulder's width apart from each other.",
-    "Rotate the palms of the hands so that they are facing inward in a neutral position. This will be your starting position.",
-    "While holding the upper arms stationary, curl the weights out while contracting the biceps as you breathe out. Your wrist should turn so that when the weights are fully elevated you have supinated grip (palms facing up).",
-    "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: Keep the forearms aligned with your outer deltoids.",
-    "Hold the contracted position for a second as you squeeze the biceps.",
-    "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate the wrists as you lower the weight in order to switch back to a neutral grip.",
-    "Repeat for the recommended amount of repetitions."
+    "Встаньте прямо, держа в каждой руке по гантели. Руки должны быть выпрямлены и прижаты к корпусу. Ноги расставьте примерно на ширине плеч.",
+    "Поверните кисти рук так, чтобы они были обращены внутрь (в нейтральное положение). Это будет ваше исходное положение.",
+    "Сохраняя верхнюю часть руки неподвижной, поднимайте гантели вверх, напрягая мышцы бицепса при выдохе. При этом запястья должны повернуться таким образом, что в верхней точке движения ладони будут обращены кверху (в супинированном положении).",
+    "В движении должна участвовать только нижняя часть предплечья. Продолжайте движение до тех пор, пока бицепсы не сократятся максимально и гантели не окажутся на уровне плеча. Совет: Следите за тем, чтобы передние части предплечий оставались в одной плоскости с наружными краями дельтовидных мышц.",
+    "Задержитесь в этом положении на секунду, чувствуя напряжение бицепсов.",
+    "Медленно опустите гантели обратно в исходное положение при вдохе. Не забывайте поворачивать запястья во время возвращения веса вниз, чтобы вернуться к нейтральному положению кистей рук.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

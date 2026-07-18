@@ -1,22 +1,23 @@
 {
-  "name": "Linear Depth Jump",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Прыжок с разбегом между платформами",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "You will need two boxes or benches spaced a few feet away from each other. Begin by standing on one box facing towards the other platform.",
-    "To initiate the movement, gently drop down to the ground between your platforms, allowing the knees and hips to flex.",
-    "Reverse the motion by exploding, extending through the hips, knees, and ankles to jump onto the other platform.",
-    "Land softly, asborbing the impact through the legs."
+    "Вам понадобятся две платформы (ящики или скамейки), расположенные на небольшом расстоянии друг от друга. Начните, стоя на одной из платформ лицом к другой.",
+    "Чтобы начать движение, плавно опуститесь вниз между платформами, согнув колени и бедра.",
+    "Выполните обратное действие: резко выпрямитесь за счет силы бёдер, коленей и голеностопа, чтобы прыгнуть на другую платформу.",
+    "Мягко приземлитесь, амортизируйте удар ногами."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

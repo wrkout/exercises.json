@@ -1,20 +1,21 @@
 {
-  "name": "Dumbbell Seated One-Leg Calf Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъём на носки сидя с гантелью (на одной ноге)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Place a block on the floor about 12 inches from a flat bench.",
-    "Sit on a flat bench and place a dumbbell on your upper left thigh about 3 inches above your knee.",
-    "Now place the ball of your left foot on the block. This will be your starting position.",
-    "Raise your toes up as high as possible as you exhale and you contract your calf muscle. Hold the contraction for a second.",
-    "Slowly return to the starting position, stretching as far down as possible.",
-    "Repeat for your prescribed number of repetitions and then repeat with the right leg."
+    "Поставьте небольшой брусок или платформу рядом с плоской скамьей, примерно в 30 сантиметрах от нее.",
+    "Сядьте на скамью и положите гантелю сверху левого бедра, чуть выше колена.",
+    "Теперь поставьте носком левой ноги на этот брусок. Это будет ваша исходная позиция.",
+    "Поднимите пальцы ног как можно выше при выдохе, напрягая мышцу голени. Задержитесь в этом положении на секунду.",
+    "Медленно вернитесь в начальное положение, максимально растягивая икроножную мышцу.",
+    "Повторите упражнение нужное количество раз, а затем повторите с правой ногой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

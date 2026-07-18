@@ -1,22 +1,23 @@
 {
-  "name": "Side Laterals to Front Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Разведение гантелей в стороны с переходом во фронтальные подъемы",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "instructions": [
-    "In a standing position, hold a pair of dumbbells at your side. This will be your starting position.",
-    "Keeping your elbows slightly bent, raise the weights directly in front of you to shoulder height, avoiding any swinging or cheating.",
-    "At the top of the exercise move the weights out in front of you, keeping your arms extended.",
-    "Lower the weights with a controlled motion.",
-    "On the next repetition, raise the weights in front of you to shoulder height before moving the weights laterally to your sides.",
-    "Lower the weights to the starting position."
+    "Встаньте прямо, держа по одной штанге (или гантели) вдоль тела. Это исходное положение.",
+    "Держа локти слегка согнутыми, поднимите вес непосредственно перед собой до уровня плеч, избегая резких движений и рывков.",
+    "Достигнув верхней точки движения, выведите руки вперед, удерживая их прямыми.",
+    "Медленно опустите вес вниз контролируемым образом.",
+    "На следующем повторении сначала выполните фронтальный подъем веса до уровня плеч, а затем разводите его в стороны.",
+    "Опустите вес обратно в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

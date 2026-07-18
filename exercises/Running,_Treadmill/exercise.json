@@ -1,20 +1,21 @@
 {
-  "name": "Running, Treadmill",
+  "name": "Бег на тренажере",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "machine",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
-    "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than running outside. A 150 lb person will burn over 450 calories running 8 miles per hour for 30 minutes. Maintain proper posture as you run, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+    "Для начала поднимитесь на беговую дорожку (тренажер) и выберите нужный режим из меню. Большинство беговых дорожек имеют ручной режим, либо можно выбрать программу тренировки. Обычно можно ввести свой возраст и вес для приблизительной оценки количества сожженных калорий во время упражнения. Уровень наклона регулируется для изменения интенсивности нагрузки.",
+    "Беговые дорожки (тренажеры) обеспечивают удобство, пользуются преимуществами кардиотренировок и обычно оказывают меньшую нагрузку на суставы по сравнению с бегом вне помещения. Человек весом 150 фунтов может потратить более 450 калорий за 30 минут при скорости 8 миль в час (примерно 12,9 км/ч). Соблюдайте правильную осанку во время бега и держитесь за поручни только тогда, когда это необходимо, например, для спуска или контроля пульса."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

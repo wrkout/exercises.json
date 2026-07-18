@@ -1,21 +1,22 @@
 {
-  "name": "Recumbent Bike",
+  "name": "Велотренажер с упором на спину",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "machine",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, seat yourself on the bike and adjust the seat to your height.",
-    "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
-    "Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running."
+    "Для начала сядьте на велотренажер и отрегулируйте высоту сиденья под свой рост.",
+    "Выберите нужный режим из меню. Возможно, вам потребуется начать крутить педали для включения тренажера. Вы можете использовать ручной режим или выбрать программу тренировки. Обычно можно ввести возраст и вес для приблизительной оценки количества сожженных калорий во время упражнения. Уровень сопротивления может быть отрегулирован в течение всей тренировки. Ручки используются для контроля частоты сердечных сокращений, что помогает поддерживать оптимальную интенсивность.",
+    "Велотренажер с упором на спину обеспечивает удобство и пользу для сердечно-сосудистой системы, а также оказывает меньшую нагрузку по сравнению с другими видами активности. Человек весом 68 кг может сожчь около 104 калорий за 30 минут умеренной езды, в то время как бег при этом позволит потратить от 205 до более чем 450 калорий."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

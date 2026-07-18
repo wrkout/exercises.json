@@ -1,19 +1,20 @@
 {
-  "name": "Oblique Crunches - On The Floor",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Наклоны корпуса на полу",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
-    "Place your left hand behind your head.",
-    "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
-    "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
-    "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
+    "Начните, лежа справа. Согните ноги в коленях и положите одну поверх другой.",
+    "Положите левую руку за голову.",
+    "Примите исходное положение и начинайте поднимать левый локоть вверх, как при обычном скручивании, но основную нагрузку перенесите на боковые мышцы живота (мышцы-разгибатели).",
+    "Поднимитесь максимально высоко, удержите напряжение в верхней точке одну секунду, затем медленно опуститесь обратно в исходное положение.",
+    "Помните: делайте вдох во время фазы расслабления (опускания) и выдох – при подъеме."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

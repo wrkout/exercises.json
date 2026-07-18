@@ -1,14 +1,17 @@
 {
-  "name": "Posterior Tibialis Stretch",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Растяжка заднего большеберцового мышца",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
-  "primaryMuscles": ["calves"],
+  "equipment": "другое",
+  "primaryMuscles": [
+    "икры"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "In a seated position, loop a belt, rope, or band around one foot. This will be your starting position.",
-    "With the leg extended and the heel off of the ground, pull on the belt so that the foot is everted, with the outside of the foot being pulled towards you. Hold for 10-20 seconds, and then switch sides."
+    "Сидя на полу или стуле, оберните ремень, веревку или эластичную ленту вокруг одной стопы. Это будет ваша исходная позиция.",
+    "Вытянув ногу и оторвав пятку от пола, потяните за ремешок так, чтобы стопа была развернута наружу (большая часть поверхности стопы направлена к вам). Задержитесь в этом положении на 10-20 секунд, затем перейдите на другую сторону."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

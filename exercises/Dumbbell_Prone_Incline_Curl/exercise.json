@@ -1,20 +1,21 @@
 {
-  "name": "Dumbbell Prone Incline Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей лежа на скамье с наклоном",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Grab a dumbbell on each hand and lie face down on an incline bench with your shoulders near top of the incline. Your knees can rest on the seat or your legs can be straddled to the sides (my preferred way).",
-    "Let your arms extend and hang naturally in front of you so that they are perpendicular to the floor.",
-    "Now keep your elbows in by your side and face the palms forward. This will be your starting position.",
-    "Raise the dumbbells by contracting the biceps until your arms are fully flexed. Exhale as you perform this portion of the movement and ensure that only the forearms move. The upper arms should remain stationary at all times.",
-    "Lower the dumbbells until your arms are fully extended.",
-    "Repeat for the recommended amount of times."
+    "Возьмите по одной гантели в каждую руку и лягте лицом вниз на скамью, установленную под углом. Ваши плечи должны быть расположены ближе к верхней части скамьи. Колени могут опираться о сиденье или ноги можно расставить в стороны (предпочтительный для меня вариант).",
+    "Опустите руки вдоль тела так, чтобы они были перпендикулярны полу.",
+    "Сохраняя локти прижатыми к телу и ладони обращенными вперед, это будет ваша исходная позиция.",
+    "Поднимите гантели за счет сокращения бицепсов до полного сгибания рук. Выдыхайте во время этого движения и следите за тем, чтобы двигались только предплечья; верхняя часть руки должна оставаться неподвижной на протяжении всего упражнения.",
+    "Медленно опустите гантели вниз, полностью выпрямляя руки.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

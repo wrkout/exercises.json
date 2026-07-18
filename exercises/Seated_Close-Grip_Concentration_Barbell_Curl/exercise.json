@@ -1,19 +1,20 @@
 {
-  "name": "Seated Close-Grip Concentration Barbell Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Стойка на скамье для подъемов штанги узким хватом с концентрацией",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit down on a flat bench with a barbell or E-Z Bar in front of you in between your legs. Your legs should be spread with the knees bent and the feet on the floor.",
-    "Use your arms to pick the barbell up and place the back of your upper arms on top of your inner thighs (around three and a half inches away from the front of the knee). A supinated grip closer than shoulder width is needed to perform this exercise. Tip: Your arm should be extended at arms length and the barbell should be above the floor. This will be your starting position.",
-    "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps.",
-    "Slowly begin to bring the barbell back to starting position as your breathe in. Tip: Avoid swinging motions at any time.",
-    "Repeat for the recommended amount of repetitions."
+    "Встаньте спиной к плоской скамейке и поместите штангу между ног. Ноги должны быть слегка расставлены, колени согнуты, стопы твердо стоят на полу.",
+    "Поднимите штангу руками так, чтобы задняя часть верхней части рук оказалась прижатой к внутренней поверхности бедер (примерно в семи сантиметрах от передней стороны колена). Для выполнения этого упражнения необходим хват немного уже ширины плеч. Совет: Ваши руки должны быть выпрямлены, а штанга находится над полом. Это будет ваше исходное положение.",
+    "Удерживая верхнюю часть рук неподвижной, поднимите вес вперед, напрягая бицепс на время выдоха. В движении должна участвовать только передняя сторона предплечья. Продолжайте движение до тех пор, пока ваш бицепс не достигнет максимального сокращения и штанга окажется примерно на уровне плеча. Задержитесь в этом положении на секунду, максимально напрягая мышцы.",
+    "Медленно опустите штангу обратно в исходное положение во время вдоха. Совет: Избегайте любых рывков при выполнении упражнения.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

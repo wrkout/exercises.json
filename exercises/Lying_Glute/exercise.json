@@ -1,20 +1,21 @@
 {
-  "name": "Lying Glute",
-  "force": "static",
-  "level": "expert",
+  "name": "Жим ягодиц лежа, с партнером",
+  "force": "статическая",
+  "level": "эксперт",
   "mechanic": null,
-  "equipment": "body only",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "abductors"
+    "отводящие мышцы"
   ],
   "instructions": [
-    "Lie on your back with your partner kneeling beside you.",
-    "Flex the hip of one leg, raising it off of the floor. Rotate the leg so the foot is over the opposite hip, the lower leg perpendicular to your body. Your partner should hold the knee and ankle in place. This will be your starting position.",
-    "Attempt to push your leg towards your partner, who should be preventing any actual movement of the leg.",
-    "After 10-20 seconds, completely relax as your partner gently pushes the ankle and knee towards your chest. Be sure to inform your helper when the stretch is adequate to prevent injury or overstretching."
+    "Лягте на спину, а ваш партнер встаньте на колени рядом.",
+    "Согните бедро одной ноги и поднимите ее от пола. Поверните ногу так, чтобы стопа находилась над противоположным бедром, при этом нижняя часть ноги должна быть перпендикулярна телу. Ваш партнер должен удерживать колено и лодыжку на месте. Это будет ваша исходная позиция.",
+    "Попытайтесь поднять ногу к партнеру, который должен препятствовать движению вашей ноги.",
+    "Через 10-20 секунд полностью расслабьтесь, а ваш партнер аккуратно надавливает пальцами и коленом в направлении груди. Обязательно сообщите помощнику о том, когда растяжка станет достаточной, чтобы избежать травм или чрезмерного растяжения."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

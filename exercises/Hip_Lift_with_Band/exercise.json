@@ -1,21 +1,22 @@
 {
-  "name": "Hip Lift with Band",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
+  "name": "Подъем таза с резинкой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "calves",
-    "hamstrings"
+    "икры",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "After choosing a suitable band, lay down in the middle of the rack, after securing the band on either side of you. If your rack doesn't have pegs, the band can be secured using heavy dumbbells or similar objects, just ensure they won't move.",
-    "Adjust your position so that the band is directly over your hips. Bend your knees and place your feet flat on the floor. Your hands can be on the floor or holding the band in position.",
-    "Keeping your shoulders on the ground, drive through your heels to raise your hips, pushing into the band as high as you can.",
-    "Pause at the top of the motion, and return to the starting position."
+    "Выберите подходящую резинку и лягте в середину стойки так, чтобы концы резинки были закреплены по обе стороны от вас. Если у вашей стойки нет специальных креплений для резинок, их можно закрепить при помощи тяжелых гантелей или других неподвижных предметов.",
+    "Отрегулируйте положение тела таким образом, чтобы резиновая лента располагалась непосредственно над бедрами. Согните колени и поставьте стопы на пол. Ваши руки могут быть расположены на полу либо удерживать резинку в нужном положении.",
+    "Сохраняя плечи прижатыми к полу, оттолкнитесь пятками вверх, поднимая таз как можно выше, одновременно напрягая мышцы ягодиц и создавая сопротивление резинке.",
+    "Задержитесь в верхней точке движения на мгновение, затем медленно вернитесь в исходное положение."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

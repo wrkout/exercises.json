@@ -1,21 +1,22 @@
 {
-  "name": "Reverse Plate Curls",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Обратные сгибания рук со шнуром",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Start by standing straight with a weighted plate held by both hands and arms fully extended. Use a pronated grip (palms facing down) and make sure your fingers grab the rough side of the plate while your thumb grabs the smooth side. Note: For the best results, grab the weighted plate at an 11:00 and 1:00 o'clock position.",
-    "Your feet should be shoulder width apart from each other and the weighted plate should be near the groin area. This is the starting position.",
-    "Slowly lift the plate up while keeping the elbows in and the upper arms stationary until your biceps and forearms touch while exhaling. The plate should be evenly aligned with your torso at this point.",
-    "Feel the contraction for a second and begin to lower the weight back down to the starting position while inhaling",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, стоя прямо, удерживая в руках утяжеленный диск обеими руками и полностью выпрямив руки. Используйте пронацию (ладони обращены вниз) и убедитесь, что ваши пальцы захватывают шероховатую сторону диска, а большой палец — гладкую сторону. Обратите внимание: для достижения наилучших результатов удерживайте утяжеленный диск в положении 11 часов и 1 час.",
+    "Ваши ноги должны быть расположены на ширине плеч друг от друга, а утяжешенный диск должен находиться возле области таза. Это исходное положение.",
+    "Медленно поднимите диск вверх, держа локти близко к телу и удерживая верхнюю часть рук неподвижной, пока ваши бицепсы и предплечья не соприкасаются при выдохе. В этот момент диск должен быть ровно по центру вашего туловища.",
+    "Почувствуйте сокращение мышц на секунду, затем медленно опустите вес обратно в исходное положение во время вдыхания.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

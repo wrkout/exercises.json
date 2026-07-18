@@ -1,14 +1,17 @@
 {
-  "name": "One Arm Against Wall",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Упражнение \"Опора одной рукой о стену\"",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
-  "primaryMuscles": ["lats"],
+  "primaryMuscles": [
+    "широчайшие мышцы спины"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "From a standing position, place a bent arm against a wall or doorway.",
-    "Slowly lean toward your arm until you feel a stretch in your lats."
+    "Встаньте прямо, затем поставьте согнутую руку на стену или в дверной проем.",
+    "Медленно наклоняйтесь к руке до тех пор, пока не почувствуете растяжение широчайших мышц спины."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

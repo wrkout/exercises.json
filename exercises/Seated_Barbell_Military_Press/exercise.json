@@ -1,21 +1,22 @@
 {
-  "name": "Seated Barbell Military Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги стоя, сидя",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Sit on a Military Press Bench with a bar behind your head and either have a spotter give you the bar (better on the rotator cuff this way) or pick it up yourself carefully with a pronated grip (palms facing forward). Tip: Your grip should be wider than shoulder width and it should create a 90-degree angle between the forearm and the upper arm as the barbell goes down.",
-    "Once you pick up the barbell with the correct grip length, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
-    "Lower the bar down to the collarbone slowly as you inhale.",
-    "Lift the bar back up to the starting position as you exhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на скамью для жима Арнольда со штангой за спиной. Либо попросите страхующего подать вам штангу (это безопаснее и лучше для ротаторных манжет плеча), либо аккуратно поднимите ее сами, используя прямой хват (ладони обращены вперед). Совет: ширина хвата должна быть больше ширины ваших плеч, чтобы при опускании штанги между предплечьем и верхней частью руки образовался угол в 90 градусов.",
+    "После того как вы правильно взяли штангу нужной шириной хвата, поднимите ее вверх над головой, полностью разогнув руки. Задержитесь примерно на уровне плеч, немного вперед от головы – это ваша исходная позиция.",
+    "Медленно опустите штангу вниз к области ключиц во время вдоха.",
+    "Поднимите штангу обратно в исходное положение во время выдоха.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

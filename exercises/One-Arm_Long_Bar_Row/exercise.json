@@ -1,22 +1,23 @@
 {
-  "name": "One-Arm Long Bar Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга длинной штанги одной рукой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Position a bar into a landmine or in a corner to keep it from moving. Load an appropriate weight onto your end.",
-    "Stand next to the bar, and take a grip with one hand close to the collar. Using your hips and legs, rise to a standing position.",
-    "Assume a bent-knee stance with your hips back and your chest up. Your arm should be extended. This will be your starting position.",
-    "Pull the weight to your side by retracting the shoulder and flexing the elbow. Do not jerk the weight or cheat during the movement.",
-    "After a brief pause, return to the starting position."
+    "Установите штангу в углу или используйте специальную конструкцию (landmine), чтобы она не двигалась. Нагрузите один конец штанги подходящим весом.",
+    "Встаньте рядом со штангой и возьмитесь за нее одной рукой, расположив хват близко к концу.",
+    "Используя силу бедер и ног, поднимитесь в вертикальное положение.",
+    "Примите позицию с немного согнутыми коленями, отводите таз назад и выпрямьте спину. Ваша рука должна быть прямая – это ваша исходная точка.",
+    "Подтяните вес к себе за счет сведения лопаток и работы предплечья. Избегайте резких движений или обмана."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

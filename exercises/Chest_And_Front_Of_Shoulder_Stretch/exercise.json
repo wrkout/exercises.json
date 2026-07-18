@@ -1,19 +1,20 @@
 {
-  "name": "Chest And Front Of Shoulder Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Растяжка грудных мышц и передней части плеч",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "Start off by standing with your legs together, holding a bodybar or a broomstick.",
-    "Take a slightly wider than shoulder width grip on the pole and hold it in front of you with your palms facing down.",
-    "Carefully lift the pole up and behind your head."
+    "Начните, стоя прямо с сомкнутыми ногами, держа в руках штангу или палку для подметания.",
+    "Возьмитесь за перекладину чуть шире ширины плеч, ладони направлены вниз, и удерживайте ее перед собой.",
+    "Осторожно поднимайте перекладину вверх и назад."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

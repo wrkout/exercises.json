@@ -1,19 +1,20 @@
 {
-  "name": "Clean Shrug",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Подъем штанги на плечи с рывком и сокращением",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "shoulders"
+    "предплечья",
+    "плечи"
   ],
   "instructions": [
-    "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
-    "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a clean, avoid overloading to the point that the execution slows down."
+    "Начните движение хватом шириной в плечах: либо прямым двуручным, либо обратным (подсечкой). Штанга должна находиться примерно посередине бедра. Ваша спина должна быть прямой, слегка наклоненная вперед.",
+    "Поднимите плечи к ушам. Хотя для этого упражнения обычно можно использовать больший вес, чем при простом подъеме на плечи, не перегружайте себя настолько, чтобы это замедлило технику выполнения."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

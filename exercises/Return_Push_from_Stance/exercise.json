@@ -1,22 +1,23 @@
 {
-  "name": "Return Push from Stance",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Отдача мяча из стойки",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest",
-    "triceps"
+    "грудь",
+    "трицепс"
   ],
   "instructions": [
-    "You will need a partner for this drill.",
-    "Begin in an athletic 2 or 3 point stance.",
-    "At the signal, move into a position to receive the pass from your partner.",
-    "Catch the medicine ball with both hands and immediately throw it back to your partner.",
-    "You can modify this drill by running different routes."
+    "Для выполнения этого упражнения потребуется партнер.",
+    "Начните в атлетической позиции, стоя на двух или трех ногах.",
+    "По сигналу перейдите в позицию для приема передачи от партнера.",
+    "Возьмите медицинский мяч обеими руками и сразу же передайте его обратно партнеру.",
+    "Вы можете изменить это упражнение, выполняя различные траектории движения."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

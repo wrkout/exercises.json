@@ -1,20 +1,21 @@
 {
-  "name": "Split Squats",
-  "force": "push",
-  "level": "intermediate",
+  "name": "Выпады с прыжком",
+  "force": "сжатие",
+  "level": "средний уровень",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "quadriceps"
+    "икры",
+    "ягодицы",
+    "квадрицепс"
   ],
   "instructions": [
-    "Being in a standing position. Jump into a split leg position, with one leg forward and one leg back, flexing the knees and lowering your hips slightly as you do so.",
-    "As you descend, immediately reverse direction, standing back up and jumping, reversing the position of your legs. Repeat 5-10 times on each leg."
+    "Исходное положение: стоя прямо. Выполните прыжок и приземлитесь в выпаде, когда одна нога находится перед другой, а другая - позади вас. При этом согните колени и немного опустите бедра.",
+    "Во время движения вниз немедленно измените направление, подпрыгнув вверх и вернувшись в исходное положение, поменяв расположение ног. Повторите 5-10 раз для каждой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

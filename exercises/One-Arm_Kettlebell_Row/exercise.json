@@ -1,18 +1,19 @@
 {
-  "name": "One-Arm Kettlebell Row",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Тяга гирей одной рукой",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Place a kettlebell in front of your feet. Bend your knees slightly and then push your butt out as much as possible as you bend over to get in the starting position. Grab the kettlebell and pull it to your stomach, retracting your shoulder blade and flexing the elbow. Keep your back straight. Lower and repeat."
+    "Поставьте гирю перед собой на пол. Слегка согните колени и отведите таз назад, наклоняясь вперед для принятия исходного положения. Возьмитесь за рукоятку гири и подтяните ее к животу, сводя лопатки вместе и сгибая руку в локтевом суставе. Держите спину прямой. Опустите гирю вниз и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,27 +1,28 @@
 {
-  "name": "Pallof Press With Rotation",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Жим с поворотом (Pallof Press With Rotation)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders",
-    "triceps"
+    "грудь",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Connect a standard handle to a tower, and position the cable to shoulder height.",
-    "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Align outstretched arm with cable.",
-    "With your feet positioned hip-width apart, pull the cable into your chest and grab the handle with your other hand. Both hands should be on the handle at this time.",
-    "Facing forward, press the cable away from your chest. You core should be tight and engaged.",
-    "Keeping your hips straight, twist your torso away from the pulley until you get a full quarter rotation.",
-    "Maintain your rigid stance and straight arms. Return to the neutral position in a slow and controlled manner. Your arms should be extended in front of you.",
-    "With the side tension still engaging your core, bring your hands to your chest and immediately press outward to a fully extended position. This constitutes one rep.",
-    "Repeat to failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+    "Подсоедините стандартную рукоятку к тренажеру и расположите трос на уровне плеч.",
+    "Повернитесь боком к тросу, возьмите рукоятку одной рукой и отойдите от тренажера. Вы должны находиться примерно в длину руки от блока с грузом, чтобы ощущать сопротивление тяги. Расположите вытянутую руку вдоль траектории движения кабеля.",
+    "Расставив ноги на ширину бедер, подтяните трос к себе и возьмите рукоятку другой рукой. В этот момент обе ваши руки должны находиться на рукоятке.",
+    "Повернувшись лицом вперед, отведите рукоятку подальше от груди. Ваше ядро должно быть напряжено и задействовано.",
+    "Сохраняя прямые бедра, поверните корпус в сторону от блока до полного поворота примерно на четверть оборота.",
+    "Поддерживайте устойчивое положение тела и выпрямленные руки. Вернитесь в исходное нейтральное положение медленно и контролируемо. Ваши руки должны быть полностью вытянуты перед вами.",
+    "Сохраняя напряжение, задействующее мышцы кора, верните обе руки к груди и сразу же отведите их обратно на полную длину (в прямом положении). Это считается одним повторением.",
+    "Повторяйте до отказа.",
+    "Затем перейдите на другую сторону и выполните ту же последовательность движений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

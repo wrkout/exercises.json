@@ -1,18 +1,21 @@
 {
-  "name": "Cable Wrist Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["forearms"],
+  "name": "Сгибание запястья на блоке",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "предплечья"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by placing a flat bench in front of a low pulley cable that has a straight bar attachment.",
-    "Use your arms to grab the cable bar with a narrow to shoulder width supinated grip (palms up) and bring them up so that your forearms are resting against the top of your thighs. Your wrists should be hanging just beyond your knees.",
-    "Start out by curling your wrist upwards and exhaling. Keep the contraction for a second.",
-    "Slowly lower your wrists back down to the starting position while inhaling.",
-    "Your forearms should be stationary as your wrist is the only movement needed to perform this exercise.",
-    "Repeat for the recommended amount of repetitions."
+    "Установите скамью перед нижним блоком с прямым грифом (навесным тросом).",
+    "Возьмитесь за гриф узким хватом, ладони вверх (пронированным), и поднимитесь так, чтобы предплечья опирались на верхнюю часть бедер. Ваши запястья должны быть расположены чуть ниже коленей.",
+    "Совершите сгибание кистью вверх, выдыхая. Задержите напряжение в верхней точке на секунду.",
+    "Медленно опустите кисти обратно в исходное положение, выполняя вдох.",
+    "Во время выполнения упражнения предплечья должны оставаться неподвижными; движение должно осуществляться только запястьями.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

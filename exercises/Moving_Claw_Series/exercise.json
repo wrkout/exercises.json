@@ -1,20 +1,21 @@
 {
-  "name": "Moving Claw Series",
+  "name": "Комплекс упражнений \"Движущиеся лапы\"",
   "force": null,
-  "level": "beginner",
-  "mechanic": "compound",
+  "level": "новичок",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves",
-    "quadriceps"
+    "икры",
+    "квадрицепс"
   ],
   "instructions": [
-    "This move helps prepare your running form to help you excel at sprinting. As you run, be sure to flex the knee, aiming to kick your glutes as the hip extends.",
-    "Reload the quad as the leg moves back forward, attacking the ground on the next step.",
-    "Ensure that as you run, you block with the arms, punching through in a rapid 1-2 motion."
+    "Это упражнение помогает подготовить технику бега для достижения высоких результатов в спринте. Во время выполнения убедитесь, что вы сгибаете колено и стараетесь касаться ягодиц при разгибании таза.",
+    "Активируйте квадрицепс по мере движения ноги вперед, чтобы эффективно отталкиваться от земли на следующем шаге.",
+    "Во время бега используйте руки для блокировки движений, совершая быстрые удары в ритме 1-2."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

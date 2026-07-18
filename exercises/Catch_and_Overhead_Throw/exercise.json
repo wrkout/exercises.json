@@ -1,21 +1,22 @@
 {
-  "name": "Catch and Overhead Throw",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Ловление и бросок над головой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "chest",
-    "shoulders"
+    "пресс",
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Begin standing while facing a wall or a partner.",
-    "Using both hands, position the ball behind your head, stretching as much as possible, and forcefully throw the ball forward.",
-    "Ensure that you follow your throw through, being prepared to receive your rebound from your throw. If you are throwing against the wall, make sure that you stand close enough to the wall to receive the rebound, and aim a little higher than you would with a partner."
+    "Встаньте лицом к стене или партнеру.",
+    "Держите мяч обеими руками за головой, максимально растягивая мышцы рук-плечевого пояса, и с силой бросьте его вперед.",
+    "Сопровождайте движение рукой после заверкания броска; будьте готовы поймать отскок. Если вы бросаете в стену, стойте достаточно близко к ней, чтобы успеть поймать мяч при отскоке, и цельтесь чуть выше того места, где стоял ваш партнер."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

@@ -1,20 +1,23 @@
 {
-  "name": "Iron Cross",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Железный крест",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "quadriceps",
-    "traps"
+    "грудь",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [],
-  "category": "strength"
+  "category": "сила",
+  "aliases": [
+    "крестообразная планка"
+  ]
 }

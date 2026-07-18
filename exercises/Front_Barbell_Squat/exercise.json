@@ -1,24 +1,25 @@
 {
-  "name": "Front Barbell Squat",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Фронтальный присед со штангой",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, bring your arms up under the bar while keeping the elbows high and the upper arm slightly above parallel to the floor. Rest the bar on top of the deltoids and cross your arms while grasping the bar for total control.",
-    "Lift the bar off the rack by first pushing with your legs and at the same time straightening your torso.",
-    "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
-    "Begin to slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees (which is the point in which the upper legs are below parallel to the floor). Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
-    "Begin to raise the bar as you exhale by pushing the floor mainly with the middle of your foot as you straighten the legs again and go back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Это упражнение лучше всего выполнять в стойке для приседаний, чтобы обеспечить безопасность. Для начала установите перекладину на высоте, которая соответствует вашему росту. Затем поднимитесь из-под перекладины, удерживая локти высоко и верхнюю часть рук чуть выше параллели с полом. Положите штангу сверху дельтовидных мышц и обхватите ее руками для максимального контроля.",
+    "Сначала оттолкнитесь ногами от стойки, одновременно выпрямляя корпус, чтобы поднять перекладину со стоек.",
+    "Отойдите от стойки и расставьте ноги на ширине плеч с умеренной постановкой (носки слегка развернуты). Всегда держите голову прямо; опускание головы может нарушить равновесие. Также поддерживайте прямую спину. Это будет ваша исходная позиция. (Примечание: для целей этого описания мы будем использовать среднюю ширину расстановки ног, которая направлена на общее развитие мышц; однако вы можете выбрать любую из трех вариантов постановки стоп, описанных в разделе о положении стопы).",
+    "Медленно начинайте приседать, сгибая колени и сохраняя прямую осанку. Продолжайте движение вниз до тех пор, пока угол между верхней частью бедра и голенью не станет немного меньше 90 градусов (то есть когда верхняя часть бедер окажется ниже параллели с полом). На этом этапе сделайте вдох. Совет: если вы выполняете упражнение правильно, передняя поверхность колена должна образовывать прямую линию с носком стопы, перпендикулярную полу. Если колени проходят за эту воображаемую линию (то есть находятся дальше ваших пальцев), это создает чрезмерное напряжение на сустав и указывает на неправильное выполнение упражнения.",
+    "Начните поднимать штангу вверх, выдыхая, отталкиваясь в основном серединой стопы. Выпрямите ноги и вернитесь в исходную позицию.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

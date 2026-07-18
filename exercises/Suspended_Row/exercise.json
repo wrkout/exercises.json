@@ -1,20 +1,21 @@
 {
-  "name": "Suspended Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Тяга на TRX",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Suspend your straps at around chest height. Take a handle in each hand and lean back. Keep your body erect and your head and chest up. Your arms should be fully extended. This will be your starting position.",
-    "Begin by flexing the elbow to initiate the movement. Protract your shoulder blades as you do so.",
-    "At the completion of the motion pause, and then return to the starting position."
+    "Подвесьте эластичные ленты (TRX) примерно на уровне груди. Возьмите рукоятку в каждую руку и оттянитесь назад, сохраняя прямую линию тела. Держите спину прямой, голову поднятой, а грудь вперед. Ваши руки должны быть полностью выпрямлены – это будет ваше исходное положение.",
+    "Начните движение сгибанием локтя. Сведите плечевые суставы вместе во время выполнения упражнения.",
+    "В конечной точке движения сделайте небольшую паузу и затем медленно вернитесь в исходную позицию."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

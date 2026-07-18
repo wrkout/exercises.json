@@ -1,20 +1,21 @@
 {
-  "name": "Band Good Morning",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "bands",
+  "name": "Упражнение «Good Morning» с резинкой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "резинки",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "lower back"
+    "ягодицы",
+    "поясница"
   ],
   "instructions": [
-    "Using a 41 inch band, stand on one end, spreading your feet a small amount. Bend at the hips to loop the end of the band behind your neck. This will be your starting position.",
-    "Keeping your legs straight, extend through the hips to come to a near vertical position.",
-    "Ensure that you do not round your back as you go down back to the starting position."
+    "Встаньте на один конец резинки, немного разведя ноги друг от друга. Наклонитесь в талии и оберните другой конец резинки вокруг шеи. Это будет ваша исходная позиция.",
+    "Держа ноги прямыми, выпрямите корпус за счет движения бедрами, стремясь к почти вертикальному положению.",
+    "Следите за тем, чтобы спина оставалась прямой во время возвращения в исходное положение."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

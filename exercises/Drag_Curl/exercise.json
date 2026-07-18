@@ -1,20 +1,21 @@
 {
-  "name": "Drag Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Подъем штанги на бицепс с эффектом \"драг\"",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Grab a barbell with a supinated grip (palms facing forward) and get your elbows close to your torso and back. This will be your starting position.",
-    "As you exhale, curl the bar up while keeping the elbows to the back as you \"Drag\" the bar up by keeping it in contact with your torso. Tip: As you can see, you will not be keeping the elbows pinned to your sides, but instead you will be bringing them back. Also, do not lift your shoulders.",
-    "Slowly go back to the starting position as you keep the bar in contact with the torso at all times.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите штангу обратным хватом (ладони вперед) и прижмите локти к туловищу. Это будет ваше исходное положение.",
+    "На выдохе поднимите штангу, удерживая локти максимально близко друг к другу позади корпуса, \"протягивая\" ее вверх за счет этого движения, поддерживая контакт со штангой на протяжении всего упражнения. Важно: Локти не должны быть прижаты к бокам; вместо этого вы будете отводить их назад. Также избегайте поднимания плеч.",
+    "Медленно вернитесь в исходное положение, постоянно удерживая штангу у туловища.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,17 +1,18 @@
 {
-  "name": "Face Pull",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Тяга канатом к лицу",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "instructions": [
-    "Facing a high pulley with a rope or dual handles attached, pull the weight directly towards your face, separating your hands as you do so. Keep your upper arms parallel to the ground."
+    "Встаньте лицом перед верхним блоком, на котором закреплена веревка или два рукоятки. Тяните вес прямо к своему лицу, разводя руки в стороны по мере выполнения движения. Держите свои плечи параллельно полу."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

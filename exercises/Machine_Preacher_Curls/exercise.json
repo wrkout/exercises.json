@@ -1,19 +1,20 @@
 {
-  "name": "Machine Preacher Curls",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "machine",
+  "name": "Тренажеры для скручивания на бицепс",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit down on the Preacher Curl Machine and select the weight.",
-    "Place the back of your upper arms (your triceps) on the preacher pad provided and grab the handles using an underhand grip (palms facing up). Tip: Make sure that when you place the arms on the pad you keep the elbows in. This will be your starting position.",
-    "Now lift the handles as you exhale and you contract the biceps. At the top of the position make sure that you hold the contraction for a second. Tip: Only the forearms should move. The upper arms should remain stationary and on the pad at all times.",
-    "Lower the handles slowly back to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на тренажер для скручиваний на бицепс и выберите вес.",
+    "Положите заднюю часть предплечий (трицепсы) на специальную опору, возьмитесь за рукоятки обратным хватом (ладони вверх). Совет: убедитесь, что при размещении рук на опоре ваши локти остаются неподвижными. Это будет ваше исходное положение.",
+    "Теперь поднимите рукоятки во время выдоха и напрягите бицепсы. В верхней точке задержитесь в этом положении на секунду. Совет: должны двигаться только предплечья, верхняя часть рук должна оставаться стационарной и прижатой к опоре.",
+    "Медленно опустите рукоятки обратно в исходное положение во время вдоха.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

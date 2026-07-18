@@ -1,22 +1,23 @@
 {
-  "name": "Incline Push-Up Close-Grip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания от наклонной поверхности с узкой постановкой рук",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
-    "Place your hands next to one another on the bar.",
-    "Position your feet back from the bar with arms and body straight. This will be your starting position.",
-    "Keeping your body straight, lower your chest to the bar by bending the arms.",
-    "Return to the starting position by extending the elbows, pressing yourself back up."
+    "Встаньте лицом к штанге в тренажере Смита или устойчивой возвышенности (платформе) и отрегулируйте высоту так, чтобы вам было удобно.",
+    "Поставьте руки рядом друг с другом на перекладину.",
+    "Отодвиньтесь ногами назад от перекладины, выпрямите тело. Это будет ваша исходная позиция.",
+    "Сохраняя прямую линию тела, опустите грудь к перекладине, согнув локти.",
+    "Вернитесь в исходное положение, разогибая руки и поднимая себя вверх."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

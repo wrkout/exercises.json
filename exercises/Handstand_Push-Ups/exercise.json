@@ -1,17 +1,22 @@
 {
-  "name": "Handstand Push-Ups",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["triceps"],
-  "instructions": [
-    "With your back to the wall bend at the waist and place both hands on the floor at shoulder width.",
-    "Kick yourself up against the wall with your arms straight. Your body should be upside down with the arms and legs fully extended. Keep your whole body as straight as possible. Tip: If doing this for the first time, have a spotter help you. Also, make sure that you keep facing the wall with your head, rather than looking down.",
-    "Slowly lower yourself to the ground as you inhale until your head almost touches the floor. Tip: It is of utmost importance that you come down slow in order to avoid head injury.",
-    "Push yourself back up slowly as you exhale until your elbows are nearly locked.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Отжимания в стойке на руках у стены",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "трицепс"
+  ],
+  "instructions": [
+    "Встаньте лицом к стене, согнитесь в талии и поставьте обе руки на пол на ширине плеч.",
+    "Отожмитесь от пола ногами о стену, выпрямив руки. Ваше тело должно оказаться вверх тормашками с полностью вытянутыми руками и ногами. Старайтесь держать все свое тело максимально прямо. Совет: Если это ваше первое выполнение этого упражнения, попросите кого-нибудь подстраховать вас. Также убедитесь, что ваша голова направлена к стене.",
+    "Медленно опускайте себя вниз на вдохе до тех пор, пока ваш лоб почти не коснется пола. Важно медленно спуститься, чтобы избежать травмы головы.",
+    "Плавно оттолкнитесь обратно вверх на выдохе, стараясь максимально разогнуть руки в локтях.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

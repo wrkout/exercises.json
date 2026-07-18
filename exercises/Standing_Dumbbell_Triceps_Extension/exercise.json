@@ -1,19 +1,20 @@
 {
-  "name": "Standing Dumbbell Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Разгибание рук с гантелью стоя",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, stand up with a dumbbell held by both hands. Your feet should be about shoulder width apart from each other. Slowly use both hands to grab the dumbbell and lift it over your head until both arms are fully extended.",
-    "The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hands should be facing up towards the ceiling. This will be your starting position.",
-    "Keeping your upper arms close to your head with elbows in and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
-    "Go back to the starting position by using the triceps to raise the dumbbell. Breathe out as you perform this step.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните упражнение, встаньте прямо и возьмитесь за гантель обеими руками. Ваши ноги должны быть на ширине плеч друг от друга. Медленно поднимите гантель над головой так, чтобы руки были полностью выпрямлены.",
+    "Гантель должна находиться в ладонях с большим пальцем сверху. Ладони направлены вверх к потолку. Это будет ваше исходное положение.",
+    "Держа верхнюю часть рук близко к голове и локти прижатыми к телу (перпендикулярно полу), медленно опускайте гантель дугообразным движением за голову, пока предплечья не коснутся бицепсов. Совет: Верхняя часть руки должна оставаться неподвижной, а двигаться должны только предплечья. Вдохните при этом.",
+    "Вернитесь в исходное положение, используя мышцы трицепса для подъема гантели. Выдыхайте во время этого движения.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

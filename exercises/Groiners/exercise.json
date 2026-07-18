@@ -1,17 +1,18 @@
 {
-  "name": "Groiners",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Гройнерс",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Begin in a pushup position on the floor. This will be your starting position.",
-    "Using both legs, jump forward landing with your feet next to your hands. Keep your head up as you do so.",
-    "Return to the starting position and immediately repeat the movement, continuing for 10-20 repetitions."
+    "Начните в упоре лежа на полу – это ваша исходная позиция.",
+    "Одновременно двумя ногами сделайте прыжок вперед и приземлитесь, поставив ноги рядом с руками. Держите голову прямо во время движения.",
+    "Вернувшись в исходное положение, сразу же повторите движение, выполнив 10-20 повторений."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

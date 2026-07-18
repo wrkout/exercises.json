@@ -1,22 +1,23 @@
 {
-  "name": "Hanging Bar Good Morning",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Упражнение \"Good Morning\" на перекладине",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "glutes",
-    "lower back"
+    "пресс",
+    "ягодицы",
+    "поясница"
   ],
   "instructions": [
-    "Begin with a bar on a rack at about the same height as your stomach. Suspend the bar using chains or suspension straps.",
-    "Bend over underneath the bar and rack the bar across the rear of your shoulders as you would a power squat, not on top of your traps. At the proper height, you should be near parallel to the floor when bent over. Keep your back tight, shoulder blades pinched together, and your knees slightly bent. Keep your back arched and your cervical spine in proper alignment.",
-    "Begin the motion by extending through the hips with your glutes and hamstrings, and you are standing with the weight.",
-    "Slowly lower the weight back to the starting position, where it is supported by the chains."
+    "Начните с установки штанги на стойки примерно на уровне живота. Подвесьте штангу к перекладине при помощи цепей или стропов.",
+    "Наклонитесь под штангой и положите ее на заднюю часть плечей, как если бы вы выполняли становую тягу (но не сверху трапециевидных мышц). В правильной позиции ваш корпус должен быть почти параллельным полу. Держите спину прямой, лопатки сведенными вместе, а колени слегка согнутыми. Сохраняйте естественный прогиб в спине и выравнивайте шейный отдел позвоночника.",
+    "Начните движение, разгибая таз за счет мышц ягодиц и задней поверхности бедра, поднимаясь из наклона с весом штанги.",
+    "Медленно опустите вес обратно в исходное положение, где он поддерживается цепями."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

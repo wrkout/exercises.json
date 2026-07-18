@@ -1,25 +1,26 @@
 {
-  "name": "Barbell Full Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседания со штангой на плечах",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just above shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
-    "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
-    "Step away from the rack and position your legs using a shoulder-width medium stance with the toes slightly pointed out. Keep your head up at all times and maintain a straight back. This will be your starting position.",
-    "Begin to slowly lower the bar by bending the knees and sitting back with your hips as you maintain a straight posture with the head up. Continue down until your hamstrings are on your calves. Inhale as you perform this portion of the movement.",
-    "Begin to raise the bar as you exhale by pushing the floor with the heel or middle of your foot as you straighten the legs and extend the hips to go back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Это упражнение лучше всего выполнять в стойке для приседаний из-за требований безопасности. Чтобы начать, сначала установите перекладину (штангу) на держатель так, чтобы она находилась чуть выше уровня плеч. После выбора правильной высоты и загрузки штанги встаньте под нее спиной к шее.",
+    "Ухватитесь за штангу обеими руками по краям и снимите ее с держателя, сначала отталкиваясь ногами, одновременно выпрямляя корпус.",
+    "Отойдите от стойки для приседаний. Расположите ноги на ширине плеч со слегка развернутыми пальцами ног. Все время держите голову прямо и сохраняйте ровную спину. Это будет ваша исходная позиция.",
+    "Медленно опускайтесь, сгибая колени и отводя бедра назад, при этом удерживайте прямую осанку головы вверх. Продолжайте движение вниз до тех пор, пока ваши задние поверхности бедер не окажутся на голенях. Вдохните во время этого этапа.",
+    "Поднимайтесь обратно в исходное положение, выдыхая, отталкиваясь пятками или средней частью стопы и разгибая ноги и таз.",
+    "Повторите упражнение необходимое количество повторений."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

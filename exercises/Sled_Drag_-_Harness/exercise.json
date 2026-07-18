@@ -1,20 +1,21 @@
 {
-  "name": "Sled Drag - Harness",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Тяга санями (с использованием обвязки)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, load the sled with the desired weight and attach the pulling strap. You can pull with handles, use a harness, or attach the pulling strap to a weight belt.",
-    "Whether pulling forwards or backwards, lean in the direction of travel and progress by extending through the hips and knees."
+    "Для начала загрузите сани необходимым весом и закрепите тяговую петлю. Вы можете выполнять упражнение, держась за ручки, используя специальную обвязку или прикрепляя тяговую петлю к поясу с грузом.",
+    "Независимо от того, тащите ли вы вперед или назад, наклоняйтесь в направлении движения и продвигайтесь вперед, разгибая бедра и колени."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

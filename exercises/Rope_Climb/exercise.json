@@ -1,24 +1,25 @@
 {
-  "name": "Rope Climb",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Подъем по канату",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "forearms",
-    "middle back",
-    "shoulders"
+    "бицепс",
+    "предплечья",
+    "средняя часть спины",
+    "плечи"
   ],
   "instructions": [
-    "Grab the rope with both hands above your head. Pull down on the rope as you take a small jump.",
-    "Wrap the rope around one leg, using your feet to pinch the rope. Reach up as high as possible with your arms, gripping the rope tightly.",
-    "Release the rope from your feet as you pull yourself up with your arms, bringing your knees towards your chest.",
-    "Resecure your feet on the rope, and then stand up to take another high hold on the rope. Continue until you reach the top of the rope.",
-    "To lower yourself, loosen the grip of your feet on the rope as you slide down using a hand over hand motion."
+    "Возьмитесь за канат обеими руками над головой. Опускайте тело вниз на канате, одновременно делая небольшой прыжок.",
+    "Оберните один из ног вокруг каната и используйте ноги для фиксации его (зажимая). Поднимитесь как можно выше вверх руками, крепко удерживая канат.",
+    "Отпустите канат ногами, используя силу рук, чтобы подтянуть колени к груди.",
+    "Снова зафиксируйте ноги на канате, затем встаньте и перехватите верхнюю часть каната. Продолжайте подниматься до самого верха.",
+    "Чтобы спускаться вниз, ослабьте хват ног на канате и скользите по нему руками."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

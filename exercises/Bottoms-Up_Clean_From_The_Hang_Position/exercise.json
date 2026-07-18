@@ -1,19 +1,20 @@
 {
-  "name": "Bottoms-Up Clean From The Hang Position",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Подъем гири над головой из положения с выпрямленными ногами",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "shoulders"
+    "бицепс",
+    "плечи"
   ],
   "instructions": [
-    "Initiate the exercise by standing upright with a kettlebell in one hand.",
-    "Swing the kettlebell back forcefully and then reverse the motion forcefully. Crush the kettlebell handle as hard as possible and raise the kettlebell to your shoulder."
+    "Начните выполнение, стоя прямо, держа гирю в одной руке.",
+    "Резко раскачайте гирю назад и затем резко измените направление движения. Крепко сожмите рукоятку гири изо всех сил и поднимите ее к плечу."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,21 +1,22 @@
 {
-  "name": "Windmills",
-  "force": "pull",
-  "level": "intermediate",
+  "name": "Ветряные мельницы",
+  "force": "тяга",
+  "level": "средний уровень",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "abductors"
+    "отводящие мышцы"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Lie on your back with your arms extended out to the sides and your legs straight. This will be your starting position.",
-    "Lift one leg and quickly cross it over your body, attempting to touch the ground near the opposite hand.",
-    "Return to the starting position, and repeat with the opposite leg. Continue to alternate for 10-20 repetitions."
+    "Лягте на спину, вытянув руки в стороны и ноги прямо вверх. Это будет ваше исходное положение.",
+    "Поднимите одну ногу и быстро перекрестите ее через тело, стараясь коснуться пола рядом с рукой противоположной стороны.",
+    "Вернитесь в исходную позицию и повторите движение другой ногой. Продолжайте чередовать для выполнения от 10 до 20 раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

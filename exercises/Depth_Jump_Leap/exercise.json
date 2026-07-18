@@ -1,24 +1,25 @@
 {
-  "name": "Depth Jump Leap",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Прыжок с разбега на возвышение",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "For this drill you will need two boxes or benches, one 12 to 16 inches high and the other 22 to 26 inches high.",
-    "Stand on one of the two boxes with arms at the sides; feet should be together and slightly off the edge as in the depth jump. Place the other box approximately two or three feet in front of and facing the performer.",
-    "Begin by dropping off the initial box, landing and simultaneously taking off with both feet.",
-    "Rebound by driving upward and outward as intensely as possible, using the arms and full extension of the body to jump onto the higher box. Again, allow the legs to absorb the impact."
+    "Для выполнения этого упражнения вам понадобятся две платформы или скамейки: одна высотой от 30 до 41 сантиметр, а другая — от 56 до 66 сантиметров.",
+    "Встаньте одной ногой на одну из платформ с опущенными руками; ноги должны быть вместе и слегка свисать за край платформы (как в упражнении \"прыжок вниз\"). Поставьте вторую платформу примерно в полметра - метр перед собой, лицом к выполняющему упражнение.",
+    "Начните движение, спрыгнув с первой платформы. Приземлитесь одновременно двумя ногами и сразу же оттолкнитесь обеими ногами вверх.",
+    "Отталкивайтесь максимально интенсивно вверх и вперед, используя руки и полное выпрямление тела для прыжка на более высокую платформу. Позвольте ногам амортизировать удар при касании."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

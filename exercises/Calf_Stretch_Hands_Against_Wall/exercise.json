@@ -1,17 +1,21 @@
 {
-  "name": "Calf Stretch Hands Against Wall",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка икр голенью к стене",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand facing a wall from several feet away. Stagger your stance, placing one foot forward.",
-    "Lean forward and rest your hands on the wall, keeping your heel, hip and head in a straight line.",
-    "Attempt to keep your heel on the ground. Hold for 10-20 seconds and then switch sides."
+    "Встаньте лицом к стене на расстоянии пары шагов. Поставьте одну ногу чуть впереди другой (сделайте шаг вперед одной ногой).",
+    "Наклонитесь вперед и упритесь руками в стену, при этом пятка задней ноги, бедра и голова должны составлять прямую линию.",
+    "Постарайтесь не отрывать пятку от пола. Удерживайте положение 10–20 секунд, затем смените ногу."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": [
+    "Растяжка голени",
+    "Стретчинг икр"
+  ]
 }

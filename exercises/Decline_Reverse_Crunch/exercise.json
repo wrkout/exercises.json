@@ -1,17 +1,20 @@
 {
-  "name": "Decline Reverse Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["abdominals"],
+  "name": "Обратный скручивание на скамье под углом",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on your back on a decline bench and hold on to the top of the bench with both hands. Don't let your body slip down from this position.",
-    "Hold your legs parallel to the floor using your abs to hold them there while keeping your knees and feet together. Tip: Your legs should be fully extended with a slight bend on the knee. This will be your starting position.",
-    "While exhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the bench. At the end of this movement your knees will be touching your chest.",
-    "Hold the contraction for a second and move your legs back to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте спиной на скамью, расположенную под наклоном. Удерживайте верхнюю часть скамьи обеими руками, чтобы ваше тело не соскальзывало.",
+    "Выпрямите ноги и удерживайте их параллельно полу с помощью мышц пресса, при этом держите колени вместе. Совет: Ноги должны быть полностью вытянуты, но слегка согнуты в коленях. Это будет ваша исходная позиция.",
+    "Находясь на пике амплитуды движения (когда ноги максимально подняты), медленно опустите их вниз к животу и одновременно подтяните колени ближе к груди, отрывая таз от скамьи. В конечной точке этого движения ваши колена должны касаться вашей грудной клетки.",
+    "Задержитесь в этом положении на секунду, затем плавно вернитесь в исходное положение во время выдоха.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

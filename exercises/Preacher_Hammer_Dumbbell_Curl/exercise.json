@@ -1,20 +1,21 @@
 {
-  "name": "Preacher Hammer Dumbbell Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Подъем гантелей на бицепс \"молотком\" у тренажера Пречер",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [
-    "forearms"
+    "предплечья"
   ],
   "instructions": [
-    "Place the upper part of both arms on top of the preacher bench as you hold a dumbbell in each hand with the palms facing each other (neutral grip).",
-    "As you breathe in, slowly lower the dumbbells until your upper arm is extended and the biceps is fully stretched.",
-    "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the dumbbells are at shoulder height.",
-    "Squeeze the biceps hard for a second at the contracted position and repeat for the recommended amount of repetitions."
+    "Положите верхнюю часть обеих рук на скамью для упражнения «Пречер», держа в каждой руке по одной гантели, ладони обращены друг к другу (нейтральный хват).",
+    "На выдохе медленно опустите гантели вниз до тех пор, пока плечо не будет полностью разогнуто и бицепс максимально растянут.",
+    "На вдох используйте мышцы бицепса для подъема весов вверх, сгибая руку в локтевом суставе, пока бицепс не достигнет максимального сокращения и гантели не окажутся на уровне плеча.",
+    "Сожмите мышцу бицепса на секунду в максимально согнутом положении и повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,17 +1,18 @@
 {
-  "name": "Groin and Back Stretch",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "compound",
+  "name": "Растяжка для паха и спины",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "adductors"
+    "приводящие мышцы"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit on the floor with your knees bent and feet together.",
-    "Interlock your fingers behind your head. This will be your starting position.",
-    "Curl downwards, bringing your elbows to the inside of your thighs. After a brief pause, return to the starting position with your head up and your back straight. Repeat for 10-20 repetitions."
+    "Сядьте на пол, согните колени и соедините стопы вместе.",
+    "Соедините пальцы рук за головой. Это будет ваша исходная позиция.",
+    "Наклоняйтесь вперед, опуская локти внутрь бедер. Сделайте небольшую паузу, затем вернитесь в исходное положение, подняв голову и выпрямив спину. Повторите 10-20 раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

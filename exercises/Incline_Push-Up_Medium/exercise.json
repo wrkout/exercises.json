@@ -1,23 +1,24 @@
 {
-  "name": "Incline Push-Up Medium",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимания от наклонной поверхности (средняя сложность)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
-    "Place your hands on the bar, with your hands about shoulder width apart.",
-    "Position your feet back from the bar with arms and body straight. This will be your starting position.",
-    "Keeping your body straight, lower your chest to the bar by bending the arms.",
-    "Return to the starting position by extending the elbows, pressing yourself back up."
+    "Встаньте лицом к штанге в тренажере Смита или устойчивой возвышенности, установив ее на подходящую высоту.",
+    "Поставьте руки на перекладину так, чтобы расстояние между руками было примерно равно ширине плеч.",
+    "Отодвиньтесь ногами назад от перекладины, выпрямляя тело. Это будет ваша исходная позиция.",
+    "Сохраняя прямую линию тела, опустите грудь к перекладине, сгибая руки в локтях.",
+    "Вернитесь в исходное положение, разогнув руки в локтях и поднимаясь вверх."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

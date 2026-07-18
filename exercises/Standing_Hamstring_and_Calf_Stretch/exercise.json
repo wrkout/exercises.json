@@ -1,17 +1,18 @@
 {
-  "name": "Standing Hamstring and Calf Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка задней поверхности бедра и мышц голени стоя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Being by looping a belt, band, or rope around one foot. While standing, place that foot forward.",
-    "Bend your back leg, while keeping the front one straight. Now raise the toes of your front foot off of the ground and lean forward.",
-    "Using the belt, pull on the top of the foot to increase the stretch in the calf. Hold for 10-20 seconds and repeat with the other foot."
+    "Начните с того, что оберните ремень, эластичную ленту или веревку вокруг одной ноги. Стоя прямо, поставьте эту ногу вперед.",
+    "Согните колено на опорной (задней) ноге, при этом выпрямите переднюю ногу. Затем поднимите пальцы стопы с прямой ноги от пола и наклонитесь вперед.",
+    "Используйте ремень/ленту, чтобы потянуть за верхнюю часть ступни, увеличивая растяжение в мышцах голени. Задержитесь на 10-20 секунд, затем повторите упражнение для другой ноги."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

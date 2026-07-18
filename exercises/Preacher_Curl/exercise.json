@@ -1,19 +1,20 @@
 {
-  "name": "Preacher Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Скручивание на скамье Пречера",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "To perform this movement you will need a preacher bench and an E-Z bar. Grab the E-Z curl bar at the close inner handle (either have someone hand you the bar which is preferable or grab the bar from the front bar rest provided by most preacher benches). The palm of your hands should be facing forward and they should be slightly tilted inwards due to the shape of the bar.",
-    "With the upper arms positioned against the preacher bench pad and the chest against it, hold the E-Z Curl Bar at shoulder length. This will be your starting position.",
-    "As you breathe in, slowly lower the bar until your upper arm is extended and the biceps is fully stretched.",
-    "As you exhale, use the biceps to curl the weight up until your biceps is fully contracted and the bar is at shoulder height. Squeeze the biceps hard and hold this position for a second.",
-    "Repeat for the recommended amount of repetitions."
+    "Для выполнения этого упражнения вам понадобится скамья для скручиваний и штанга EZ-образного профиля. Возьмитесь за ручки штанги, расположенные ближе к центру (лучше попросить кого-нибудь передать вам штангу или взять ее со специальной подставки на большинстве скамеек Пречера). Ладони должны быть обращены вперед и слегка повернуты внутрь из-за формы штанги.",
+    "Положите верхнюю часть рук на упор скамьи, а грудь прижмите к ней. Держите штангу EZ-образного профиля примерно на уровне плеч – это ваша исходная позиция.",
+    "На вдохе медленно опустите штангу вниз до тех пор, пока ваш верхний рука не будет полностью выпрямлен и бицепс максимально растянут.",
+    "Выдохните и используйте мышцы бицепса для подъема веса вверх, сгибая руку до полного сокращения бицепса. Штанга должна подняться на уровень плеча. Сильно напрягите бицепсы и удерживайте это положение в течение секунды.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

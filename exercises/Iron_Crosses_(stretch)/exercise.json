@@ -1,17 +1,18 @@
 {
-  "name": "Iron Crosses (stretch)",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
+  "name": "Железный крест (растяжка)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie face down on the floor, with your arms extended out to your side, palms pressed to the floor. This will be your starting position.",
-    "To begin, flex one knee and bring that leg across the back of your body, attempting to touch it to the ground near the opposite hand.",
-    "Promptly return the leg to the starting postion, and quickly repeat with the other leg. Continue alternating for 10-20 repetitions."
+    "Лягте на пол лицом вниз, вытянув руки в стороны ладонями к полу. Это будет ваша исходная позиция.",
+    "Чтобы начать упражнение, согните одно колено и поднимите ногу через корпус, стараясь прикоснуться ею к полу рядом с противоположной рукой.",
+    "Быстро верните ногу в начальное положение и повторите то же самое другой ногой. Продолжайте чередовать ноги на протяжении 10-20 раз."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

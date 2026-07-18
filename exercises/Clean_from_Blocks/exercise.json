@@ -1,24 +1,25 @@
 {
-  "name": "Clean from Blocks",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Тяга штанги из приседа с ящиков",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "shoulders",
-    "traps"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "плечи",
+    "трапеции"
   ],
   "instructions": [
-    "With a barbell on boxes or stands of the desired height, take an overhand or hook grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
-    "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight with the elbows pointed out.",
-    "As full extension is achieved, transition into the receiving position by aggressively shrugging and flexing the arms with the elbows up and out. Aggressively pull yourself down, rotating your elbows under the bar as you do so. Receive the bar in a front squat position, the depth of which is dependent upon the height of the bar at the end of the third pull. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed. Continue to descend to the bottom squat position, which will help in the recovery.",
-    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position. Return the weight to the boxes for the next rep."
+    "Поместите гриф на ящики или стойки нужной высоты, возьмитесь за него хватом сверху (прямым) или обратным хватом чуть шире ног. Опустите бедра вниз так, чтобы вес был сосредоточен на пятках; спина прямая, голова смотрит вперед, грудь расправлена, плечи находятся непосредственно над грифом. Это ваша исходная позиция.",
+    "Начните первый рывок, отталкиваясь носками и выпрямляя колени. Угол наклона корпуса должен оставаться неизменным, руки прямые, локти направлены наружу.",
+    "Достигнув полного разгибания ног, перейдите в фазу приема штанги: интенсивно подтяните плечи к ушам и согните руки с выпрямленными локтями. Активно тяните себя вниз, поворачивая локти под гриф во время движения. Примите вес на грудь в позицию фронтального приседа; глубина приседания зависит от высоты расположения грифа после третьего этапа.",
+    "Сразу же выполните выход из нижней точки: активно толкайтесь носками и держите корпус вертикально, локти направлены вверх. Продолжайте движение до полного выпрямления в стоячее положение. Верните штангу на ящики для следующего повторения."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

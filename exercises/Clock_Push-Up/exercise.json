@@ -1,23 +1,24 @@
 {
-  "name": "Clock Push-Up",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимание «Часы»",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Move into a prone position on the floor, supporting your weight on your hands and toes.",
-    "Your arms should be fully extended with the hands around shoulder width. Keep your body straight throughout the movement. This will be your starting position.",
-    "Descend by flexing at the elbow, lowering your chest toward the ground.",
-    "At the bottom, reverse the motion by pushing yourself up through elbow extension as quickly as possible until you are air borne. Aim to \"jump\" 12-18 inches to one side.",
-    "As you accelerate up, move your outside foot away from your direction of travel. Leaving the ground, shift your body about 30 degrees for the next repetition.",
-    "Return to the starting position and repeat the exercise, working all the way around until you are back where you started."
+    "Примите положение упора лежа на полу, опираясь руками и ногами.",
+    "Руки должны быть полностью выпрямлены, ладони расположены примерно на ширине плеч. Держите тело прямой в течение всего упражнения. Это будет ваша исходная позиция.",
+    "Опуститесь вниз, сгибая руки в локтях, пока грудь не приблизится к полу.",
+    "В нижней точке резко разогнитесь в локтевых суставах и оттолкнетесь от пола так быстро, чтобы оторваться от земли. Стремитесь «перескочить» на 30-45 см (12-18 дюймов) в сторону.",
+    "Одновременно с ускорением вверх переместите ногу, находящуюся дальше от направления движения, подальше от себя. Отводя стопу от пола, поверните тело примерно на 30 градусов для следующего повторения.",
+    "Вернувшись в исходное положение, выполните упражнение снова, двигаясь по кругу до тех пор, пока не вернетесь к начальной точке."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

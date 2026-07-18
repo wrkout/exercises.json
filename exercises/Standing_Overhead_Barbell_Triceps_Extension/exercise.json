@@ -1,17 +1,22 @@
 {
-  "name": "Standing Overhead Barbell Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["shoulders"],
-  "instructions": [
-    "To begin, stand up holding a barbell or e-z bar using a pronated grip (palms facing forward) with your hands closer than shoulder width apart from each other. Your feet should be about shoulder width apart.",
-    "Now elevate the barbell above your head until your arms are fully extended. Keep your elbows in. This will be your starting position.",
-    "Keeping your upper arms close to your head and elbows in, perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
-    "Go back to the starting position by using the triceps to raise the barbell. Breathe out as you perform this step.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Разгибание рук с штангой стоя (на трицепс)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи"
+  ],
+  "instructions": [
+    "Начните упражнение, встаньте прямо и возьмитесь за гриф штанги или EZ-грифа ладони внутрь («обратный хват»), расположив руки ближе друг к другу, чем ширина плеч. Ноги должны быть на ширине плеч.",
+    "Поднимите гриф над головой до полного выпрямления рук. Следите за тем, чтобы локти не разводились в стороны. Это будет ваше исходное положение.",
+    "Сохраняя верхнюю часть руки близко к голове и удерживая предплечья перпендикулярно полу, плавно опускайте гриф дугообразным движением позади головы до тех пор, пока ваши предплечья не коснутся бицепсов. Важно: Верхняя часть рук должна оставаться неподвижной, а двигаться должны только предплечья. Вдохните во время этого движения.",
+    "Вернитесь в исходное положение, используя мышцы трицепса для подъема штанги. Выдыхайте при этом движении.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

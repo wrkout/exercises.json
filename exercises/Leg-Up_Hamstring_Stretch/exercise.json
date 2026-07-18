@@ -1,17 +1,18 @@
 {
-  "name": "Leg-Up Hamstring Stretch",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка задней поверхности бедра с подъемом ноги",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie flat on your back, bend one knee, and put that foot flat on the floor to stabilize your spine.",
-    "Extend the other leg in the air. If you're tight, you wont be able to straighten it. That's okay. Extend the knee so that the sole of the lifted foot faces the ceiling (or as close as you can get it).",
-    "Slowly straighten the legs as much as possible and then pull the leg toward your nose. Switch sides."
+    "Лягте на спину, согните одну ногу и поставьте стопу этой ноги плоско на пол для стабилизации позвоночника.",
+    "Вытяните другую ногу вверх. Если чувствуете сильное напряжение, вы не сможете полностью ее разогнуть. Это нормально. Постарайтесь максимально разогнуть колено так, чтобы подошва поднятой ступни была направлена к потолку (или как можно ближе).",
+    "Медленно распрямите ноги настолько, насколько это возможно, а затем подтяните согнутую ногу к животу. Меняйте стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

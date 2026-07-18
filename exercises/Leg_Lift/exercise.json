@@ -1,21 +1,22 @@
 {
-  "name": "Leg Lift",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Подъем ноги",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "While standing up straight with both feet next to each other at around shoulder width, grab a sturdy surface such as the sides of a squat rack or the top of a chair to brace yourself and keep balance.",
-    "With or without an ankle weight, lift one leg behind you as if performing a leg curl but standing up while keeping the other leg straight. Breathe out as you perform this movement.",
-    "Slowly bring the raised leg back to the floor as you breathe in.",
-    "Repeat for the recommended amount of repetitions.",
-    "Repeat the movement with the opposite leg."
+    "Встаньте прямо, поставив обе стопы рядом друг с другом на ширине плеч. Возьмитесь за устойчивую опору (например, боковые стойки для приседаний или верхнюю часть стула), чтобы удержать равновесие.",
+    "С одним из вариантов: либо без дополнительного веса, либо используя отягощение на щиколотке, поднимите одну ногу назад, имитируя упражнение «гиперэкстензия», стоя. Выдохните при выполнении этого движения.",
+    "Медленно опустите поднятую ногу вниз, вдыхайте.",
+    "Повторите необходимое количество раз.",
+    "Выполните то же самое движение второй ногой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

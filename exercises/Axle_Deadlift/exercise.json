@@ -1,25 +1,26 @@
 {
-  "name": "Axle Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Подъем штанги на прямых ногах (аксиальный)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "Approach the bar so that it is centered over your feet. You feet should be about hip width apart. Bend at the hip to grip the bar at shoulder width, allowing your shoulder blades to protract. Typically, you would use an over/under grip.",
-    "With your feet and your grip set, take a big breath and then lower your hips and flex the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward.",
-    "After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
-    "Lower the bar by bending at the hips and guiding it to the floor."
+    "Подойдите к грифе так, чтобы он находился по центру ваших ног. Ваши ноги должны быть расположены примерно на ширине бедер. Наклонитесь в талии и возьмите хват за гриф чуть шире плеч, позволяя лопаткам свестися вместе (протракция). Обычно используется комбинированный хват: один сверху, другой снизу.",
+    "Зафиксировав положение ног и захвата, сделайте глубокий вдох. Затем опустите бедра и согните колени так, чтобы голени коснулись грифа. Смотрите вперед, держите грудь расправленной, а спину слегка прогнутой, и начинайте отталкиваться пятками вверх.",
+    "После того как гриф пройдет мимо коленей, энергично подтяните его к себе, сводя лопатки вместе и продвигая бедра вперед в направлении грифа.",
+    "Опустите штангу на пол, сгибаясь только в талии."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

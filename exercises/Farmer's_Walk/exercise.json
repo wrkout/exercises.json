@@ -1,22 +1,25 @@
 {
-  "name": "Farmer's Walk",
+  "name": "Фермерская прогулка",
   "force": null,
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
-  "primaryMuscles": ["forearms"],
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
+  "primaryMuscles": [
+    "предплечья"
+  ],
   "secondaryMuscles": [
-    "abdominals",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "quadriceps",
-    "traps"
+    "пресс",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "There are various implements that can be used for the farmers walk. These can also be performed with heavy dumbbells or short bars if these implements aren't available. Begin by standing between the implements.",
-    "After gripping the handles, lift them up by driving through your heels, keeping your back straight and your head up.",
-    "Walk taking short, quick steps, and don't forget to breathe. Move for a given distance, typically 50-100 feet, as fast as possible."
+    "Для выполнения фермерской ходьбы можно использовать различные утяжелители. Также упражнение может выполняться с тяжелыми гантелями или короткими штангами, если нет доступа к специализированным снарядам. Начните движение в положении стоя между выбранными грузами.",
+    "Ухватитесь за ручки и поднимите их вверх, отталкиваясь пятками, сохраняя прямую спину и поднятую голову.",
+    "Выполняйте короткие шаги, не забывайте дышать. Двигайтесь на заданное расстояние (обычно 15-30 метров) настолько быстро, насколько это возможно."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

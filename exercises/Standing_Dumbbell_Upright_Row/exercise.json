@@ -1,16 +1,22 @@
 {
-  "name": "Standing Dumbbell Upright Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["traps"],
-  "secondaryMuscles": ["biceps", "shoulders"],
-  "instructions": [
-    "Grasp a dumbbell in each hand with a pronated (palms forward) grip that is slightly less than shoulder width. The dumbbells should be resting on top of your thighs. Your arms should be extended with a slight bend at the elbows and your back should be straight. This will be your starting position.",
-    "Use your side shoulders to lift the dumbbells as you exhale. The dumbbells should be close to the body as you move it up and the elbows should drive the motion. Continue to lift them until they nearly touch your chin. Tip: Your elbows should drive the motion. As you lift the dumbbells, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
-    "Lower the dumbbells back down slowly to the starting position. Inhale as you perform this portion of the movement.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Подъем гантелей на бицепс стоя, перед собой",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "трапеции"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "бицепс",
+    "плечи"
+  ],
+  "instructions": [
+    "Возьмите по одной гантели в каждую руку ладонями вперед (пронация), ширина хвата чуть меньше ширины плеч. Гантели должны касаться верхней части бедер. Руки выпрямлены с небольшим изгибом в локтях, спина прямая. Это ваше исходное положение.",
+    "Используя мышцы боковой поверхности плеча, поднимите гантели вверх на выдохе. Во время подъема держите гантели близко к телу, а движение выполняйте за счет работы локтей. Продолжайте поднимать их до тех пор, пока они почти не коснутся вашего подбородка. Совет: Движение должно исходить от локтевых суставов. При поднятии гантелей ваши локти всегда должны быть выше предплечий. Также держите корпус неподвижным и сделайте небольшую паузу в верхней точке.",
+    "Медленно опустите гантели обратно в исходное положение на вдох.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

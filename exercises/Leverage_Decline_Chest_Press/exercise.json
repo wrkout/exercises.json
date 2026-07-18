@@ -1,15 +1,21 @@
 {
-  "name": "Leverage Decline Chest Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
-  "primaryMuscles": ["chest"],
-  "secondaryMuscles": ["shoulders", "triceps"],
-  "instructions": [
-    "Load an appropriate weight onto the pins and adjust the seat for your height. The handles should be near the bottom of the pectorals at the beginning of the motion. Your chest and head should be up and your shoulder blades retracted. This will be your starting position.",
-    "Press the handles forward by extending through the elbow.",
-    "After a brief pause at the top, return the weight just above the start position, keeping tension on the muscles by not returning the weight to the stops until the set is complete."
+  "name": "Жим ногами на тренажере с регулируемой нагрузкой (наклон)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
+  "primaryMuscles": [
+    "грудь"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "плечи",
+    "трицепс"
+  ],
+  "instructions": [
+    "Установите подходящий вес и отрегулируйте сиденье под свой рост. Ручки должны находиться примерно в нижней части грудных мышц в начале движения. Ваша спина и голова должны быть прижаты к опоре, а лопатки сведены вместе. Это будет ваше исходное положение.",
+    "Выполните толчок ручками вперед за счет разгибания рук в локтях.",
+    "После короткой паузы в верхней точке верните вес чуть выше начальной позиции, сохраняя напряжение мышц и не опуская его до упора на протяжении всего подхода."
+  ],
+  "category": "сила",
+  "aliases": []
 }

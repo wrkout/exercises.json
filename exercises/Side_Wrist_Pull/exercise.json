@@ -1,19 +1,20 @@
 {
-  "name": "Side Wrist Pull",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Боковой разгиб запястья",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "lats"
+    "предплечья",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "This stretch works best standing. Cross your left arm over the midline of your body and hold the left wrist in your right hand down at the level of your hips. Start the stretch with a bent left arm.",
-    "Slowly straighten, pull, and lift it up to shoulder height, as pictured. Feel this stretch originate in your back, not your shoulders, and don't pull too hard on the shoulders joint. Switch sides."
+    "Это упражнение лучше всего выполнять стоя. Перекрестите левую руку через середину тела и удерживайте левое запястье правой рукой на уровне бедер. Начните растяжку, согнув левую руку.",
+    "Медленно выпрямите ее, потянув вверх до уровня плеча, как показано на рисунке. Почувствуйте напряжение в спине, а не в плечах, и избегайте чрезмерного напряжения сустава плечевого пояса. Перейдите к другой стороне."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

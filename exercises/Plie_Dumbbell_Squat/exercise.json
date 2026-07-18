@@ -1,24 +1,25 @@
 {
-  "name": "Plie Dumbbell Squat",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Приседания с гантелью плие",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "calves",
-    "glutes",
-    "hamstrings"
+    "пресс",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Hold a dumbbell at the base with both hands and stand straight up. Move your legs so that they are wider than shoulder width apart from each other with your knees slightly bent.",
-    "Your toes should be facing out. Note: Your arms should be stationary while performing the exercise. This is the starting position.",
-    "Slowly bend the knees and lower your legs until your thighs are parallel to the floor. Make sure to inhale as this is the eccentric part of the exercise.",
-    "Press mainly with the heel of the foot to bring the body back to the starting position while exhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите гантелю обеими руками и встаньте прямо. Расставьте ноги шире плеч, слегка согнув колени.",
+    "Носки должны быть направлены наружу. Обратите внимание: руки остаются неподвижными во время выполнения упражнения. Это исходное положение.",
+    "Медленно сгибайте колени и опускайтесь вниз до тех пор, пока ваши бедра не станут параллельны полу. На этом этапе сделайте вдох (эксцентрическая фаза).",
+    "Отталкивайтесь преимущественно пятками ног, чтобы вернуться в начальное положение, выдыхая.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,21 +1,22 @@
 {
-  "name": "Oblique Crunches",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Косые скручивания",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie flat on the floor with your lower back pressed to the ground. For this exercise, you will need to put one hand beside your head and the other to the side against the floor.",
-    "Make sure your feet are elevated and resting on a flat surface.",
-    "Now lift the shoulder in which your hand is touching your head.",
-    "Simply elevate your shoulder and body upward until you touch your knee. For example, if you have your right hand besides your head, then you want to elevate your body upwards until your right elbow touches your left knee. The same variation can be applied doing the inverse and using your left elbow to touch your right knee.",
-    "After your knee touches your elbow, lower your body until you have reached the starting position.",
-    "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (upward) part of the exercise.",
-    "Continue alternating in this manner until all of the recommended repetitions for each side have been completed."
+    "Лягте на пол, прижав поясницу к полу. Для выполнения этого упражнения положите одну руку рядом со головой, а другую – в сторону, касаясь пола.",
+    "Убедитесь, что ваши ноги подняты и опираются на ровную поверхность.",
+    "Теперь поднимите плечо той стороны, где находится рука у вашей головы.",
+    "Поднимайте тело вверх до тех пор, пока ваше плечо не коснется колена. Например, если ваша правая рука рядом с головой, поднимайтесь так, чтобы ваш локоть справа коснулся вашего левого колена. То же самое можно делать в обратном порядке: используйте свой левый локоть для касания правого колена.",
+    "После того как ваше колено коснется локтя, опустите тело обратно в исходное положение.",
+    "Помните, что нужно дышать на выдохе во время фазы расслабления (опускание) и на вдох – во время фазы напряжения (подъем).",
+    "Продолжайте чередовать стороны до тех пор, пока не будете выполнены все рекомендованные повторения для каждой стороны."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

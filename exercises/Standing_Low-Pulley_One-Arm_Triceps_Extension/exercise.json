@@ -1,22 +1,23 @@
 {
-  "name": "Standing Low-Pulley One-Arm Triceps Extension",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Разгибание трицепса стоя у нижнего блока одним тросом",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Grab a single handle with your left arm next to the low pulley machine. Turn away from the machine keeping the handle to the side of your body with your arm fully extended. Now use both hands to elevate the single handle directly above the head with the palm facing forward. Keep your upper arm completely vertical (perpendicular to the floor) and put your right hand on your left elbow to help keep it steady. This is the starting position.",
-    "Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
-    "Go back to the starting position by using the triceps to raise the single handle. Breathe out as you perform this step.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch arms and repeat the exercise."
+    "Возьмите один конец троса левой рукой, расположившись рядом с тренажером для верхнего тягового блока. Повернитесь от машины, держа трос в сторону тела и полностью выпрямляя руку. Теперь обеими руками поднимите другой конец троса прямо над головой так, чтобы ладонь была обращена вперед. Держите верхнюю часть руки строго вертикально (перпендикулярно полу) и положите правую руку на лектке, чтобы зафиксировать ее.",
+    "Держа верхние части рук близко к голове (локти прижатыми) и перпендикулярными полу, опускайте вес по дуге позади головы до тех пор, пока предплечья не коснутся бицепсов. Совет: Верхняя часть руки должна оставаться неподвижной, а двигаться должны только предплечья. Вдохните во время этого движения.",
+    "Вернитесь в исходное положение, используя мышцы трицепса для подъема троса. Выдыхайте при этом движении.",
+    "Повторите упражнение необходимое количество раз.",
+    "Смените руку и повторите упражнение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

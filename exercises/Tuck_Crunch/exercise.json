@@ -1,20 +1,21 @@
 {
-  "name": "Tuck Crunch",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "body only",
+  "name": "Скручивания с подтягиванием коленей",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, lie down on the floor or an exercise mat with your back pressed against the floor. Your arms should be lying across your sides with the palms facing down.",
-    "Your legs should be crossed by wrapping one ankle around the other. Slowly elevate your legs up in the air until your thighs are perpendicular to the floor with a slight bend at the knees. Note: Your knees and toes should be parallel to the floor as opposed to the thighs.",
-    "Move your arms from the floor and cross them so they are resting on your chest. This is the starting position.",
-    "While keeping your lower back pressed against the floor, slowly lift your torso. Remember to exhale while perform this part of the exercise.",
-    "Slowly begin to lower your torso back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, лежа на полу или гимнастическом мате спиной к поверхности. Ваши руки должны лежать вдоль тела ладонями вниз.",
+    "Перекрестите ноги: оберните одну лодыжку вокруг другой. Медленно приподнимите согнутые в коленном суставе ноги вверх так, чтобы бедра были перпендикулярны полу. Обратите внимание: колени и носки должны быть параллельны полу, а не сами бедра.",
+    "Оторвите руки от пола и скрестите их на груди. Это исходное положение.",
+    "Сохраняя поясницу прижатой к полу, медленно поднимите верхнюю часть туловища вверх. Не забывайте выдыхать во время этого движения.",
+    "Медленно опуститесь обратно в исходную позицию, выполняя вдох.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

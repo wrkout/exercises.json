@@ -1,20 +1,21 @@
 {
-  "name": "Seated Barbell Twist",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Скручивание со штангой сидя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by sitting at the end of a flat bench with a barbell placed on top of your thighs. Your feet should be shoulder width apart from each other.",
-    "Grip the bar with your palms facing down and make sure your hands are wider than shoulder width apart from each other. Begin to lift the barbell up over your head until your arms are fully extended.",
-    "Now lower the barbell behind your head until it is resting along the base of your neck. This is the starting position.",
-    "While keeping your feet and head stationary, move your waist from side to side so that your oblique muscles feel the contraction. Only move from side to side as far as your waist will allow you to go. Stretching or moving too far can cause an injury to occur. Tip: Use a slow and controlled motion.",
-    "Remember to breathe out while twisting your body to the side and in when moving back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Начните, расположившись на конце скамьи с штангой, лежащей поверх ваших бедер. Ваши ноги должны быть расположены на ширине плеч.",
+    "Возьмитесь за гриф ладонями вниз и убедитесь, что ваши руки находятся шире, чем ширина плеч друг от друга. Начинайте поднимать штангу над головой до полного выпрямления рук.",
+    "Теперь опустите штангу позади головы так, чтобы она касалась основания шеи. Это исходное положение.",
+    "Сохраняя неподвижными ноги и голову, двигайте тазом из стороны в сторону, ощущая сокращение косых мышц живота. Двигайтесь только настолько далеко, насколько позволяет ваш корпус. Чрезмерные движения могут привести к травме. Совет: используйте медленное и контролируемое движение.",
+    "Выдыхайте при повороте корпуса вбок и вдыхайте при возвращении в исходное положение.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

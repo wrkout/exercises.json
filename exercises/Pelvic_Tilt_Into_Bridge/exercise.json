@@ -1,17 +1,18 @@
 {
-  "name": "Pelvic Tilt Into Bridge",
-  "force": "static",
-  "level": "intermediate",
-  "mechanic": "compound",
+  "name": "Наклон таза в мостик",
+  "force": "статическая",
+  "level": "средний уровень",
+  "mechanic": "сложный",
   "equipment": null,
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie down with your feet on the floor, heels directly under your knees.",
-    "Lift only your tailbone to the ceiling to stretch your lower back. (Don't lift the entire spine yet.) Pull in your stomach.",
-    "To go into a bridge, lift the entire spine except the neck."
+    "Лягте на пол спиной, стопы плотно прижаты к полу, пятки расположены прямо под коленями.",
+    "Поднимите только копчик вверх для растяжения поясницы (не поднимайте позвоночник целиком). Втяните живот.",
+    "Чтобы перейти в мостик, одновременно оторвите от пола всю спину, кроме шеи."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

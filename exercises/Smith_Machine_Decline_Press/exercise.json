@@ -1,22 +1,23 @@
 {
-  "name": "Smith Machine Decline Press",
+  "name": "Жим ногами на тренажере Смита в наклоне",
   "force": null,
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Position a decline bench in the rack so that the bar will be above your chest. Load an appropriate weight and take your place on the bench.",
-    "Rotate the bar to unhook it from the rack and fully extend your arms. Your back should be slightly arched and your shoulder blades retracted. This will be your starting position.",
-    "Begin the movement by flexing your arms, lowering the bar to your chest.",
-    "Pause briefly, and then extend your arms to push the weight back to the starting position.",
-    "After completing the desired number of repetitions, rotate the bar to rack the weight."
+    "Установите скамью для жима под углом вниз в стойке так, чтобы штанга находилась над вашей грудью. Загрузите подходящий вес и примите положение на скамейке.",
+    "Поверните штангу, чтобы снять ее с держателей, полностью выпрямив руки. Ваша спина должна быть слегка прогнута, а лопатки сведены вместе. Это будет ваше исходное положение.",
+    "Начните движение, согнув руки и опуская штангу к груди.",
+    "Кратковременно задержитесь в нижней точке, затем выпрямите руки, чтобы вернуть вес в начальное положение.",
+    "После выполнения желаемого количества повторений поверните штангу обратно на держатели."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,23 +1,24 @@
 {
-  "name": "Kettlebell Dead Clean",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Гиревое тяговое выбивание с подъемом",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "lower back",
-    "quadriceps",
-    "traps"
+    "икры",
+    "ягодицы",
+    "поясница",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "Place kettlebell between your feet. To get in the starting position, push your butt back and look straight ahead.",
-    "Clean the kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
-    "Lower the kettlebell, keeping the hamstrings loaded by keeping your back straight and your butt out."
+    "Поставьте гирю между ногами. Чтобы занять исходное положение, отведите таз назад и смотрите прямо перед собой.",
+    "Выполните подъем гири к плечу (выбивку). Поднимайте гирю вверх, разгибая ноги и бедра одновременно. Вращайтесь в запястье во время подъема.",
+    "Опустите гирю вниз, сохраняя напряжение задней поверхности бедер за счет прямой спины и выпрямленного корпуса."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

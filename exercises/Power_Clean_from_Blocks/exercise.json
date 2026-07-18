@@ -1,21 +1,22 @@
 {
-  "name": "Power Clean from Blocks",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Силовой рывок с платформ",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "instructions": [
-    "With a barbell on boxes of the desired height, take a grip just outside the legs. Lower your hips with the weight focused on the heels, back straight, head facing forward, chest up, with your shoulders just in front of the bar. This will be your starting position.",
-    "Begin the first pull by driving through the heels, extending your knees. Your back angle should stay the same, and your arms should remain straight. As the bar approaches the mid-thigh position, begin extending through the hips.",
-    "In a jumping motion, accelerate by extending the hips, knees, and ankles, using speed to move the bar upward. There should be no need to actively pull through the arms to accelerate the weight. At the end of the second pull, the body should be fully extended, leaning slightly back, with the arms still extended.",
-    "As full extension is achieved, transition into the third pull by aggressively shrugging and flexing the arms with the elbows up and out. At peak extension, pull yourself under the bar far enough that it can be racked onto the shoulders, rotating your elbows under the bar as you do so. The bar should be racked onto the protracted shoulders, lightly touching the throat with the hands relaxed.",
-    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position, and complete the repetition by returning the weight to the boxes."
+    "Поместите штангу на платформы нужной высоты и возьмитесь за нее хватом чуть шире плеч. Опустите бедра, удерживая вес над пятками, спина прямая, голова смотрит вперед, грудь расправлена, а лопатки находятся непосредственно перед грифом. Это будет ваша исходная позиция.",
+    "Начинайте первый этап движения, отталкиваясь носками и разгибая колени. Угол наклона корпуса должен оставаться неизменным, руки остаются прямыми. Когда гриф достигнет уровня середины бедра, начинайте активно выпрямлять таз вперед.",
+    "Используя импульс прыжка, ускоряйтесь за счет одновременного разгибания бедер, коленей и голеностопа, используя скорость для подъема грифа вверх. Не требуется активное подтягивание руками для увеличения скорости движения веса. В конце второго этапа движение тела должно быть полностью выпрямленным с небольшим наклоном назад, при этом руки все еще прямые.",
+    "Достигнув максимального удлинения, переходите к третьему этапу: интенсивно поднимайте плечи и согните руки в локтях вверх. В момент полного разгибания подтянетесь под гриф настолько, чтобы зафиксировать его на верхней части спины (плечах), одновременно поворачивая предплечья вниз. Гриф должен лечь на верхнюю часть широчайших мышц спины, при этом руки свободно касаются грифа.",
+    "Немедленно вернитесь в исходное положение, отталкиваясь пятками и удерживая корпус вертикально с поднятыми локтями. Продолжайте движение до полного выпрямления тела, завершив повторение возвращением веса на платформы."
   ],
-  "category": "olympic weightlifting"
+  "category": "олимпийская тяжелая атлетика",
+  "aliases": []
 }

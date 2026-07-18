@@ -1,23 +1,24 @@
 {
-  "name": "Speed Box Squat",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Быстрая приседания со штангой на ящик",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Attach bands to the bar that are securely anchored near the ground. You may need to choke the bands to get adequate tension.",
-    "Use a box of an appropriate height for this exercise. Load the bar to a weight that still requires effort, but isn't so heavy that speed is compromised. Typically, that will be between 50-70% of your one rep max.",
-    "Position the bar on your upper back, shoulder blades retracted, back arched and everything tight head to toe. This will be the starting position.",
-    "Unrack the bar and position yourself in front of the box. Sit back with your hips until you are seated on the box, ensuring that you descend under control and don't crash onto the surface.",
-    "Pause briefly, and explode off of the box, extending through the hips and knees."
+    "Закрепите эластичные ленты на грифе так, чтобы они были надежно закреплены возле пола. Возможно, потребуется немного сместить ленту ближе к концам грифа для создания достаточного сопротивления.",
+    "Используйте ящик подходящей высоты для этого упражнения. Выберите вес штанги таким образом, чтобы он требовал усилий, но не был настолько тяжелым, что это повлияло бы на скорость выполнения. Обычно этот вес составляет от 50% до 70% вашего максимального веса в одном повторении.",
+    "Поместите гриф на верхнюю часть спины, сведите лопатки вместе, прогнитесь и напрягите все мышцы тела – голова, плечи, корпус, бедра. Это будет исходное положение.",
+    "Снимите штангу со стоек и встаньте перед ящиком. Опуститесь вниз, отводя таз назад, пока не сядете на ящик, контролируя движение и избегая резкого касания поверхности.",
+    "Кратковременно остановившись в нижней точке, резко выпрыгните с ящика, полностью разгибая бедра и колени."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

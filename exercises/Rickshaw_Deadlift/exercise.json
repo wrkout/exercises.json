@@ -1,23 +1,24 @@
 {
-  "name": "Rickshaw Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Рикшоу-становая тяга",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "Load the frame with the desired weight. Center yourself between the handles. You feet should be about hip width apart. Bend at the hips to grip the handles, allowing your shoulder blades to protract.",
-    "With your feet and your grip set, take a big breath and then lower your hips and flex the knees. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. As the weight comes up, pull your shoulder blades together as you drive your hips forward.",
-    "Lower the weight by bending at the hips and guiding it to the ground."
+    "Установите желаемый вес на раму. Встаньте посередине между ручками. Ваши ноги должны быть примерно на ширину бедер друг от друга. Наклонитесь в талии, чтобы захватить ручки, позволяя лопаткам немного свестись вперед.",
+    "Зафиксировав положение ног и хват, сделайте глубокий вдох, затем опустите бёдра и согните колени. Смотрите прямо перед собой, держите грудь расправленной, а спину слегка прогнутой, и начинайте отталкиваться пятками вверх, поднимая вес.",
+    "Опускайте вес вниз, сгибаясь в талии, контролируя движение."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

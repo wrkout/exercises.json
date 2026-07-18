@@ -1,22 +1,25 @@
 {
-  "name": "Deficit Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["lower back"],
+  "name": "Становая тяга с возвышения",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "поясница"
+  ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "Begin by having a platform or weight plates that you can stand on, usually 1-3 inches in height. Approach the bar so that it is centered over your feet. You feet should be about hip width apart. Bend at the hip to grip the bar at shoulder width, allowing your shoulder blades to protract. Typically, you would use an overhand grip or an over/under grip on heavier sets.",
-    "With your feet, and your grip set, take a big breath and then lower your hips and bend the knees until your shins contact the bar. Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. After the bar passes the knees, aggressively pull the bar back, pulling your shoulder blades together as you drive your hips forward into the bar.",
-    "Lower the bar by bending at the hips and guiding it to the floor."
+    "Начните, используя платформу или диски для штанги высотой от 2,5 до 7,6 сантиметров. Подходите к перекладине так, чтобы она находилась над серединой стоп. Ноги должны быть расположены на ширину бедер. Наклоняйтесь в талии и возьмитесь за перекладину хватом чуть шире плеч, позволяя лопаткам свестися вперед.",
+    "С установившейся позицией ног и хвата сделайте глубокий вдох, затем опустите бёдра и согните колени так, чтобы голени коснулись штанги. Смотрите прямо перед собой, держите грудь расправленной, спину прямой и начинайте поднимать вес за счет усилия в пятках. После того как перекладина пройдёт мимо коленей, энергично подтяните её к себе, сводя лопатки вместе и продвигая бёдра вперёд.",
+    "Опустите штангу на пол, сгибаясь только в талии."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

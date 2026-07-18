@@ -1,23 +1,24 @@
 {
-  "name": "Forward Drag with Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Выталкивание с перемещением вперед",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings",
-    "quadriceps",
-    "shoulders",
-    "triceps"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "квадрицепс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Attach a dual handled chain or rope attachment to the sled. You should be facing away from the sled, holding a handle in each hand.",
-    "Begin the movement by moving forward for one step. Leaning forward, extend through the legs and hips to move, pausing with each step to extend through the elbows, pressing your hands forward. Step forward until you return to the start position prepared to press."
+    "Закрепите цепь или канат на тренажере-санях (sled). Вы должны стоять спиной к саням, держась за ручки каждой рукой.",
+    "Начните движение одним шагом вперед. Наклонившись вперед, используйте силу ног и бедер для движения, делая паузу после каждого шага, чтобы выпрямить руки в локтях и оттолкнуть руками вперед. Сделайте шаг вперед до тех пор, пока не вернетесь к исходной позиции, готовые выполнить следующий толчок."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

@@ -1,16 +1,21 @@
 {
-  "name": "Standing Alternating Dumbbell Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["triceps"],
-  "instructions": [
-    "Stand with a dumbbell in each hand. Raise the dumbbells to your shoulders with your palms facing forward and your elbows pointed out. This will be your starting position.",
-    "Extend one arm to press the dumbbell straight up, keeping your off hand in place. Do not lean or jerk the weight during the movement.",
-    "After a brief pause, return the weight to the starting position.",
-    "Repeat for the opposite side, continuing to alternate between arms."
+  "name": "Жим гантелей стоя попеременно",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "трицепс"
+  ],
+  "instructions": [
+    "Встаньте прямо, держа по одной гантели в каждой руке. Поднимите гантели к плечам ладонями вперед и локтями развернутыми наружу - это ваша исходная позиция.",
+    "Выпрямите одну руку, чтобы поднять гантель вверх, удерживая другую руку неподвижно. Не наклоняйтесь и не рывком поднимайте вес во время движения.",
+    "Сделайте небольшую паузу в верхней точке, затем медленно опустите вес обратно в исходное положение.",
+    "Повторите то же самое для другой стороны, чередуя руки."
+  ],
+  "category": "сила",
+  "aliases": []
 }

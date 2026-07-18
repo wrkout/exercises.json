@@ -1,16 +1,24 @@
 {
-  "name": "Bench Press - Powerlifting",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["chest", "forearms", "lats", "shoulders"],
-  "instructions": [
-    "Begin by lying on the bench, getting your head beyond the bar if possible. Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement.",
-    "However wide your grip, it should cover the ring on the bar. Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart.",
-    "Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
-    "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+  "name": "Жим штанги лежа - пауэрлифтинг",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "powerlifting"
+  "secondaryMuscles": [
+    "грудь",
+    "предплечья",
+    "широчайшие мышцы спины",
+    "плечи"
+  ],
+  "instructions": [
+    "Начните, лягте на скамью таким образом, чтобы голова находилась на уровне грифа. Поставьте ноги твердо и слегка прогните спину. Используя штангу, оторвите плечи от скамьи и сведите их вместе, напрягая мышцы верхней части спины.",
+    "Используйте хват такой ширины, чтобы ваши руки захватывали кольца на штанге. Выньте штангу из стойки, не разводя при этом плечевые суставы.",
+    "Медленно опустите перекладину к нижней части грудной клетки или верхней части живота. Во время движения следите за тем, чтобы линия запястья, локтя и положения тела оставалась прямой.",
+    "В момент касания штанги торсом сделайте небольшую паузу, а затем резко выжмите ее вверх с максимальным усилием. Локти должны быть прижаты к телу."
+  ],
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

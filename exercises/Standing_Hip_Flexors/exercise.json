@@ -1,16 +1,17 @@
 {
-  "name": "Standing Hip Flexors",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Разгибание бедра стоя",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
-    "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
+    "Встаньте прямо, спина должна быть прямой, левая нога немного впереди правой.",
+    "Согните оба колена и оторвите пятку от пола (правой ноги), одновременно продвигая правый таз вперед. В этом положении сложно добиться глубокой растяжки из-за того, что трудно расслабить мышцу сгибателя бедра и при этом стоять на ней. Повторите упражнение для другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

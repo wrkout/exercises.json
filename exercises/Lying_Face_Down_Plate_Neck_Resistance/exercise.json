@@ -1,18 +1,19 @@
 {
-  "name": "Lying Face Down Plate Neck Resistance",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "other",
+  "name": "Упражнение на гантели/блины лежа, с сопротивлением для шеи",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "другое",
   "primaryMuscles": [
-    "neck"
+    "шея"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie face down with your whole body straight on a flat bench while holding a weight plate behind your head. Tip: You will need to position yourself so that your shoulders are slightly above the end of a flat bench in order for the upper chest, neck and face to be off the bench. This will be your starting position.",
-    "While keeping the plate secure on the back of your head slowly lower your head (as in saying \"yes\") as you breathe in.",
-    "Raise your head back up to the starting position in a semi-circular motion as you breathe out. Hold the contraction for a second.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте лицом вниз на скамью так, чтобы все тело было прямой линией. Держите вес (гантель или блину) за головой. Важно: вам может потребоваться расположиться таким образом, чтобы ваши плечи немного выступали над краем скамейки, а верхняя часть груди, шея и лицо находились вне поверхности скамьи. Это будет ваша исходная позиция.",
+    "Медленно опускайте голову вниз (как будто киваете), делая вдох, при этом удерживая вес на задней части головы.",
+    "Поднимите голову обратно в начальное положение полукруговым движением, выдыхая. Задержитесь в верхней точке на секунду.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

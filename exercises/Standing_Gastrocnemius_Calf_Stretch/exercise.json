@@ -1,19 +1,20 @@
 {
-  "name": "Standing Gastrocnemius Calf Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка икроножной мышцы стоя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Place your right heel on a step with your knee extended and lean forward to grab your right toe with your right hand. Your left knee should be slightly bent and your back should be straight.",
-    "Support your weight on your left leg and place your left hand on your left thigh.",
-    "Pull your right toes toward your knee until you feel a stretch in your calf."
+    "Поставьте правую пятку на ступеньку, выпрямив колено. Наклонитесь вперед, чтобы правой рукой дотянуться пальцев ноги. Левое колено должно быть слегка согнуто, спина прямая.",
+    "Перенесите вес тела на левую ногу и поставьте левую руку на бедро.",
+    "Потяните пальцы ног к колену, пока не почувствуете растяжение в мышце."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

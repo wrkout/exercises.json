@@ -1,16 +1,22 @@
 {
-  "name": "Single-Arm Linear Jammer",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["chest", "triceps"],
-  "instructions": [
-    "Position a bar into a landmine or securely anchor it in a corner. Load the bar to an appropriate weight.",
-    "Raise the bar from the floor, taking it to your shoulders with one or both hands. Adopt a wide stance. This will be your starting position.",
-    "Perform the movement by extending the elbow, pressing the weight up. Move explosively, extending the hips and knees fully to produce maximal force.",
-    "Return to the starting position."
+  "name": "Однорукий линейный джеммер",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "грудь",
+    "трицепс"
+  ],
+  "instructions": [
+    "Установите штангу в специальную конструкцию (landmine) или надежно закрепите ее в углу. Загрузите на штангу подходящий вес.",
+    "Поднимите штангу с пола, расположив её у плеч одной или обеими руками. Примите широкую стойку. Это будет ваша исходная позиция.",
+    "Выполните движение, выпрямляя руку в локте и поднимая вес вверх. Двигайтесь взрывно, полностью разгибая бедра и колени для максимальной отдачи энергии.",
+    "Вернитесь в исходную позицию."
+  ],
+  "category": "сила",
+  "aliases": []
 }

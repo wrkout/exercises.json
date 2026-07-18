@@ -1,21 +1,22 @@
 {
-  "name": "Bent Over Two-Dumbbell Row With Palms In",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Наклон с двумя гантелями, ладони внутрь",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "lats"
+    "бицепс",
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "With a dumbbell in each hand (palms facing each other), bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The weights should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
-    "While keeping the torso stationary, lift the dumbbells to your side as you breathe out, squeezing your shoulder blades together. On the top contracted position, squeeze the back muscles and hold for a second.",
-    "Slowly lower the weight again to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите по одной гантели в каждую руку (ладонями друг к другу), слегка согните колени и наклонитесь вперед, прогибаясь в талии, сохраняя прямую спину до тех пор, пока ваше тело почти не станет параллельным полу. Совет: Следите за тем, чтобы голова оставалась поднятой. Гантели должны висеть прямо перед вами при этом положении рук перпендикулярно к полу и вашему торсу. Это ваша исходная позиция.",
+    "Сохраняя неподвижность корпуса, поднимите гантели в стороны на выдохе, сводя лопатки вместе. В верхней точке сокращения максимально напрягите мышцы спины и удерживайте это положение одну секунду.",
+    "Медленно опустите вес обратно в исходное положение на вдохе.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

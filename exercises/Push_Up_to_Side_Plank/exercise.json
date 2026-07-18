@@ -1,23 +1,24 @@
 {
-  "name": "Push Up to Side Plank",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Отжимание с переходом в боковую планку",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "shoulders",
-    "triceps"
+    "пресс",
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Get into pushup position on the toes with your hands just outside of shoulder width.",
-    "Perform a pushup by allowing the elbows to flex. As you descend, keep your body straight.",
-    "Do one pushup and as you come up, shift your weight on the left side of the body, twist to the side while bringing the right arm up towards the ceiling in a side plank.",
-    "Lower the arm back to the floor for another pushup and then twist to the other side.",
-    "Repeat the series, alternating each side, for 10 or more reps."
+    "Встаньте на носки и примите положение для отжимания. Руки расположите чуть шире плеч.",
+    "Выполните отжимание, согнув локти. Во время опускания держите тело прямым.",
+    "Сделайте одно отжимание, а затем перенесите вес тела влево, поворачиваясь вбок и поднимая правую руку вверх для выполнения боковой планки.",
+    "Опустите поднятую руку обратно на пол для следующего отжимания, после чего повернитесь на другую сторону.",
+    "Повторяйте этот комплекс упражнений, чередуя стороны, 10 или более раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

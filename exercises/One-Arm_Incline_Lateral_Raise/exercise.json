@@ -1,20 +1,21 @@
 {
-  "name": "One-Arm Incline Lateral Raise",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "name": "Разведение гантелей в наклоне одной рукой",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie down sideways on an incline bench press with a dumbbell in the hand. Make sure the shoulder is pressing against the incline bench and the arm is lying across your body with the palm around your navel.",
-    "Hold a dumbbell in your uppermost arm while keeping it extended in front of you parallel to the floor. This is your starting position.",
-    "While keeping the dumbbell parallel to the floor at all times, perform a lateral raise. Your arm should travel straight up until it is pointing at the ceiling. Tip: Exhale as you perform this movement. Hold the dumbbell in the position and feel the contraction in the shoulders for a second.",
-    "While inhaling lower the weight across your body back into the starting position.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "Switch arms and repeat the movement."
+    "Ляг боком на скамью с регулируемым углом, удерживая гантель в руке. Убедитесь, что плечо прижато к спинке скамейки, а рука лежит поперек тела ладонью внутрь.",
+    "Удерживайте гантель вытянутой рукой перед собой на уровне пола. Это ваше исходное положение.",
+    "Сохраняя параллельность полу, выполняйте разведение руки в сторону. Рука должна двигаться вверх прямолинейно до тех пор, пока не окажется направлена к потолку. Совет: Выдыхайте во время выполнения движения. Задержитесь на секунду и почувствуйте сокращение мышц плеча.",
+    "Вдохните и медленно опустите вес обратно в исходное положение вдоль тела.",
+    "Повторите упражнение необходимое количество раз.",
+    "Смените руку и повторите движение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

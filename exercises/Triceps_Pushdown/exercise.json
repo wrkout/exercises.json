@@ -1,17 +1,20 @@
 {
-  "name": "Triceps Pushdown",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["triceps"],
+  "name": "Разгибание рук на трицепс с канатом/грифом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "трицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach a straight or angled bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
-    "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. This is your starting position.",
-    "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
-    "After a second hold at the contracted position, bring the bar slowly up to the starting point. Breathe in as you perform this step.",
-    "Repeat for the recommended amount of repetitions."
+    "Прикрепите прямой или изогнутый гриф к верхнему блоку и возьмитесь за него хватом сверху (ладони вниз) на ширине плеч.",
+    "Встаньте прямо, спина ровная, слегка наклоните корпус вперед. Приблизьте руки к телу так, чтобы они были перпендикулярны полу. Предплечья должны быть направлены вверх в сторону блока. Это ваше исходное положение.",
+    "Используйте мышцы трицепса, опустите гриф вниз до касания передней поверхности бедер и полностью выпрямите руки (они также остаются перпендикулярными полу). Верхняя часть рук должна оставаться неподвижной у тела, двигаются только предплечья. Выдохните во время этого движения.",
+    "Задержитесь на секунду в максимально сокращенном положении, затем медленно поднимите гриф обратно в исходное положение. Вдыхайте при этом движении.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

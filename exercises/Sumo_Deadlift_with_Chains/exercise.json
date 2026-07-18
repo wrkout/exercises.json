@@ -1,26 +1,29 @@
 {
-  "name": "Sumo Deadlift with Chains",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["hamstrings"],
+  "name": "Становая тяга сумо с цепями",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
+  ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "forearms",
-    "glutes",
-    "lower back",
-    "middle back",
-    "quadriceps",
-    "traps"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "предплечья",
+    "ягодицы",
+    "поясница",
+    "средняя часть спины",
+    "квадрицепс",
+    "трапеции"
   ],
   "instructions": [
-    "You can attach the chains to the sleeves of the bar, or just drape the middle over the bar so there is a greater weight increase as you lift. Attempt to keep the ends of the chains away from the plates so you don't hit them when you lower the weight.",
-    "Begin with a bar loaded on the ground. Approach the bar so that the bar intersects the middle of the feet. The feet should be set very wide, near the collars. Bend at the hips to grip the bar. The arms should be directly below the shoulders, inside the legs, and you can use a pronated grip, a mixed grip, or hook grip. Relax the shoulders, which in effect lengthens your arms.",
-    "Take a breath, and then lower your hips, looking forward with your head with your chest up. Drive through the floor, spreading your feet apart, with your weight on the back half of your feet. Extend through the hips and knees.",
-    "As the bar passes through the knees, lean back and drive the hips into the bar, pulling your shoulder blades together.",
-    "Return the weight to the ground by bending at the hips and controlling the weight on the way down."
+    "Цепи можно прикрепить к концам штанги или просто положить посередине, чтобы вес увеличивался по мере подъема. Старайтесь держать концы цепей подальше от блинов, чтобы не задеть их во время опускания.",
+    "Начните с загруженной штангой на полу. Подходите к штанге так, чтобы она находилась над серединой стоп. Ноги должны быть расставлены очень широко, почти у ограничителей дисков. Наклоняйтесь в бедрах и возьмитесь за гриф. Руки должны находиться прямо под плечами, внутри ног; можно использовать прямой хват, смешанный хват или «крючковый» хват. Расслабьте плечи, что визуально удлинит ваши руки.",
+    "Сделайте глубокий вдох, затем опустите бедра вниз, смотрите вперед и держите грудь поднятой. Отталкивайтесь от пола всей стопой, разводя ноги в стороны; вес должен быть смещен на заднюю часть ступней. Выпрямитесь в тазобедренных суставах и коленях.",
+    "Когда штанга проходит мимо коленей, слегка отклоните корпус назад и подтяните бедра к грифе, сводя лопатки вместе.",
+    "Опустите вес обратно на пол, сгибаясь в бедрах и контролируя движение вниз."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

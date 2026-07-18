@@ -1,19 +1,20 @@
 {
-  "name": "One-Arm Kettlebell Floor Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Жим гири одной рукой от пола",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Lie on the floor holding a kettlebell with one hand, with your upper arm supported by the floor. The palm should be facing in.",
-    "Press the kettlebell straight up toward the ceiling, rotating your wrist.",
-    "Lower the kettlebell back to the starting position and repeat."
+    "Лягте на пол, держа в руке гирю. Верхняя часть руки должна опираться о поверхность.",
+    "Выжмите гирю вверх к потолку, поворачивая кисть ладонью внутрь.",
+    "Опустите гирю обратно в исходное положение и повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

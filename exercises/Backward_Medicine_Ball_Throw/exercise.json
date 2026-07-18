@@ -1,18 +1,22 @@
 {
-  "name": "Backward Medicine Ball Throw",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Бросок медицинского мяча назад",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "This exercise is best done with a partner. If you lack a partner, the ball can be thrown and retrieved or thrown against a wall.",
-    "Begin standing a few meters in front of your partner, both facing the same direction. Begin holding the ball between your legs.",
-    "Squat down and then forcefully reverse direction, coming to full extension and you toss the ball over your head to your partner.",
-    "Your partner can then roll the ball back to you. Repeat for the desired number of repetitions."
+    "Это упражнение лучше всего выполнять с напарником. Если партнера нет, можно бросать мяч в стену или использовать способ возврата самостоятельно.",
+    "Встаньте за несколько метров перед вашим партнером; оба должны стоять лицом в одну сторону. Начните удерживать мяч между ног.",
+    "Присядьте вниз, затем резко смените направление движения: выпрямитесь и мощным движением бросьте мяч через голову напарнику.",
+    "Затем ваш партнер может перекатить или вернуть мяч вам обратно. Повторяйте упражнение нужное количество раз."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": [
+    "Бросок медбола назад",
+    "Медбол за спину"
+  ]
 }

@@ -1,19 +1,20 @@
 {
-  "name": "Standing Dumbbell Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим стоя с гантелями",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Standing with your feet shoulder width apart, take a dumbbell in each hand. Raise the dumbbells to head height, the elbows out and about 90 degrees. This will be your starting position.",
-    "Maintaining strict technique with no leg drive or leaning back, extend through the elbow to raise the weights together directly above your head.",
-    "Pause, and slowly return the weight to the starting position."
+    "Встаньте, ноги на ширине плеч, возьмите по однойгантели в каждую руку. Поднимите гантели до уровня головы, локти слегка разведены и согнуты примерно под углом 90 градусов. Это будет ваша исходная позиция.",
+    "Сохраняя правильную технику без рывков ногами или прогиба спины, выпрямите руки в локтях, поднимая гантели одновременно вверх над головой.",
+    "Задержитесь на мгновение и медленно опустите вес обратно в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,22 +1,23 @@
 {
-  "name": "Standing Long Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Прыжок в длину стоя",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "This drill is best done in sand or other soft landing surface. Ensure that you are able to measure distance. Stand in a partial squat stance with feet shoulder width apart.",
-    "Utilizing a big arm swing and a countermovement of the legs, jump forward as far as you can.",
-    "Attempt to land with your feet out in front you, reaching as far as possible with your legs.",
-    "Measure the distance from your landing point to the starting point and track results."
+    "Это упражнение лучше всего выполнять на песке или другой мягкой поверхности. Убедитесь, что вы можете измерить расстояние. Встаньте в полуприсед с ногами, расставленными на ширине плеч.",
+    "Используя широкий мах руками и противодвижение ног, прыгните вперед как можно дальше.",
+    "Попытайтесь приземлиться стопами немного позади вас, максимально вытягивая ноги вперёд.",
+    "Измерьте расстояние от точки вашего приземления до начальной позиции и записывайте результаты."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

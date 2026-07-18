@@ -1,19 +1,20 @@
 {
-  "name": "The Straddle",
-  "force": "static",
-  "level": "beginner",
+  "name": "Разведение ног сидя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "adductors",
-    "calves"
+    "приводящие мышцы",
+    "икры"
   ],
   "instructions": [
-    "Begin in a seated, upright position. Start by extending your legs in front of you in a V.",
-    "With your hands on the floor, lean forward as far as possible. Hold for 10 to 20 seconds."
+    "Начните в положении сидя прямо на полу или скамье. Расставьте ноги перед собой как можно шире, образуя букву V.",
+    "Опустите руки к полу и наклоняйтесь вперед настолько глубоко, насколько это возможно. Задержитесь в этом положении от 10 до 20 секунд."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

@@ -1,19 +1,20 @@
 {
-  "name": "Kettlebell Seated Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
+  "name": "Жим гири сидя",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "instructions": [
-    "Sit on the floor and spread your legs out comfortably.",
-    "Clean one kettlebell to your shoulder.",
-    "Press the kettlebell up and out until it is locked out overhead. Return to the starting position."
+    "Сядьте на пол, широко расставив ноги для удобства.",
+    "Поднимите одну гирю к плечу (выполните жимовую тягу).",
+    "Выжмите гирю вверх и в стороны до полного выпрямления руки. Вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

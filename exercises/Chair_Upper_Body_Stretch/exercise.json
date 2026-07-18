@@ -1,19 +1,20 @@
 {
-  "name": "Chair Upper Body Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка верхней части тела на стуле",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "chest"
+    "бицепс",
+    "грудь"
   ],
   "instructions": [
-    "Sit on the edge of a chair, gripping the back of it.",
-    "Straighten your arms, keeping your back straight, and pull your upper body forward so you feel a stretch. Hold for 20-30 seconds."
+    "Сядьте на край стула и возьмитесь за спинку.",
+    "Выпрямите руки, держите спину прямой и наклоните корпус вперед так, чтобы почувствовать растяжение. Удерживайте положение в течение 20–30 секунд."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

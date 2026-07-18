@@ -1,19 +1,20 @@
 {
-  "name": "Cable Incline Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Разгибание трицепса на блоке, лежа под углом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
-    "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.",
-    "Keeping the upper arms stationary, extend the arms as you flex the triceps. Breathe out during this portion of the movement and hold the contraction for a second.",
-    "Slowly go back to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Лягте на скамью с наклоном спин-сайдом к тренажеру верхнего блока. На блок должен быть установлен прямой гриф.",
+    "Возьмитесь за прямой гриф обеими руками хватом сверху (ладони вниз), держа руки близко друг к другу (ширина хвата должна быть меньше ширины плеч) и держите локти прижатыми к телу. Ваши верхние отделы рук должны образовывать угол примерно 25 градусов относительно пола.",
+    "Сохраняя неподвижность верхней части тела, выпрямите руки в локтевых суставах, напрягая трицепс. Выдохните во время этого движения и задержитесь на секунду в конечной точке.",
+    "Медленно вернитесь в исходное положение.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

@@ -1,11 +1,19 @@
 {
-  "name": "One-Arm Kettlebell Swings",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["hamstrings"],
-  "secondaryMuscles": ["calves", "glutes", "lower back", "shoulders"],
+  "name": "Махи гирей одной рукой",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "мышцы задней поверхности бедра"
+  ],
+  "secondaryMuscles": [
+    "икры",
+    "ягодицы",
+    "поясница",
+    "плечи"
+  ],
   "instructions": [],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

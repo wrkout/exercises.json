@@ -1,21 +1,24 @@
 {
-  "name": "Kneeling Cable Crunch With Alternating Oblique Twists",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["abdominals"],
+  "name": "Скручивания на коленях с тросом и попеременными поворотами в стороны",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect a rope attachment to a high pulley cable and position a mat on the floor in front of it.",
-    "Grab the rope with both hands and kneel approximately two feet back from the tower.",
-    "Position the rope behind your head with your hands by your ears.",
-    "Keep your hands in the same place, contract your abs and pull downward on the rope in a crunching movement until your elbows reach your knees.",
-    "Pause briefly at the bottom and rise up in a slow and controlled manner until you reach the starting position.",
-    "Repeat the same downward movement until you're halfway down, at which time you'll begin rotating one of your elbows to the opposite knee.",
-    "Again, pause briefly at the bottom and rise up in a slow and controlled manner until you reach the starting position.",
-    "Repeat the same movement as before, but alternate the other elbow to the opposite knee.",
-    "Continue this series of movements to failure."
+    "Подсоедините веревочную рукоятку к верхнему блоку тренажера. Положите мат или полотенце на пол перед ним.",
+    "Возьмитесь за рукоятки обеими руками, встаньте на колени примерно в полуметре от стойки тренажера.",
+    "Поместите веревку позади головы так, чтобы ваши руки были у ваших ушей.",
+    "Сохраняя положение рук неизменным, напрягите мышцы пресса и опускайте рукоятку вниз скручивающим движением до тех пор, пока локти не окажутся примерно на уровне коленей.",
+    "Кратковременно задержитесь в нижней точке, затем медленно поднимитесь обратно в исходное положение.",
+    "Повторите то же самое движение вниз и когда вы достигнете середины амплитуды движения, начните поворачивать один из локтей к противоположному колену.",
+    "Снова кратко задержитесь внизу, а затем плавно вернитесь в начальное положение.",
+    "Выполняйте упражнение так же, как раньше, но попеременно направляя каждый раз другой локоть к противоположному колену.",
+    "Продолжайте выполнять серию движений до тех пор, пока не почувствуете усталость."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

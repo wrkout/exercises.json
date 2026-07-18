@@ -1,22 +1,23 @@
 {
-  "name": "Weighted Sissy Squat",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Приседание «сидя» с отягощением",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Standing upright, with feet at shoulder width and toes raised, use one hand to hold onto the beams of a squat rack and the opposite arm to hold a plate on top of your chest. This is your starting position.",
-    "As you use one arm to hold yourself, bend at the knees and slowly lower your torso toward the ground by bringing your pelvis and knees forward. Inhale as you go down and stop when your upper and lower legs almost create a 90-degree angle. Hold the stretch position for a second.",
-    "After your one second hold, use your thigh muscles to bring your torso back up to the starting position. Exhale as you move up.",
-    "Repeat for the recommended amount of times."
+    "Встаньте прямо, ноги на ширине плеч, носки слегка приподняты. Одной рукой упритесь в стойки тренажера для жима стоя (или используйте другую устойчивую опору), а другой держите блины или гантель над грудью – это ваша исходная позиция.",
+    "Удерживая равновесие одной рукой, медленно сгибайтесь в коленях и опускайте корпус к полу, продвигая таз вперед. Вдохните при этом движении и остановитесь, когда ваши верхняя и нижняя части ног почти образуют прямой угол (90 градусов). Зафиксируйте это положение на секунду.",
+    "Затем используйте мышцы бедер, чтобы вернуть тело в исходное вертикальное положение. Выдыхайте во время подъема.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

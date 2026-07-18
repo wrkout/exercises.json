@@ -1,20 +1,21 @@
 {
-  "name": "Walking, Treadmill",
+  "name": "Ходьба на тренажере.",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "machine",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "calves",
-    "glutes",
-    "hamstrings"
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
-    "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than walking outside. When walking, you should move at a moderate to fast pace, not a leisurely one. Being an activity of lower intensity, walking doesn't burn as many calories as some other activities, but still provides great benefit. A 150 lb person will burn about 175 calories walking 4 miles per hour for 30 minutes, compared to 450 calories running twice as fast. Maintain proper posture as you walk, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+    "Для начала поднимитесь на тренажер, выберите нужную опцию в меню. Большинство тренажеров имеют ручной режим или позволяют выбрать программу тренировки. Обычно можно ввести свой возраст и вес для приблизительной оценки количества сожженных калорий во время упражнения. Уровень наклона регулируется для изменения интенсивности нагрузки.",
+    "Беговые тренажеры удобны, оказывают положительное влияние на сердечно-сосудистую систему и обычно создают меньшую нагрузку по сравнению с ходьбой под открытым воздухом. Во время занятий старайтесь двигаться в умеренном или быстром темпе, а не медленно. Ходьба – это вид активности низкой интенсивности, поэтому она позволяет тратить меньше калорий, чем некоторые другие упражнения, но при этом приносит значительную пользу для здоровья. Человек весом 68 килограмм (150 фунтов) сожжет около 175 калорий за 30 минут ходьбы на скорости примерно 6,4 километра в час (4 мили), по сравнению с 450 калориями при беге вдвое быстрее. Следите за правильной осанкой во время занятий и держитесь за поручни только тогда, когда это необходимо, например, чтобы спрыгнуть или проверить свой пульс."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

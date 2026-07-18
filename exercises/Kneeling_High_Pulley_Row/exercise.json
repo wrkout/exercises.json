@@ -1,15 +1,21 @@
 {
-  "name": "Kneeling High Pulley Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
-  "primaryMuscles": ["lats"],
-  "secondaryMuscles": ["biceps", "middle back"],
-  "instructions": [
-    "Select the appropriate weight using a pulley that is above your head. Attach a rope to the cable and kneel a couple of feet away, holding the rope out in front of you with both arms extended. This will be your starting position.",
-    "Initiate the movement by flexing the elbows and fully retracting your shoulders, pulling the rope toward your upper chest with your elbows out.",
-    "After pausing briefly, slowly return to the starting position."
+  "name": "Тяга верхнего блока к коленям стоя на коленях",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "широчайшие мышцы спины"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "бицепс",
+    "средняя часть спины"
+  ],
+  "instructions": [
+    "Выберите подходящий вес и установите блок над головой. Прикрепите рукоятку (трос) к кабелю, встаньте на колени в нескольких шагах от тренажера, вытянув руки вперед с тросом между ними. Это будет ваше исходное положение.",
+    "Начните движение, согнув локти и максимально сведя плечи вместе, подтягивая рукоятку (трос) к верхней части груди при этом удерживайте предплечья близко друг к другу.",
+    "После короткой паузы медленно вернитесь в исходную позицию."
+  ],
+  "category": "сила",
+  "aliases": []
 }

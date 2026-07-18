@@ -1,17 +1,23 @@
 {
-  "name": "Hyperextensions With No Hyperextension Bench",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "body only",
-  "primaryMuscles": ["lower back"],
-  "secondaryMuscles": ["glutes", "hamstrings"],
-  "instructions": [
-    "With someone holding down your legs, slide yourself down to the edge a flat bench until your hips hang off the end of the bench. Tip: Your entire upper body should be hanging down towards the floor. Also, you will be in the same position as if you were on a hyperextension bench but the range of motion will be shorter due to the height of the flat bench vs. that of the hyperextension bench.",
-    "With your body straight, cross your arms in front of you (my preference) or behind your head. This will be your starting position. Tip: You can also hold a weight plate for extra resistance in front of you under your crossed arms.",
-    "Start bending forward slowly at the waist as far as you can while keeping your back flat. Inhale as you perform this movement. Keep moving forward until you almost touch the floor or you feel a nice stretch on the hamstrings (whichever comes first). Tip: Never round the back as you perform this exercise.",
-    "Slowly raise your torso back to the initial position as you exhale. Tip: Avoid the temptation to arch your back past a straight line. Also, do not swing the torso at any time in order to protect the back from injury.",
-    "Repeat for the recommended amount of repetitions."
+  "name": "Гиперэкстензии без специальной скамьи",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
+  "primaryMuscles": [
+    "поясница"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "ягодицы",
+    "мышцы задней поверхности бедра"
+  ],
+  "instructions": [
+    "Найдите человека, который будет удерживать ваши ноги. Медленно опуститесь на край ровной лавки так, чтобы бедра выступали за ее конец. Ваше тело должно быть направлено вниз к полу. Положение тела аналогично выполнению гиперэкстензий со специальной скамьи, но амплитуда движения может быть меньше из-за высоты обычной лавки.",
+    "Выпрямитесь в исходном положении и скрестите руки перед собой (это мой предпочтительный вариант) или за головой. Это будет ваша стартовая позиция. Вы также можете держать штангу для дополнительной нагрузки, удерживая ее под перекрещенными руками.",
+    "Медленно наклоняйтесь вперед от талии настолько далеко, насколько это возможно, сохраняя спину прямой. Вдохните во время этого движения. Продолжайте движение до тех пор, пока почти не коснетесь пола или почувствуете растяжение в мышцах задней поверхности бедра (выберите то, что произойдет раньше). Не сгибайте спину при выполнении упражнения.",
+    "Медленно поднимите туловище обратно в исходное положение на выдохе. Избегайте чрезмерного прогибания поясницы за пределы прямой линии. Также не раскачивайте тело, чтобы избежать травм спины.",
+    "Повторите необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

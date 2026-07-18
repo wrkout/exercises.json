@@ -1,16 +1,23 @@
 {
-  "name": "Bench Press with Chains",
-  "force": "push",
-  "level": "expert",
-  "mechanic": "compound",
-  "equipment": "barbell",
-  "primaryMuscles": ["triceps"],
-  "secondaryMuscles": ["chest", "lats", "shoulders"],
-  "instructions": [
-    "Adjust the leader chain, shortening it to the desired length.Place the chains on the sleeves of the bar.",
-    "Lying on the bench, get your head beyond the bar if possible. Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement. However wide your grip, it should cover the ring on the bar.",
-    "Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart. Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
-    "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+  "name": "Жим штанги лежа с цепями",
+  "force": "сжатие",
+  "level": "эксперт",
+  "mechanic": "сложный",
+  "equipment": "штанга",
+  "primaryMuscles": [
+    "трицепс"
   ],
-  "category": "powerlifting"
+  "secondaryMuscles": [
+    "грудь",
+    "широчайшие мышцы спины",
+    "плечи"
+  ],
+  "instructions": [
+    "Отрегулируйте ведущую цепочку, укоротив ее до желаемой длины.\nПоместите цепи на грифы штангы.",
+    "Лягте на скамью так, чтобы голова находилась как можно дальше от штанги. Поставьте ноги под себя и проаркируйтесь в спине. Используйте штангу для поддержки своего веса, оторвите плечи от скамьи и сведите лопатки вместе. Напрягите трапециевидные мышцы ногами, чтобы плотнее прижать их к скамейке. Сохраняйте это напряженное положение тела на протяжении всего упражнения.\nНезависимо от ширины хвата, он должен захватывать кольцо на штанге.",
+    "Выньте штангу из стойки, не разводя плечи. Сфокусируйтесь на том, чтобы сжимать штангу и пытаться разорвать ее руками. Опустите штангу к нижней части груди или верхнему животу.\nВ течение всего движения рука, запястье и локоть должны находиться в одной линии.",
+    "Паузайте, когда гриф касается вашего торса, а затем вытолкните его вверх с максимальной силой. Локти должны быть прижаты к телу до полного разгибания."
+  ],
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

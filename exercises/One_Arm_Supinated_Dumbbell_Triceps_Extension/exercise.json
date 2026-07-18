@@ -1,19 +1,22 @@
 {
-  "name": "One Arm Supinated Dumbbell Triceps Extension",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["triceps"],
+  "name": "Разгибание трицепса с одной рукой на скамье, используя гантель",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "трицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Lie flat on a bench while holding a dumbbell at arms length. Your arm should be perpendicular to your body. The palm of your hand should be facing towards your face as a supinated grip is required to perform this exercise.",
-    "Place your non lifting hand on your bicep for support.",
-    "Slowly begin to lower the dumbbell down as you breathe in.",
-    "Then, begin lifting the dumbbell upward as you contract the triceps. Remember to breathe out during the concentric (lifting part of the exercise).",
-    "Repeat until you have performed your set repetitions.",
-    "Switch arms and repeat the movement.",
-    "Switch arms again and repeat the movement."
+    "Лягте плашмя на скамью, держа в руке гантель. Ваша рука должна быть перпендикулярна телу. Ладонь руки направлена вверх (к лицу), так как для выполнения этого упражнения требуется супинированный хват.",
+    "Поставьте руку без нагрузки на бицепс для поддержки.",
+    "Медленно опускайте гантель вниз, делая вдох.",
+    "Затем медленно поднимайте гантель вверх, напрягая трицепс. Выдыхайте во время подъема (концентрической фазы упражнения).",
+    "Повторяйте до выполнения заданного количества повторений.",
+    "Переключитесь на другую руку и выполните то же движение.",
+    "Снова переключитесь на первую сторону и повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

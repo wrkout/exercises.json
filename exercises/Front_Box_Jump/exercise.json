@@ -1,24 +1,25 @@
 {
-  "name": "Front Box Jump",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Выпрыгивание на платформу спереди",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "quadriceps"
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "квадрицепс"
   ],
   "instructions": [
-    "Begin with a box of an appropriate height 1-2 feet in front of you. Stand with your feet should width apart. This will be your starting position.",
-    "Perform a short squat in preparation for jumping, swinging your arms behind you.",
-    "Rebound out of this position, extending through the hips, knees, and ankles to jump as high as possible. Swing your arms forward and up.",
-    "Land on the box with the knees bent, absorbing the impact through the legs. You can jump from the box back to the ground, or preferably step down one leg at a time."
+    "Начните перед ящиком (платформой) подходящей высоты – от 30 до 60 сантиметров. Встаньте, ноги расставлены примерно на ширину плеч. Это ваша исходная позиция.",
+    "Выполните короткий присед в качестве подготовки к прыжку, отведя руки назад.",
+    "Оттолкнетесь вверх из этого положения, максимально выпрямляя бедра, колени и голеностопы для максимальной высоты прыжка. Одновременно двигайте руками вперед и вверх.",
+    "Приземлитесь на платформу с согнутыми коленями, смягчая удар ногами."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

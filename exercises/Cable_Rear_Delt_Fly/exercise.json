@@ -1,18 +1,19 @@
 {
-  "name": "Cable Rear Delt Fly",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Тяга кабеля к задним дельтам",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Adjust the pulleys to the appropriate height and adjust the weight. The pulleys should be above your head.",
-    "Grab the left pulley with your right hand and the right pulley with your left hand, crossing them in front of you. This will be your starting position.",
-    "Initiate the movement by moving your arms back and outward, keeping your arms straight as you execute the movement.",
-    "Pause at the end of the motion before returning the handles to the start position."
+    "Отрегулируйте высоту блоков и выберите вес. Блоки должны находиться над головой.",
+    "Возьмите левый блок правой рукой, а правый блок - левой рукой, перекрестив руки перед собой. Это будет ваше исходное положение.",
+    "Начните движение, отводя руки назад и в стороны, сохраняя их прямыми во время выполнения упражнения.",
+    "Задержитесь на пике амплитуды движения, прежде чем вернуть рукоятки обратно в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

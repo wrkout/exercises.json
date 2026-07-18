@@ -1,24 +1,25 @@
 {
-  "name": "Standing Cable Lift",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Тяга тросом стоя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "instructions": [
-    "Connect a standard handle on a tower, and move the cable to the lowest pulley position.",
-    "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
-    "With your feet positioned shoulder width apart, squat down and grab the handle with both hands. Your arms should still be fully extended.",
-    "In one motion, pull the handle up and across your body until your arms are in a fully-extended position above your head.",
-    "Keep your back straight and your arms close to your body as you pivot your back foot and straighten your legs to get a full range of motion.",
-    "Retract your arms and then your body. Return to the neutral position in a slow and controlled manner.",
-    "Repeat to failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+    "Подсоедините стандартную рукоятку к блочному тренажеру, переместите кабель в нижнее положение блока.",
+    "Повернитесь боком к блоковому тренажеру и возьмитесь за рукоятку одной рукой. Отодвиньтесь от тренажера на расстояние примерно равное длине вашей руки, чтобы почувствовать напряжение троса. Ваша вытянутая рука должна быть направлена вдоль кабеля.",
+    "Встаньте с ногами на ширину плеч и согнитесь в коленях, одновременно взявшись за рукоятку обеими руками. Ваши руки должны оставаться полностью прямыми.",
+    "Одним движением поднимите рукоятку вверх и через тело до тех пор, пока ваши руки не окажутся максимально вытянутыми над головой.",
+    "Держите спину прямой и держите руки близко к телу, одновременно поворачивая заднюю ногу и разгибая ноги для достижения максимальной амплитуды движения.",
+    "Согните руки и затем корпус. Вернитесь в исходное положение медленно и контролируемо.",
+    "Повторяйте упражнение до отказа.",
+    "Затем измените позицию и повторите ту же последовательность движений на другую сторону."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

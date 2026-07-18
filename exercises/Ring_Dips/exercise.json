@@ -1,21 +1,22 @@
 {
-  "name": "Ring Dips",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Отжимания на кольцах",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "Grip a ring in each hand, and then take a small jump to help you get into the starting position with your arms locked out.",
-    "Begin by flexing the elbow, lowering your body until your arms break 90 degrees. Avoid swinging, and maintain good posture throughout the descent.",
-    "Reverse the motion by extending the elbow, pushing yourself back up into the starting position.",
-    "Repeat for the desired number of repetitions."
+    "Возьмитесь за каждое кольцо руками и сделайте небольшой прыжок, чтобы встать в исходное положение с выпрямленными руками.",
+    "Начните движение, согнув руки в локтях и опуская тело до тех пор, пока угол между предплечьем и плечом не станет 90 градусов. Избегайте раскачиваний и поддерживайте правильную осанку во время опускания.",
+    "Выполняйте обратное действие: выпрямите руки в локтях, отталкиваясь вверх до исходного положения.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

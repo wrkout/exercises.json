@@ -1,21 +1,22 @@
 {
-  "name": "Battling Ropes",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Тренировка с боксерскими веревками",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest",
-    "forearms"
+    "грудь",
+    "предплечья"
   ],
   "instructions": [
-    "For this exercise you will need a heavy rope anchored at its center 15-20 feet away. Standing in front of the rope, take an end in each hand with your arms extended at your side. This will be your starting position.",
-    "Initiate the movement by rapidly raising one arm to shoulder level as quickly as you can.",
-    "As you let that arm drop to the starting position, raise the opposite side.",
-    "Continue alternating your left and right arms, whipping the ropes up and down as fast as you can."
+    "Для выполнения этого упражнения вам понадобятся тяжелые веревки, закрепленные посередине на расстоянии 4-6 метров. Встаньте перед веревкой и возьмитесь за один конец каждой рукой, вытянув руки в стороны. Это будет ваша исходная позиция.",
+    "Начните движение быстро поднимая одну руку до уровня плеча максимально возможной скоростью.",
+    "Одновременно с тем, как эта рука опускается обратно в начальное положение, поднимите противоположную сторону.",
+    "Продолжайте попеременно двигать левой и правой руками, энергично опуская веревки вниз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

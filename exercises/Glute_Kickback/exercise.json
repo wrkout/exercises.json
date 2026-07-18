@@ -1,20 +1,21 @@
 {
-  "name": "Glute Kickback",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Разгибание ноги назад для ягодиц",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "secondaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Kneel on the floor or an exercise mat and bend at the waist with your arms extended in front of you (perpendicular to the torso) in order to get into a kneeling push-up position but with the arms spaced at shoulder width. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.",
-    "As you exhale, lift up your right leg until the hamstrings are in line with the back while maintaining the 90-degree angle bend. Contract the glutes throughout this movement and hold the contraction at the top for a second. Tip: At the end of the movement the upper leg should be parallel to the floor while the calf should be perpendicular to it.",
-    "Go back to the initial position as you inhale and now repeat with the left leg.",
-    "Continue to alternate legs until all of the recommended repetitions have been performed."
+    "Встаньте на четвереньки, опираясь локтями и коленями о пол или гимнастический мат. Слегка наклоните корпус вперед, вытянув руки перед собой (перпендикулярно туловищу), чтобы принять положение планки от упора колени, но с руками, расположенными чуть шире плеч. Голова должна быть направлена прямо, а угол в коленях должен образовывать прямой угол между задней поверхностью бедра и голени. Это будет ваша исходная позиция.",
+    "На выдохе поднимите правую ногу вверх так, чтобы задняя поверхность бедра оказалась на одной линии со спиной, сохраняя при этом прямую линию от колена до стопы. Напрягите ягодичные мышцы во время этого движения и задержитесь в верхней точке на секунду. Совет: В конечной фазе верхняя часть ноги должна быть параллельна полу, а голень – перпендикулярна ей.",
+    "На вдох вернитесь в исходное положение, затем повторите то же самое левой ногой.",
+    "Продолжайте чередовать ноги до выполнения всего рекомендованного количества подходов."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

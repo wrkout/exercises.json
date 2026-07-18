@@ -1,16 +1,17 @@
 {
-  "name": "Peroneals Stretch",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Растяжка икроножных мышц",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "In a seated position, loop a belt, rope, or band around one foot. This will be your starting position.",
-    "With the leg extended and the heel off of the ground, pull on the belt so that the foot is inverted, with the inside of the foot being pulled towards you. Hold for 10-20 seconds, and then switch sides."
+    "Сидя на полу или стуле, оберните ремень, веревку или эластичную ленту вокруг одной стопы. Это будет ваша исходная позиция.",
+    "Вытянув ногу вперед и оторвав пятку от пола, потяните за ремешок так, чтобы стопа была повернута внутрь, при этом внутреннюю часть ступни тянут к себе. Задержитесь в таком положении на 10-20 секунд, затем повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

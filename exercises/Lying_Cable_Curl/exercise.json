@@ -1,18 +1,21 @@
 {
-  "name": "Lying Cable Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
-  "primaryMuscles": ["biceps"],
+  "name": "Скручивание рук с тросом в положении лежа.",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "бицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Grab a straight bar or E-Z bar attachment that is attached to the low pulley with both hands, using an underhand (palms facing up) shoulder-width grip.",
-    "Lie flat on your back on top of an exercise mat in front of the weight stack with your feet flat against the frame of the pulley machine and your legs straight.",
-    "With your arms extended and your elbows close to your body slightly bend your arms. This will be your starting position.",
-    "While keeping your upper arms stationary and the elbows close to your body, curl the bar up slowly toward your chest as you breathe out and you squeeze the biceps.",
-    "After a second squeeze at the top of the movement, slowly return to the starting position.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите прямой гриф или специальный насадок для тросового тренажера, прикрепите его к нижнему блоку с помощью ручек, захватив обеими руками снизу (ладони вверх) и держа их на ширине плеч.",
+    "Лягте на спину, расположившись на коврике перед стеком грузов тренажера. Поставьте стопы плоско на раму блока и выпрямите ноги.",
+    "Вытяните руки вперед, при этом локти должны быть максимально близко к телу, слегка согнуты в суставах. Это будет ваше исходное положение.",
+    "Медленно поднимайте гриф троса к груди, выдыхая при этом и напрягая бицепсы, стараясь не менять положение верхней части рук и держать локти близко к телу.",
+    "После второго сокращения мышц в верхней точке движения, медленно вернитесь в исходное положение.",
+    "Повторите указанное количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

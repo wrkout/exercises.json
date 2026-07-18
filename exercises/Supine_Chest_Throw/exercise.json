@@ -1,21 +1,22 @@
 {
-  "name": "Supine Chest Throw",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "medicine ball",
+  "name": "Отжимание с выносом груди (лежа)",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "медбол",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [
-    "chest",
-    "shoulders"
+    "грудь",
+    "плечи"
   ],
   "instructions": [
-    "This drill is great for chest passes when you lack a partner or a wall of sufficient strength. Lay on the ground on your back with your knees bent.",
-    "Begin with the ball on your chest, held with both hands on the bottom.",
-    "Explode up, extending through the elbow to throw the ball directly above you as high as possible.",
-    "Catch the ball with both hands as it comes down."
+    "Это упражнение отлично подходит для отработки передач в стойке на корточках, когда нет партнера или подходящей стены. Лягте на спину и согните колени.",
+    "Начинайте движение с мячом у себя на груди, удерживая его обеими руками снизу.",
+    "Резко выпрямитесь, разгибая руки в локтях, чтобы подбросить мяч как можно выше над собой.",
+    "Поймайте мяч двумя руками, когда он опустится вниз."
   ],
-  "category": "plyometrics"
+  "category": "плиометрика",
+  "aliases": []
 }

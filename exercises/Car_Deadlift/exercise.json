@@ -1,24 +1,25 @@
 {
-  "name": "Car Deadlift",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Подъем автомобиля (мертвая тяга)",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "forearms",
-    "glutes",
-    "hamstrings",
-    "lower back",
-    "traps"
+    "предплечья",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница",
+    "трапеции"
   ],
   "instructions": [
-    "This event apparatus typically has neutral grip handles, however some have a straight bar that you can approach like a normal deadlift. The apparatus can be loaded with a vehicle or other heavy objects such as tractor tires or kegs.",
-    "Center yourself between the handles if you are a strong squatter, or back a couple inches if you are a strong deadlifter. You feet should be about hip width apart. Bend at the hip to grip the handles. With your feet and your grip set, take a big breath and then lower your hips and flex the knees.",
-    "Look forward with your head, keep your chest up and your back arched, and begin driving through the heels to move the weight upward. As the weight comes up, pull your shoulder blades together as you drive your hips forward.",
-    "Lower the weight by bending at the hips and guiding it to the floor."
+    "Обычно для этого упражнения используется оборудование с ручками нейтрального хвата, однако некоторые модели оснащены прямой штангой, которую можно поднимать так же, как при обычной мертвой тяге. На платформу оборудования может быть помещен автомобиль или другие тяжелые предметы, такие как тракторные шины или бочки.",
+    "Если у вас сильная техника приседаний, встаньте прямо посередине между ручками; если вы сильнее в жиме лежа – отступите на несколько сантиметров назад. Ваши ноги должны стоять примерно на ширину бедер друг от друга. Наклонитесь вперед и возьмитесь за рукоятки. Установив положение ног и захват, сделайте глубокий вдох, затем опуститесь тазом вниз и согните колени.",
+    "Смотрите прямо перед собой, держите грудь расправленной, а спину слегка прогнутой, и начинайте поднимать вес, отталкиваясь пятками. По мере подъема веса сведите лопатки вместе и выпрямите бедра вперед.",
+    "Опустите вес вниз, сгибаясь в тазобедренном суставе и плавно опуская его на пол."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

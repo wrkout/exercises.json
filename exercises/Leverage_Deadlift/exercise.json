@@ -1,19 +1,20 @@
 {
-  "name": "Leverage Deadlift",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Тяга с блоком (Leverage Deadlift)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the bottom handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. This will be your starting position.",
-    "Return the weight to the starting position."
+    "Установите грузы на платформу, выберите подходящий вес. Встаньте прямо между рукоятками блока. Возьмитесь за нижние ручки удобным хватом и опуститесь вниз, делая вдох. Смотрите вперед, не запрокидывайте голову назад и держите спину прямой. Это будет ваша исходная позиция.",
+    "Верните вес в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

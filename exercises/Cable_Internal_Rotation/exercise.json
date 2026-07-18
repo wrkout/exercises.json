@@ -1,19 +1,20 @@
 {
-  "name": "Cable Internal Rotation",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
+  "name": "Вращение плечом внутрь с использованием тросового тренажера.",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Sit next to a low pulley sideways (with legs stretched in front of you or crossed) and grasp the single hand cable attachment with the arm nearest to the cable. Tip: If you can adjust the pulley's height, you can use a flat bench to sit on instead.",
-    "Position the elbow against your side with the elbow bent at 90° and the arm pointing towards the pulley. This will be your starting position.",
-    "Pull the single hand cable attachment toward your body by internally rotating your shoulder until your forearm is across your abs. You will be creating an imaginary semi-circle. Tip: The forearm should be perpendicular to your torso at all times.",
-    "Slowly go back to the initial position.",
-    "Repeat for the recommended amount of repetitions and then repeat the movement with the next arm."
+    "Сядьте рядом с нижним блоком тренажера, расположившись боком к нему (при этом ноги могут быть вытянуты вперед или согнуты в коленях), и возьмитесь одной рукой за рукоятку троса той стороной тела, которая ближе к блоку. Совет: если высоту блока можно регулировать, используйте для сидения скамью.",
+    "Приставьте локоть к боку, согните его под углом в 90 градусов, направив руку в сторону блока тренажера. Это будет ваше исходное положение.",
+    "Подтяните рукоятку троса к своему телу, вращая плечо внутрь до тех пор, пока предплечье не окажется поперек живота. В процессе движения вы будете описывать воображаемый полукруг. Важно: в течение всего упражнения предплечья должны быть перпендикулярны туловищу.",
+    "Медленно вернитесь в исходное положение.",
+    "Повторите указанное количество раз, затем выполните то же движение другой рукой."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

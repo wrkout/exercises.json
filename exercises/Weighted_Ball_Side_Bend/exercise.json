@@ -1,19 +1,22 @@
 {
-  "name": "Weighted Ball Side Bend",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "exercise ball",
-  "primaryMuscles": ["abdominals"],
+  "name": "Наклон в сторону с утяжелением",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "фитнес-мяч",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "To begin, lie down on an exercise ball with your left side of the torso (waist, hips and shoulder) pressed against the ball.",
-    "Your feet should be on the floor while your legs are crossed and hanging from the ball. Hold a weighted plate with your right hand directly to the right side of your head. Tip: Make sure the smooth side of the plate is resting against your head.",
-    "Place your left arm across your torso so that your palm is on your obliques. There should be a right angle between your left forearm and upper arm. This is the starting position.",
-    "Raise the side of your torso up by laterally flexing at the waist while exhaling.",
-    "Hold the contraction for a second and slowly lower yourself back down to the starting position while inhaling.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch sides and repeat the exercise."
+    "Начните, лягте на фитбол так, чтобы левая сторона вашего торса (талия, бедра и плечо) касалась мяча.",
+    "Ваши ноги должны стоять на полу при этом. Скрестите ноги и расположите их таким образом, чтобы они свисали с поверхности мяча. Возьмите гантель или блины в правую руку и держите ее прямо над правой стороной головы. Совет: Убедитесь, что гладкая сторона груза касается вашей головы.",
+    "Поместите левую руку на бок так, чтобы ладонь находилась на косых мышцах живота. Между предплечьем и плечом должна образоваться прямая линия (угол 90 градусов). Это исходное положение.",
+    "Поднимите туловище в сторону за счет сгибания талии при выдохе.",
+    "Задержитесь в верхней точке на секунду, а затем медленно опуститесь обратно в исходную позицию во время вдыхания.",
+    "Повторите упражнение необходимое количество раз.",
+    "Перейдите на другую сторону и повторите."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

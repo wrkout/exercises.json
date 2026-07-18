@@ -1,22 +1,23 @@
 {
-  "name": "One-Arm High-Pulley Cable Side Bends",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Наклоны в сторону на блоке с одной рукой (верхний блок)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "abdominals"
+    "пресс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect a standard handle to a tower. Move cable to highest pulley position.",
-    "Stand with side to cable. With one hand, reach up and grab handle with underhand grip.",
-    "Pull down cable until elbow touches your side and the handle is by your shoulder.",
-    "Position feet hip-width apart. Place free hand on hip to help gauge pivot point.",
-    "Keep arm in static position. Contract oblique to bring the weight down in a side crunch.",
-    "Once you reach maximum contraction, slowly release the weight to the starting position. The weight stack should never be unloaded in a resting position. The aim is constant tension during the set.",
-    "Repeat to failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+    "Подсоедините стандартную рукоятку к тренажеру. Переместите трос на верхнюю позицию блока.",
+    "Встаньте боком лицом к блочному модулю. Одной рукой возьмитесь за рукоятку обратным хватом, поднимая ее вверх.",
+    "Опустите трос вниз до тех пор, пока локоть не коснется вашего тела и рукоятка окажется у плеча.",
+    "Поставьте ноги на ширине бедер. Положите свободную руку на талию для стабилизации движения.",
+    "Держите руку в неподвижном положении. Напрягите косые мышцы живота, чтобы опустить вес вниз (боковая скручивание).",
+    "Когда вы достигнете максимального напряжения, медленно вернитесь в исходное положение. Вес на блоке не должен полностью разгружаться во время выполнения упражнения; стремитесь к постоянному напряжению.",
+    "Повторяйте до тех пор, пока это возможно.",
+    "Затем перейдите и повторите ту же последовательность движений с другой стороны."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

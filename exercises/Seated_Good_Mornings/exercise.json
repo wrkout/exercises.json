@@ -1,20 +1,21 @@
 {
-  "name": "Seated Good Mornings",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Наклоны сидя со штангой на спине",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "secondaryMuscles": [
-    "glutes"
+    "ягодицы"
   ],
   "instructions": [
-    "Set up a box in a power rack. The pins should be set at an appropriate height. Begin by stepping under the bar and placing it across the back of the shoulders, not on top of your traps. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders.",
-    "Remove the bar from the rack, creating a tight arch in your lower back. Keep your head facing forward. With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. This will be your starting position.",
-    "Keeping the bar tight, bend forward at the hips as much as possible. If you set the pins to what would be parallel, you not only have a safety if you fail, but know when to stop.",
-    "Pause just above the pins and reverse the motion until your torso it upright."
+    "Установите стойку в силовом тренажере. Высота стоек должна быть подобрана таким образом, чтобы вы могли удобно встать под перекладину. Начните упражнение, пройдя под грифом и расположив его на задней части плечей, избегая контакта со спиной (трапециевидными мышцами). Сведите лопатки вместе и поверните предплечья вперед, стараясь зафиксировать перекладину.",
+    "Снимите штангу со стоек, создавая небольшую прогиб в пояснице. Держите голову прямо. Напрягите спину, плечи и мышцы кора, вытолкните колени назад и начните опускаться вниз. Опуститесь тазом на скамью (коробку). Это будет ваша исходная позиция.",
+    "Сохраняя напряжение в спине, наклоняйтесь вперед как можно ниже в области бедер. Если высота стоек соответствует уровню ваших коленей при полном выпрявлении ног, это обеспечит безопасность и позволит вам определить момент остановки движения.",
+    "Задержитесь непосредственно над стойками (коробкой) и плавно вернитесь в исходное положение, поднимая корпус."
   ],
-  "category": "powerlifting"
+  "category": "пауэрлифтинг",
+  "aliases": []
 }

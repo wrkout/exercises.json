@@ -1,20 +1,21 @@
 {
-  "name": "Straight Raises on Incline Bench",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "barbell",
+  "name": "Подъемы штанги на скамье с наклоном",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "traps"
+    "трапеции"
   ],
   "instructions": [
-    "Place a bar on the ground behind the head of an incline bench.",
-    "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor, keeping your arms straight. Allow the bar to hang straight down. This will be your starting position.",
-    "To begin, raise the barbell out in front of your head while keeping your arms extended.",
-    "Return to the starting position."
+    "Положите штангу на пол позади спинки скамьи, установленной под углом.",
+    "Лягте лицом вниз на скамью. Хватом снизу возьмитесь за гриф и оторвите его от пола, выпрямив руки. Позвольте грифе висеть строго вертикально – это ваша исходная позиция.",
+    "Начните движение, поднимая штангу вперед над головой, при этом сохраняя прямые руки.",
+    "Вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

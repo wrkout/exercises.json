@@ -1,21 +1,22 @@
 {
-  "name": "Dips - Chest Version",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "name": "Отжимания на брусьях (акцент на грудь)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "For this exercise you will need access to parallel bars. To get yourself into the starting position, hold your body at arms length (arms locked) above the bars.",
-    "While breathing in, lower yourself slowly with your torso leaning forward around 30 degrees or so and your elbows flared out slightly until you feel a slight stretch in the chest.",
-    "Once you feel the stretch, use your chest to bring your body back to the starting position as you breathe out. Tip: Remember to squeeze the chest at the top of the movement for a second.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Для выполнения этого упражнения вам понадобятся параллельные турники. Чтобы занять исходное положение, удерживайте свое тело вытянутыми руками над перекладинами (локти прямые).",
+    "На вдохе медленно опускайтесь вниз, слегка наклонив корпус вперед примерно на 30 градусов и немного разводя локти в стороны, пока не почувствуете небольшую растяжку в груди.",
+    "Как только вы ощутите эту растяжку, используйте мышцы груди, чтобы вернуть свое тело обратно в исходное положение на выдохе. Совет: Не забывайте напрягать мышцы груди в верхней точке движения и удерживать это сокращение секунду.",
+    "Повторите движение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

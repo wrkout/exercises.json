@@ -1,24 +1,25 @@
 {
-  "name": "Machine Bench Press",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Жим штанги в тренажере для жима лежа",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Sit down on the Chest Press Machine and select the weight.",
-    "Step on the lever provided by the machine since it will help you to bring the handles forward so that you can grab the handles and fully extend the arms.",
-    "Grab the handles with a palms-down grip and lift your elbows so that your upper arms are parallel to the floor to the sides of your torso. Tip: Your forearms will be pointing forward since you are grabbing the handles. Once you bring the handles forward and extend the arms you will be at the starting position.",
-    "Now bring the handles back towards you as you breathe in.",
-    "Push the handles away from you as you flex your pecs and you breathe out. Hold the contraction for a second before going back to the starting position.",
-    "Repeat for the recommended amount of reps.",
-    "When finished step on the lever again and slowly get the handles back to their original place."
+    "Сядьте на тренажер для жима и выберите вес.",
+    "Поставьте ногу на рычаг, который предоставляет тренажёр. Это поможет вам продвинуть рукоятки вперед, чтобы вы могли их захватить и полностью разогнуть руки.",
+    "Возьмитесь за рукоятки ладонями вниз и поднимите локти так, что ваши верхние части рук будут параллельны полу по бокам вашего туловища. Совет: Ваши предплечья должны быть направлены вперед, поскольку вы держите рукоятки. Когда вы продвигаете рукоятки вперёд и разгибаете руки, вы окажетесь в исходном положении.",
+    "Теперь медленно верните рукоятки к себе, делая вдох.",
+    "Оттолкните рукоятки от себя, напрягая грудные мышцы и делайте выдох. Задержитесь на секунду в этом состоянии перед тем, как вернуться в начальное положение.",
+    "Повторите упражнение необходимое количество раз.",
+    "Когда закончите, снова поставьте ногу на рычаг и медленно верните рукоятки обратно в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

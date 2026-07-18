@@ -1,19 +1,22 @@
 {
-  "name": "Spider Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "e-z curl bar",
-  "primaryMuscles": ["biceps"],
+  "name": "Сгибание рук на бицепс «паук» (Spider Curl)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "EZ-гриф для сгибаний рук",
+  "primaryMuscles": [
+    "бицепс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by setting the bar on the part of the preacher bench that you would normally sit on. Make sure to align the barbell properly so that it is balanced and will not fall off.",
-    "Move to the front side of the preacher bench (the part where the arms usually lay) and position yourself to lay at a 45 degree slant with your torso and stomach pressed against the front side of the preacher bench.",
-    "Make sure that your feet (especially the toes) are well positioned on the floor and place your upper arms on top of the pad located on the inside part of the preacher bench.",
-    "Use your arms to grab the barbell with a supinated grip (palms facing up) at about shoulder width apart or slightly closer from each other.",
-    "Slowly begin to lift the barbell upwards and exhale. Hold the contracted position for a second as you squeeze the biceps.",
-    "Slowly begin to bring the barbell back to the starting position as your breathe in. .",
-    "Repeat for the recommended amount of repetitions."
+    "Начните с установки грифа на ту часть скамьи для упражнений, где обычно сидят. Убедитесь, что гриф расположен ровно и не будет соскальзывать.",
+    "Перейдите к передней части скамьи (той стороне, куда обычно кладут руки) и расположите себя так, чтобы ваше тело находилось под углом 45 градусов, при этом торс и живот плотно опирались на переднюю часть скамьи.",
+    "Убедитесь, что ваши ноги хорошо стоят на полу. Поместите верхние части рук поверх подушки, расположенной внутри скамьи для упражнений.",
+    "Возьмитесь за гриф хватом снизу (ладони обращены вверх) примерно на ширине плеч или чуть уже друг от друга.",
+    "Медленно поднимите гриф вверх и выдохните. Задержитесь в сокращенном положении, напрягая бицепс, на секунду.",
+    "Медленно опустите гриф обратно в исходное положение, делая вдох.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

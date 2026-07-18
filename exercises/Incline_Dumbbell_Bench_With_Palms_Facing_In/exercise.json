@@ -1,24 +1,25 @@
 {
-  "name": "Incline Dumbbell Bench With Palms Facing In",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим штанги на скамье с наклоном, ладони обращены внутрь",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Lie back on an incline bench with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
-    "By using your thighs to help you get the dumbbells up, clean the dumbbells one arm at a time so that you can hold them at shoulder width.",
-    "Once at shoulder width, keep the palms of your hands with a neutral grip (palms facing each other). Keep your elbows flared out with the upper arms in line with the shoulders (perpendicular to the torso) and the elbows bent creating a 90-degree angle between the upper arm and the forearm. This will be your starting position.",
-    "Now bring down the weights slowly to your side as you breathe in. Keep full control of the dumbbells at all times.",
-    "As you breathe out, push the dumbbells up using your pectoral muscles. Lock your arms in the contracted position, hold for a second and then start coming down slowly. Tip: It should take at least twice as long to go down than to come up.",
-    "Repeat the movement for the prescribed amount of repetitions.",
-    "When you are done, place the dumbbells back in your thighs and then on the floor. This is the safest manner to dispose of the dumbbells."
+    "Лягте спиной на скамью под углом. Возьмите гантели в каждую руку и положите их сверху на свои бедра.",
+    "Используйте ноги, чтобы помочь себе оторвать гантели от бедер, затем выполните жимовое движение каждой рукой по отдельности так, чтобы вы смогли занять исходное положение с гантелями над собой.",
+    "В начальном положении ладони должны быть обращены друг к другу (нейтральный хват). Локти слегка разведены в стороны, верхние части рук находятся на одной линии плечами и перпендикулярны туловищу. В локтевых суставах должен образоваться угол 90 градусов между верхней частью руки и предплечьем.",
+    "Медленно опустите гантели к бокам, делая вдох. Всегда сохраняйте полный контроль над движением гантелей.",
+    "Выдыхая, поднимите гантели вверх за счет работы грудных мышц. Зафиксируйте положение в верхней точке на секунду и затем медленно начните опускать вес вниз. Совет: Опуститься весу должно минимум в два раза дольше, чем подняться.",
+    "Повторите упражнение необходимое количество раз.",
+    "После завершения подхода аккуратно положите гантели обратно на бедра, а затем – на пол. Это самый безопасный способ убрать груз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

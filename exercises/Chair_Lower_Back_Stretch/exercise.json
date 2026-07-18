@@ -1,19 +1,20 @@
 {
-  "name": "Chair Lower Back Stretch",
-  "force": "static",
-  "level": "beginner",
-  "mechanic": "isolation",
+  "name": "Растяжка поясницы на стуле",
+  "force": "статическая",
+  "level": "новичок",
+  "mechanic": "изоляция",
   "equipment": null,
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "lower back"
+    "поясница"
   ],
   "instructions": [
-    "Sit upright on a chair.",
-    "Bend to one side with your arm over your head. You can hold onto the chair with your free hand.",
-    "Hold for 10 seconds, and repeat for your other side."
+    "Сядьте прямо на стул.",
+    "Наклонитесь в одну сторону, вытянув руку над головой. Другой рукой можно держаться за спинку стула для устойчивости.",
+    "Задержитесь в этом положении 10 секунд и повторите упражнение с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

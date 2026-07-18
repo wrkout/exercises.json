@@ -1,20 +1,21 @@
 {
-  "name": "Leverage High Row",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "machine",
+  "name": "Тяга верхнего блока сидя",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "middle back"
+    "средняя часть спины"
   ],
   "secondaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "instructions": [
-    "Load an appropriate weight onto the pins and adjust the seat height so that you can just reach the handles above you. Adjust the knee pad to help keep you down. Grasp the handles with a pronated grip. This will be your starting position.",
-    "Pull the handles towards your torso, retracting your shoulder blades as you flex the elbow.",
-    "Pause at the bottom of the motion, and then slowly return the handles to the starting position.",
-    "For multiple repetitions, avoid completely returning the weight to the stops to keep tension on the muscles being worked."
+    "Загрузите подходящий вес на грузы и отрегулируйте высоту сиденья так, чтобы вы могли достать до рукоятки. Отрегулируйте упор для коленей, чтобы удерживать себя в положении. Возьмитесь за рукоять прямым хватом (ладони вниз). Это будет ваше исходное положение.",
+    "Подтягивайте рукоять к груди, сводя лопатки вместе и сгибая руку в локте.",
+    "Задержитесь на мгновение в нижней точке движения, а затем медленно верните рукоять обратно в начальное положение.",
+    "При выполнении нескольких повторений старайтесь не опускать вес до упора, чтобы поддерживать постоянное напряжение целевых мышц."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

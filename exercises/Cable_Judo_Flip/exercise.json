@@ -1,17 +1,20 @@
 {
-  "name": "Cable Judo Flip",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "cable",
-  "primaryMuscles": ["abdominals"],
+  "name": "Тяга тросом «Дзюдо-переворот»",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "трос",
+  "primaryMuscles": [
+    "пресс"
+  ],
   "secondaryMuscles": [],
   "instructions": [
-    "Connect a rope attachment to a tower, and move the cable to the lowest pulley position. Stand with your side to the cable with a wide stance, and grab the rope with both hands.",
-    "Twist your body away from the pulley as you bring the rope over your shoulder like you're performing a judo flip.",
-    "Shift your weight between your feet as you twist and crunch forward, pulling the cable downward.",
-    "Return to the starting position and repeat until failure.",
-    "Then, reposition and repeat the same series of movements on the opposite side."
+    "Подсоедините веревку к блоку тренажера, установите кабель в нижнюю позицию. Встаньте боком к кабелю с широкой постановкой ног и возьмитесь за веревku обеими руками.",
+    "Поверните корпус от блока, одновременно проводя веревкy через плечо, имитируя технику «дзюдо-переворота».",
+    "Переносите вес тела между ногами во время поворотов и наклонов вперед, при этом тяните кабель вниз.",
+    "Вернитесь в исходное положение и повторите упражнение до усталости.",
+    "Затем измените позицию и выполните ту же последовательность движений на другую сторону."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

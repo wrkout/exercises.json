@@ -1,19 +1,20 @@
 {
-  "name": "Incline Inner Biceps Curl",
+  "name": "Подъем штанги на бицепс с наклоном",
   "force": null,
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Hold a dumbbell in each hand and lie back on an incline bench.",
-    "The dumbbells should be at arm's length hanging at your sides and your palms should be facing out. This will be your starting position.",
-    "Now as you exhale curl the weight outward and up while keeping your forearms in line with your side deltoids. Continue the curl until the dumbbells are at shoulder height and to the sides of your deltoids. Tip: The end of the movement should look similar to a double biceps pose.",
-    "After a second contraction at the top of the movement, start to inhale and slowly lower the weights back to the starting position using the same path used to bring them up.",
-    "Repeat for the recommended amount of repetitions."
+    "Возьмите гантели в каждую руку и лягте спиной на скамью под углом.",
+    "Гантели должны быть вытянуты вдоль тела, руки опущены вниз, ладони обращены наружу - это ваша исходная позиция.",
+    "На выдохе медленно сгибайте руки вперед вверх, удерживая предплечья в одной плоскости со средними дельтовидными мышцами. Продолжайте движение до тех пор, пока гантели не окажутся на уровне плечей и по бокам от ваших дельт.",
+    "В верхней точке сделайте небольшую паузу (концентрическое сокращение), затем медленно опустите вес обратно в исходное положение тем же путем, которым поднимали его.",
+    "Повторите необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

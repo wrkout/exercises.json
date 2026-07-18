@@ -1,19 +1,20 @@
 {
-  "name": "Jogging, Treadmill",
+  "name": "Бег на дорожке, тренажере",
   "force": null,
-  "level": "beginner",
+  "level": "новичок",
   "mechanic": null,
-  "equipment": "machine",
+  "equipment": "тренажер",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "glutes",
-    "hamstrings"
+    "ягодицы",
+    "мышцы задней поверхности бедра"
   ],
   "instructions": [
-    "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
-    "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than jogging outside. A 150 lb person will burn almost 250 calories jogging for 30 minutes, compared to more than 450 calories running. Maintain proper posture as you jog, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+    "Для начала поднимитесь на беговую дорожку (тренажер) и выберите нужный режим из меню. Большинство беговых дорожек имеют ручной режим или предустановленные программы тренировок. Обычно можно ввести свой возраст и вес для приблизительной оценки количества сожженных калорий во время упражнения. Уровень наклона регулируется, чтобы изменить интенсивность нагрузки.",
+    "Беговые дорожки (тренажеры) обеспечивают удобство, пользуются преимуществами кардиотренировок и обычно оказывают меньшее воздействие на суставы по сравнению с бегом под открытым воздухом. Человек весом 150 фунтов (~68 кг) сожжет около 250 калорий за 30 минут легкого бега, в то время как при более интенсивном беге это количество может превысить 450 калорий. Во время бега поддерживайте правильную осанку и держитесь за поручни только когда необходимо, например, чтобы спрыгнуть с тренажера или проверить пульс."
   ],
-  "category": "cardio"
+  "category": "кардио",
+  "aliases": []
 }

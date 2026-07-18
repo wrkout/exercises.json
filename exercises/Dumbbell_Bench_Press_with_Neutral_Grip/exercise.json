@@ -1,21 +1,22 @@
 {
-  "name": "Dumbbell Bench Press with Neutral Grip",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "dumbbell",
+  "name": "Жим швабры лежа с нейтральным хватом.",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "гантель",
   "primaryMuscles": [
-    "chest"
+    "грудь"
   ],
   "secondaryMuscles": [
-    "shoulders",
-    "triceps"
+    "плечи",
+    "трицепс"
   ],
   "instructions": [
-    "Take a dumbbell in each hand and lay back onto a flat bench. Your feet should be flat on the floor and your shoulder blades retracted.",
-    "Maintaining a neutral grip, palms facing each other, begin with your arms extended directly above you, perpendicular to the floor. This will be your starting position.",
-    "Begin the movement by flexing the elbow, lowering the upper arms to the side. Descend until the dumbbells are to your torso.",
-    "Pause, then extend the elbow and return to the starting position."
+    "Возьмите по одной гантели в каждую руку, лягте на спину на скамью с ровной поверхностью. Ваши стопы должны быть плотно прижаты к полу, а лопатки сведены вместе.",
+    "Сохраняя нейтральный хват, когда ладони обращены друг к другу, начните движение с прямых рук, расположенных прямо над вами перпендикулярно полу. Это будет ваша исходная позиция.",
+    "Начните движение, согнув руки в локтях и опуская верхние части рук к бокам. Опустите гантели до уровня грудной клетки.",
+    "Задержитесь в нижней точке, затем разогните руку в локтевом суставе и вернитесь в исходное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

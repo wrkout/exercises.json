@@ -1,22 +1,23 @@
 {
-  "name": "Barbell Shoulder Press",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "barbell",
+  "name": "Жим штанги стоя (армейский жим)",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "штанга",
   "primaryMuscles": [
-    "shoulders"
+    "плечи"
   ],
   "secondaryMuscles": [
-    "chest",
-    "triceps"
+    "грудь",
+    "трицепс"
   ],
   "instructions": [
-    "Sit on a bench with back support in a squat rack. Position a barbell at a height that is just above your head. Grab the barbell with a pronated grip (palms facing forward).",
-    "Once you pick up the barbell with the correct grip width, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
-    "Lower the bar down to the shoulders slowly as you inhale.",
-    "Lift the bar back up to the starting position as you exhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Сядьте на скамью со спинкой, установленную в стойку для приседаний. Поместите гриф штанги на уровень чуть выше головы.",
+    "После того как вы взяли штангу правильным хватом (ладони обращены вперед), поднимите ее над головой, полностью разогнув руки. Зафиксируйте положение примерно на уровне плеч и немного впереди от головы – это ваша исходная позиция.",
+    "Медленно опустите гриф вниз до уровня плечей во время вдоха.",
+    "Поднимайте штангу обратно в исходное положение во время выдоха.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

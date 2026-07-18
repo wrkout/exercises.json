@@ -1,22 +1,23 @@
 {
-  "name": "Pullups",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "compound",
-  "equipment": "body only",
+  "name": "Подтягивания",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "сложный",
+  "equipment": "только собственный вес",
   "primaryMuscles": [
-    "lats"
+    "широчайшие мышцы спины"
   ],
   "secondaryMuscles": [
-    "biceps",
-    "middle back"
+    "бицепс",
+    "средняя часть спины"
   ],
   "instructions": [
-    "Grab the pull-up bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
-    "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
-    "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
-    "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
-    "Repeat this motion for the prescribed amount of repetitions."
+    "Возьмитесь за перекладину хватом сверху (ладони обращены вперед), соблюдая заданную ширину хвата. Обратите внимание на варианты хвата: для широкого хвата руки должны быть расположены шире, чем ширина плеч; для среднего хвата - на уровне ширины плеч; для узкого хвата - уже, чем ширина плеч.",
+    "В исходном положении вытянутые руки держат перекладину выбранной ширины. Отводите корпус назад примерно на 30 градусов, создавая небольшой прогиб в пояснице и выдвигая грудь вперед.",
+    "Подтягивайтесь вверх до тех пор, пока перекладина не коснется верхней части вашей грудной клетки. При этом опускайте плечи вниз и сводите верхние отделы рук к телу. Выдыхайте во время этого движения. Совет: сосредоточьтесь на сокращении мышц спины в максимально согнутом положении. Верхняя часть корпуса должна оставаться неподвижной, а двигаться должны только руки. Предплечья выполняют лишь функцию удержания перекладины.",
+    "Задержите это положение на секунду, затем медленно вдохните и опуститесь вниз до исходного положения, полностью выпрямляя руки и растягивая широчайшие мышцы спины.",
+    "Повторите упражнение необходимое количество раз."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

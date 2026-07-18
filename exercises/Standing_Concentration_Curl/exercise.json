@@ -1,16 +1,21 @@
 {
-  "name": "Standing Concentration Curl",
-  "force": "pull",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "dumbbell",
-  "primaryMuscles": ["biceps"],
-  "secondaryMuscles": ["forearms"],
-  "instructions": [
-    "Taking a dumbbell in your working hand, lean forward. Allow your working arm to hang perpendicular to the ground with the elbow pointing out. This will be your starting position.",
-    "Flex the elbow to curl the weight, keeping the upper arm stationary. At the top of the repetition, flex the biceps and pause.",
-    "Lower the dumbbell back to the starting position.",
-    "Repeat the movement for the prescribed amount of repetitions."
+  "name": "Подъем гантели на бицепс стоя (концентрированный)",
+  "force": "тяга",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "гантель",
+  "primaryMuscles": [
+    "бицепс"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "предплечья"
+  ],
+  "instructions": [
+    "Возьмите в руку гантель, которую будете использовать для выполнения упражнения. Наклонитесь вперед. Позвольте руке с гантелей свисать перпендикулярно к полу, при этом локоть должен быть направлен наружу. Это будет ваше исходное положение.",
+    "Согните локтевой сустав и поднимите вес вверх, удерживая верхнюю часть руки неподвижной. В верхней точке сократите мышцы бицепса и сделайте паузу.",
+    "Медленно опустите гантель обратно в начальное положение.",
+    "Повторите упражнение необходимое количество раз."
+  ],
+  "category": "сила",
+  "aliases": []
 }

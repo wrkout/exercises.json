@@ -1,21 +1,22 @@
 {
-  "name": "Seated Calf Stretch",
-  "force": "static",
-  "level": "beginner",
+  "name": "Растяжка икроножных мышц сидя",
+  "force": "статическая",
+  "level": "новичок",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
-    "calves"
+    "икры"
   ],
   "secondaryMuscles": [
-    "hamstrings",
-    "lower back"
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "Sit up straight on an exercise mat.",
-    "Bend one knee and put that foot on the floor to stabilize the torso.",
-    "Straighten your other leg and flex your ankle.",
-    "Using a band, towel, or your hand if you can reach, pull the toes toward you. Hold for 10 to 20 seconds, then switch sides."
+    "Сядьте прямо на коврик для упражнений.",
+    "Согните одно колено и поставьте эту ногу на пол, чтобы стабилизировать корпус.",
+    "Выпрямите другую ногу и согните стопу в голеностопном суставе.",
+    "Используйте эластичную ленту, полотенце или руку (если можете дотянуться), чтобы потянуть пальцы ног к себе. Задержитесь на 10-20 секунд, затем повторите с другой стороны."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

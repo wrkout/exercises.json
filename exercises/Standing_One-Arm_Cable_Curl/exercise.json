@@ -1,20 +1,21 @@
 {
-  "name": "Standing One-Arm Cable Curl",
-  "force": "pull",
-  "level": "intermediate",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Подъем на бицепс стоя, одной рукой с тренажером",
+  "force": "тяга",
+  "level": "средний уровень",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "biceps"
+    "бицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Start out by grabbing single handle next to the low pulley machine. Make sure you are far enough from the machine so that your arm is supporting the weight.",
-    "Make sure that your upper arm is stationary, perpendicular to the floor with elbows in and palms facing forward. Your non lifting arm should be grabbing your waist. This will allow you to keep your balance.",
-    "Slowly begin to curl the single handle upwards while keeping the upper arm stationary until your forearm touches your bicep while exhaling. Tip: Only the forearm should move.",
-    "Hold the contraction position as you squeeze the bicep and then lower the single handle back down to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions.",
-    "Switch arms while performing this exercise."
+    "Начните упражнение, взяв в одну руку рукоятку рядом с нижним блоком тренажера. Убедитесь, что вы находитесь достаточно далеко от машины, чтобы ваша рука поддерживала вес.",
+    "Удерживайте верхнюю часть руки неподвижной, перпендикулярно полу, локти прижаты к телу, ладони обращены вперед. Другой рукой держитесь за талию для сохранения равновесия.",
+    "Медленно поднимите рукоятку вверх, удерживая верхнюю часть руки неподвижно, пока предплечье не коснется бицепса на выдохе. Важно: в движении должна быть только передняя поверхность плеча (бицепс).",
+    "Задержитесь в верхней точке, максимально сокращая мышцу бицепса, затем медленно опустите рукоятку обратно в исходное положение на вдох.",
+    "Повторите упражнение необходимое количество раз.",
+    "При необходимости поменяйте руку для выполнения."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

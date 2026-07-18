@@ -1,25 +1,26 @@
 {
-  "name": "Yoke Walk",
+  "name": "Проходка с грузом на плечах",
   "force": null,
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "other",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "другое",
   "primaryMuscles": [
-    "quadriceps"
+    "квадрицепс"
   ],
   "secondaryMuscles": [
-    "abdominals",
-    "abductors",
-    "adductors",
-    "calves",
-    "glutes",
-    "hamstrings",
-    "lower back"
+    "пресс",
+    "отводящие мышцы",
+    "приводящие мышцы",
+    "икры",
+    "ягодицы",
+    "мышцы задней поверхности бедра",
+    "поясница"
   ],
   "instructions": [
-    "The yoke is usually done with a yoke apparatus, but is sometimes seen with refrigerators or other heavy objects.",
-    "Begin by racking the apparatus across the back of the shoulders. With your head looking forward and back arched, lift the yoke by driving through the heels.",
-    "Begin walking as quickly as possible using short, quick steps. You may hold the side posts of the yoke to help steady it and hold it in position. Continue for the given distance as fast as possible, usually 75-100 feet."
+    "Обычно для выполнения этого упражнения используется специальный тренажер, но иногда в качестве утяжелителя используются холодильники или другие тяжелые предметы.",
+    "Начните движение, закрепив конструкцию на задней части плечей. Держите голову прямо и слегка прогните спину, затем поднимите груз, отталкиваясь пятками.",
+    "Сделайте первый шаг как можно быстрее, используя короткие и быстрые движения ногами. Вы можете держаться за боковые стойки конструкции для устойчивости и фиксации ее положения. Продолжайте движение на заданное расстояние с максимально возможной скоростью, обычно 23-30 метров."
   ],
-  "category": "strongman"
+  "category": "стронгмен",
+  "aliases": []
 }

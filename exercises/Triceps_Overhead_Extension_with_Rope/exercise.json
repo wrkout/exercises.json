@@ -1,18 +1,19 @@
 {
-  "name": "Triceps Overhead Extension with Rope",
-  "force": "push",
-  "level": "beginner",
-  "mechanic": "isolation",
-  "equipment": "cable",
+  "name": "Разгибание рук над головой с тросом",
+  "force": "сжатие",
+  "level": "новичок",
+  "mechanic": "изоляция",
+  "equipment": "трос",
   "primaryMuscles": [
-    "triceps"
+    "трицепс"
   ],
   "secondaryMuscles": [],
   "instructions": [
-    "Attach a rope to a low pulley. After selecting an appropriate weight, grasp the rope with both hands and face away from the cable.",
-    "Position your hands behind your head with your elbows point straight up. Your elbows should start out flexed, and you can stagger your stance and lean gently away from the machine to create greater stability. This will be your starting position.",
-    "To perform the movement, extend through the elbow while keeping the upper arm in position, raising your hands above your head.",
-    "Squeeze your triceps at the top of the movement, and slowly lower the weight back to the start position."
+    "Прикрепите трос к нижнему блоку. Выберите подходящий вес и возьмитесь за концы троса обеими руками, стоя спиной к тренажеру.",
+    "Поместите руки позади головы так, чтобы локти были направлены вверх. Локоть должен быть согнут в начальной позиции; вы можете немного расставить ноги и наклониться назад для большей устойчивости. Это будет ваша исходная позиция.",
+    "Чтобы выполнить упражнение, разгибайте руку в локтевом суставе, удерживая верхнюю часть руки неподвижной, поднимая руки над головой.",
+    "Сожмите мышцы трицепса в верхней точке движения и медленно опустите вес обратно в начальное положение."
   ],
-  "category": "strength"
+  "category": "сила",
+  "aliases": []
 }

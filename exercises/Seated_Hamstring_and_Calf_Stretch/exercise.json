@@ -1,18 +1,19 @@
 {
-  "name": "Seated Hamstring and Calf Stretch",
-  "force": "static",
-  "level": "intermediate",
+  "name": "Растяжка задней поверхности бедра и мышц голени сидя",
+  "force": "статическая",
+  "level": "средний уровень",
   "mechanic": null,
-  "equipment": "other",
+  "equipment": "другое",
   "primaryMuscles": [
-    "hamstrings"
+    "мышцы задней поверхности бедра"
   ],
   "secondaryMuscles": [
-    "calves"
+    "икры"
   ],
   "instructions": [
-    "Loop a belt, rope, or band around one foot. Sit down with both legs extended . This will be your starting position.",
-    "Leaning forward slightly, pull on the belt to draw the toes of your foot back. Hold this position for 10-20 seconds and then repeat with the other leg."
+    "Оберните ремень, веревку или эластичную ленту вокруг одной стопы. Сядьте на пол, выпрямив обе ноги. Это будет ваша исходная позиция.",
+    "Немного наклонившись вперед, потяните за ремешок/веревку/ленту, чтобы подтянуть носки к себе. Задержитесь в этом положении 10-20 секунд, затем повторите упражнение с другой ногой."
   ],
-  "category": "stretching"
+  "category": "растяжка",
+  "aliases": []
 }

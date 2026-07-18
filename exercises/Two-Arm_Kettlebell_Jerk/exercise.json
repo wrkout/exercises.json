@@ -1,13 +1,20 @@
 {
-  "name": "Two-Arm Kettlebell Jerk",
-  "force": "push",
-  "level": "intermediate",
-  "mechanic": "compound",
-  "equipment": "kettlebells",
-  "primaryMuscles": ["shoulders"],
-  "secondaryMuscles": ["calves", "quadriceps", "triceps"],
-  "instructions": [
-    "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you swing the kettlebells towards your shoulders. Rotate your wrists as you do so, so that the palms face forward. Squat down a few inches and reverse the motion rapidly driving both kettlebells overhead. Immediately after the initial push, squat down again and get under the kettlebells. Once the kettlebells are locked out, stand upright to complete the exercise."
+  "name": "Двойной гирьовый рывок над головой",
+  "force": "сжатие",
+  "level": "средний уровень",
+  "mechanic": "сложный",
+  "equipment": "гири",
+  "primaryMuscles": [
+    "плечи"
   ],
-  "category": "strength"
+  "secondaryMuscles": [
+    "икры",
+    "квадрицепс",
+    "трицепс"
+  ],
+  "instructions": [
+    "Поднимите две гири к плечам, используя жимовое движение. Поднимайте гири от пола до уровня плеч за счет разгибания ног и таза во время движения вверх. Одновременно поворачивайте кисти так, чтобы ладони были обращены вперед. Слегка присядьте и резко выпрямитесь, поднимая обе гири над головой. После начального толчка снова опуститесь в полуприсед под поднятые гири. Как только руки полностью разогнуты, встаньте прямо, завершая упражнение."
+  ],
+  "category": "сила",
+  "aliases": []
 }
