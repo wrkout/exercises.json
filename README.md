@@ -2,6 +2,23 @@
 
 > Open Public Domain Exercise Dataset in JSON format
 
+## About this fork
+
+This repository is a fork of [wrkout/exercises.json](https://github.com/wrkout/exercises.json) by Ollie Jennings, maintained by [off-lineLabs](https://github.com/off-lineLabs) as the exercise data source for the NutCracker app. Like the original, it is released into the public domain under the [Unlicense](LICENSE.md). The exercise data is unchanged; the rest of this README after this section is the original project's.
+
+### Images are WebP files with a `.jpg` name
+
+To make the images smaller, every image in `exercises/*/images/` was re-encoded from JPEG to **WebP**:
+
+- resized to at most **720 px wide** (images narrower than that keep their size; aspect ratio is kept)
+- WebP quality **75**
+
+This took the image set from **98.7 MB to 39.5 MB** (about 60% smaller). At phone screen sizes the difference from the originals is not visible.
+
+**The files keep their original names, including the `.jpg` extension**, so every existing path and URL still works, for example `exercises/Barbell_Squat/images/0.jpg`. Apps already released, and the `images` paths in `en/exercises.json`, rely on these names, so they were not renamed. Despite the extension, the contents are WebP. That is not a problem for image decoders, which identify the format from the file's contents rather than its name. This includes Android's `BitmapFactory` and Coil, and modern browsers. Tools that trust the extension (for example some image viewers or upload validators) may be confused. Check the first bytes of a file (`RIFF....WEBP`) if in doubt.
+
+New images added to this fork should follow the same convention: a WebP file at most 720 px wide, named `0.jpg`, `1.jpg`, and so on.
+
 ## Motivation
 
 I'm someone who is quite into their fitness, and have tried using many different fitness apps for building and tracking custom workouts.
